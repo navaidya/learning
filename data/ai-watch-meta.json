@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29T08:49:24.273Z",
+  "collectedAt": "2026-11-29T21:19:40.362Z",
   "sourceIds": [
     "langgraph",
     "pydantic-ai",
@@ -13,5 +13,5 @@
     "otel-ai"
   ],
   "failedSourceIds": [],
-  "itemCount": 382
+  "itemCount": 381
 }

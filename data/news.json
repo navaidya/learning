@@ -7669,6 +7669,24 @@
     "releaseVersion": "3.13.5"
   },
   {
+    "id": "opentelemetry-f3c3a7f0f19a",
+    "title": "The Humans of OpenTelemetry - KubeCon Japan 2026",
+    "summary": "We&rsquo;re back with our fifth edition of Humans of OpenTelemetry, and for the first time, from Japan! At KubeCon + CloudNativeCon Japan 2026 in Yokohama, I interviewed OpenTelemetry end users and practitioners from the Japanese cloud native community, and learned how they got involved with OTel: Yuzuru Ohira (LayerX) Chikahisa Mikata (Loglass) Yoshiki Fujikane (CyberAgent) Takashi Okamoto (NTT DATA) Kohei Sugimoto (MIXI) The interviews were conducted in Japanese, and the transcript below is an",
+    "source": "OpenTelemetry",
+    "sourceId": "opentelemetry",
+    "url": "https://opentelemetry.io/blog/2026/humans-of-otel-japan/",
+    "publishedDate": "2026-10-21T11:33:27.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "otel",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "prometheus-18695e59ebcc",
     "title": "v0.313.5",
     "summary": "v0.313.5",
@@ -7687,6 +7705,43 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v0.313.5"
+  },
+  {
+    "id": "k8sgpt-31cc07cc431a",
+    "title": "v0.4.41",
+    "summary": "0.4.41 (2026-10-20) Features add Claude 4.5 and 5.x models for Amazon Bedrock (#1819) (a49636c) enable to source customHeaders from the config file (#1339) (37b87f1) prompt to auto-pull missing ollama models (#1766) (e977dc5) Bug Fixes accept an empty storageClassName in StatefulSet claim templates (#1830) (642c3a4) do not report an unsupported KEDA scaleTargetRef as missing (#1831) (7fd1b40) harden completion calls against empty responses and hangs (#1731) (dca17b9) honor matchExpressions in Ne",
+    "source": "K8sGPT",
+    "sourceId": "k8sgpt",
+    "url": "https://github.com/k8sgpt-ai/k8sgpt/releases/tag/v0.4.41",
+    "publishedDate": "2026-10-21T10:16:28.000Z",
+    "domain": "aiops",
+    "topics": [
+      "k8sgpt",
+      "ai-sre"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "k8sgpt",
+    "releaseVersion": "v0.4.41"
+  },
+  {
+    "id": "openai-d3f519557f32",
+    "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
+    "summary": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+    "publishedDate": "2026-10-21T07:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "openai-9201054eeb4c",
@@ -9773,61 +9828,5 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "hashicorp"
-  },
-  {
-    "id": "kubernetes-93963e423904",
-    "title": "Kubernetes v1.37: Storage Version Migration Enabled by Default",
-    "summary": "I am excited that storage version migration (SVM) has graduated to General Availability (GA) in Kubernetes v1.37! After a number of releases of work and testing, the built-in StorageVersionMigration API (storagemigration.k8s.io/v1) and control plane controller are now fully stable and enabled by default across all v1.37 Kubernetes clusters. The problem with stale storage versionsIn Kubernetes, stored API resources are written using a specific storage version (schema representation). The way Kube",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/08/31/kubernetes-v1-37-storage-version-migration-ga/",
-    "publishedDate": "2026-08-31T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "opentelemetry-b3455561499b",
-    "title": "OpenTelemetry Go Logs API and SDK reach release candidate status",
-    "summary": "OpenTelemetry Go v1.47.0-rc.1 is here. This release promotes the Logs API and SDK to release candidate (RC), the final stage before we provide stable v1 compatibility guarantees. We believe the design is ready, and now we need the community to test it in real applications and integrations before those guarantees take effect. What is included in the release candidate? The RC covers these two modules: go.opentelemetry.io/otel/log go.opentelemetry.io/otel/sdk/log These modules move from v0.22.0, wi",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/go-logs-api-sdk-rc/",
-    "publishedDate": "2026-08-31T15:40:58.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry",
-    "releaseVersion": "v1.47.0-rc.1"
-  },
-  {
-    "id": "cncf-a0dd7429df38",
-    "title": "OpenTelemetry has graduated… now what?",
-    "summary": "In case you missed it: OpenTelemetry (OTel) has officially achieved CNCF graduated status! It now stands proudly alongside amazing open source projects such as Kubernetes and Prometheus, to name just a few. It’s been a long...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/08/31/opentelemetry-has-graduated-now-what-2/",
-    "publishedDate": "2026-08-31T11:30:00.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": false
   }
 ]

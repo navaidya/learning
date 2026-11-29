@@ -232,6 +232,14 @@
     "title": "v3.1.1"
   },
   {
+    "project": "k8sgpt",
+    "version": "v0.4.41",
+    "publishedDate": "2026-10-21T10:16:28.000Z",
+    "url": "https://github.com/k8sgpt-ai/k8sgpt/releases/tag/v0.4.41",
+    "sourceId": "k8sgpt",
+    "title": "v0.4.41"
+  },
+  {
     "project": "containerd",
     "version": "2.4.0",
     "publishedDate": "2026-09-16T20:08:21.000Z",

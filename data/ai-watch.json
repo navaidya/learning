@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-11-29T01:16:17.000Z",
+    "publishedDate": "2026-11-29T20:26:40.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,22 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "cncf-video-3f1cdf7ce999",
+    "title": "Jonathan Bryce on Human Speed vs Agent Speed at KubeCon + CloudNativeCon",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/shorts/LuNEaxW6emk",
+    "publishedDate": "2026-11-29T15:48:55.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "pydantic-ai-e56c2efea2ec",
@@ -7520,45 +7536,5 @@
     "releaseRelated": true,
     "releaseProject": "pydantic-ai",
     "releaseVersion": "v2.37.0"
-  },
-  {
-    "id": "langfuse-596a4974f33b",
-    "title": "v4.26.0",
-    "summary": "What's Changed Features feat: add API spec previews for pull requests by @wochinge in #16833 feat(traces): link evaluator execution traces by @wochinge in #16839 Fixes fix(evals): avoid reasoning collisions in structured output by @wochinge in #16843 fix(in-app-agent): keep the redirect tool schema within OpenAI's accepted nesting by @DavidTraina in #16809 fix(in-app-agent): keep OpenAI Responses calls stateless by @DavidTraina in #16810 fix(otel): parse prompt version attributes as integers by ",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.26.0",
-    "publishedDate": "2026-08-31T17:53:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "agent-observability",
-      "release"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.26.0"
-  },
-  {
-    "id": "langfuse-ac6b517c8538",
-    "title": "v4.25.0",
-    "summary": "What's Changed Features feat(io-normalization): define normalized I/O contract and projections by @marliessophie in #16216 feat(csv): enhance CSV parsing with error handling for large and malformed files in preview mode by @marliessophie in #16476 feat(query-ast): clean Kysely base for the ClickHouse query AST by @niklassemmler in #16687 feat(sessions): persist header detail visibility by @nimarb in #16779 feat(web): reframe migration headline around the compatibility deadline by @maxdeichmann i",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.25.0",
-    "publishedDate": "2026-08-31T10:42:43.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.25.0"
   }
 ]
