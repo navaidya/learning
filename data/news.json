@@ -7608,6 +7608,26 @@
     "releaseVersion": "v3.0.5"
   },
   {
+    "id": "tempo-d5ac2425cf49",
+    "title": "v2.10.10",
+    "summary": "Security deps: Update Go to 1.26.10 (CVE-2026-111943) (#8146) (@mdisibio)",
+    "source": "Grafana Tempo",
+    "sourceId": "tempo",
+    "url": "https://github.com/grafana/tempo/releases/tag/v2.10.10",
+    "publishedDate": "2026-10-21T14:41:10.000Z",
+    "domain": "tracing",
+    "topics": [
+      "tempo",
+      "tracing",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "tempo",
+    "releaseVersion": "v2.10.10"
+  },
+  {
     "id": "prometheus-bde7fb4f5c9c",
     "title": "v0.315.1",
     "summary": "v0.315.1",
@@ -9809,27 +9829,5 @@
     "importance": "high",
     "architectureShift": true,
     "releaseRelated": false
-  },
-  {
-    "id": "istio-e9de8974e58b",
-    "title": "Istio 1.31.0 Change Notes",
-    "summary": "Traffic Management Improved logging when a Gateway API CRD installed in the cluster is below the minimum version required by this Istio version. The message is now logged at warn level and explains that resources of that kind will not be processed until the CRDs are upgraded. Previously, this was logged at info level and easy to miss, which made TLS passthrough breakage after upgrading to 1.30 with stale CRDs hard to diagnose. Improved istiod scalability in ambient mode by scoping XDS pushes fro",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/news/releases/1.31.x/announcing-1.31/change-notes/",
-    "publishedDate": "2026-08-31T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "istio",
-    "releaseVersion": "1.31.0"
   }
 ]
