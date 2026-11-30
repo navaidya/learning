@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-11-29T20:26:40.000Z",
+    "publishedDate": "2026-11-30T09:52:07.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -7515,26 +7515,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.27.0"
-  },
-  {
-    "id": "pydantic-ai-6e849c9ee8e3",
-    "title": "v2.37.0 (2026-08-31)",
-    "summary": "What's Changed 🚀 Features Add glm-5.3-flash and rework the Z.AI test suite onto cassettes by @dsfaccini in #7887 🐛 Bug Fixes fix: preserve all conditions in pruned span queries by @mikemikimike in #7499 Accept and map Z.AI's non-standard finish_reason values by @zhj12395 in #7685 Emit an AG-UI TEXT_MESSAGE_START for the assistant message that owns a response's tool calls by @dsfaccini in #7699 Route Vertex-vs-Gemini API branches in GoogleModel by client transport instead of provider name by @t",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.37.0",
-    "publishedDate": "2026-09-01T01:48:28.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tracing",
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.37.0"
   }
 ]

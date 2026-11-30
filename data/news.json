@@ -1,5 +1,26 @@
 [
   {
+    "id": "holmesgpt-ba97719b910d",
+    "title": "0.49.0",
+    "summary": "Breaking Change The Holmes HTTP API now requires an API key by default (Helm installs). The chart generates it into the <release>-holmes-api-auth Secret; send it as X-API-Key. Set apiAuth.enabled: false to keep the previous behaviour. See https://holmesgpt.dev/dev/reference/http-api/#authentication for details. What's Changed Add API credentials configuration to the Helm chart by @Avi-Robusta in #2796 Full Changelog: 0.48.0...0.49.0",
+    "source": "HolmesGPT (Robusta)",
+    "sourceId": "holmesgpt",
+    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.49.0",
+    "publishedDate": "2026-11-30T07:54:53.000Z",
+    "domain": "aiops",
+    "topics": [
+      "aiops",
+      "holmesgpt",
+      "robusta",
+      "ai-sre"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "holmesgpt",
+    "releaseVersion": "0.49.0"
+  },
+  {
     "id": "loki-b0bd6e50210b",
     "title": "v4.0.0-rc.6",
     "summary": "4.0.0-rc.6 (2026-11-27) Bug Fixes frontend: Fail requests that cannot be encoded without closing the scheduler stream [release-4.0.0] (#26771) (765282b)",
@@ -7724,24 +7745,6 @@
     "releaseRelated": true,
     "releaseProject": "k8sgpt",
     "releaseVersion": "v0.4.41"
-  },
-  {
-    "id": "openai-d3f519557f32",
-    "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-    "summary": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-    "publishedDate": "2026-10-21T07:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "openai-9201054eeb4c",
