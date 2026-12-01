@@ -1,5 +1,137 @@
 [
   {
+    "id": "cncf-e33d2566bb3f",
+    "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+    "summary": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+    "publishedDate": "2026-11-30T21:25:45.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "vector-bbc48eba0fc1",
+    "title": "v0.63.0",
+    "summary": "The COSE team is happy to announce Vector 0.63.0! 🚀 Vector is a lightweight, ultra-fast tool for building observability pipelines that puts you in control of your data. Thanks to the 21 contributors who made the 32 changes in this release: 1 breaking change 1 security change 4 new features 12 enhancements 14 bug fixes Upgrading to 0.63? Read the upgrade guide. View the full release notes · See upcoming releases on the release calendar.",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/v0.63.0",
+    "publishedDate": "2026-11-30T18:22:23.000Z",
+    "domain": "logging",
+    "topics": [
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector",
+    "releaseVersion": "v0.63.0"
+  },
+  {
+    "id": "opentofu-ad5e6275a344",
+    "title": "v1.13.11",
+    "summary": "SECURITY ADVISORIES: ssh connection for provisioners now uses bastion_host_key correctly instead of using the host_key as it did before. (#4885) ❗ This change can be considered also a breaking change for those that use host_key and bastion configurations. Before this change host_key was used instead of bastion_host_key. If you are in a situation like that, you need to add the bastion_host_key configuration pointing to the same value as host_key. BUG FIXES: Downloading metadata of a provider from",
+    "source": "OpenTofu",
+    "sourceId": "opentofu",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
+    "publishedDate": "2026-11-30T15:11:05.000Z",
+    "domain": "terraform",
+    "topics": [
+      "opentofu",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentofu",
+    "releaseVersion": "v1.13.11"
+  },
+  {
+    "id": "opentofu-7f8832c164c8",
+    "title": "v1.12.13",
+    "summary": "SECURITY ADVISORIES: Upgrade Go toolchain to 1.26.11 to address GO-2026-6859, an HTTP/1 server crash due to a MaxBytesReader header race. (#4831) ssh connection for provisioners now uses bastion_host_key correctly instead of using the host_key as it did before. (#4886) ❗ This change can be considered also a breaking change for those that use host_key and bastion configurations. Before this change host_key was used instead of bastion_host_key. If you are in a situation like that, you need to add ",
+    "source": "OpenTofu",
+    "sourceId": "opentofu",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.13",
+    "publishedDate": "2026-11-30T14:57:26.000Z",
+    "domain": "terraform",
+    "topics": [
+      "opentofu",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentofu",
+    "releaseVersion": "v1.12.13"
+  },
+  {
+    "id": "robusta-56103b02020d",
+    "title": "0.56.0",
+    "summary": "Robusta 0.56.0 This is an important security update. All users of earlier versions should upgrade as soon as possible. This release includes several important security improvements in the Robusta runner and its bundled components, and reduces the permissions the runner has in your cluster by default. Breaking changes In addition to the security improvements, this release changes some default behaviour and removes some legacy functionality. The runner is read-only by default. Actions that change ",
+    "source": "Robusta",
+    "sourceId": "robusta",
+    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.56.0",
+    "publishedDate": "2026-11-30T12:36:09.000Z",
+    "domain": "aiops",
+    "topics": [
+      "robusta",
+      "ai-sre"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "robusta",
+    "releaseVersion": "0.56.0"
+  },
+  {
+    "id": "cncf-d12ddfbb6460",
+    "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+    "summary": "One of KubeVirtBMC’s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+    "publishedDate": "2026-11-30T12:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-56ed04547c65",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "publishedDate": "2026-11-30T08:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "holmesgpt-ba97719b910d",
     "title": "0.49.0",
     "summary": "Breaking Change The Holmes HTTP API now requires an API key by default (Helm installs). The chart generates it into the <release>-holmes-api-auth Secret; send it as X-API-Key. Set apiAuth.enabled: false to keep the previous behaviour. See https://holmesgpt.dev/dev/reference/http-api/#authentication for details. What's Changed Add API credentials configuration to the Helm chart by @Avi-Robusta in #2796 Full Changelog: 0.48.0...0.49.0",
@@ -160,6 +292,23 @@
     "releaseRelated": true,
     "releaseProject": "backstage",
     "releaseVersion": "v1.57.4"
+  },
+  {
+    "id": "cncf-2bae7e3627b6",
+    "title": "Control the harness, own your sovereignty",
+    "summary": "AI has grown up fast. It’s not a lab experiment anymore – it’s running in production, powering real decisions, in every industry one can name. But sit in on any conversation about scaling AI and it...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty/",
+    "publishedDate": "2026-11-27T09:44:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "robusta-4852a0526917",
@@ -7747,6 +7896,43 @@
     "releaseVersion": "v0.4.41"
   },
   {
+    "id": "openai-d3f519557f32",
+    "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
+    "summary": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+    "publishedDate": "2026-10-21T07:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-1de8e62ff715",
+    "title": "Using thousands of AI agents to uncover new leads in biological data",
+    "summary": "See how OpenAI, PerturbAI, and Scripps Research used distributed AI agents to uncover promising research leads in data from millions of brain cells.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+    "publishedDate": "2026-10-21T04:50:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "openai",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "openai-9201054eeb4c",
     "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
     "summary": "Cloudflare uses OpenAI Daybreak to investigate vulnerabilities and propose fixes for review. Its developers use Codex to build faster and improve code quality.",
@@ -7784,6 +7970,27 @@
     "releaseRelated": true,
     "releaseProject": "istio",
     "releaseVersion": "1.31.0"
+  },
+  {
+    "id": "istio-c0476567be45",
+    "title": "Announcing Istio 1.31.3",
+    "summary": "This release contains security fixes. This release note describes what&rsquo;s different between Istio 1.31.2 and 1.31.3. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-008. Removed trust in the compromised eMudhra intermediate CA certificates. The CA bundle in the ubun",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/releases/1.31.x/announcing-1.31.3/",
+    "publishedDate": "2026-10-21T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.31.3"
   },
   {
     "id": "grafana-ed12900797a7",
@@ -9603,233 +9810,5 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry-collector",
     "releaseVersion": "v1.66.0"
-  },
-  {
-    "id": "opentelemetry-collector-452129435f3d",
-    "title": "service/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:14.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-96245c0d4595",
-    "title": "service/telemetry/telemetrytest/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Ftelemetry%2Ftelemetrytest%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:14.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-09ace73f42dc",
-    "title": "service/hostcapabilities/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fhostcapabilities%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:14.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-b253b6f7c4ef",
-    "title": "scraper/xscraper/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fxscraper%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:14.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-27e8101ff5ab",
-    "title": "scraper/scrapertest/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscrapertest%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:14.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-3817287a2603",
-    "title": "scraper/scraperhelper/xscraperhelper/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fxscraperhelper%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:14.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-0ca81176fbbd",
-    "title": "scraper/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:13.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-3562face05c0",
-    "title": "scraper/scraperhelper/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:13.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "opentelemetry-collector-91ac033515ab",
-    "title": "receiver/xreceiver/v0.160.0",
-    "summary": "Module set beta, Version v0.160.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/receiver%2Fxreceiver%2Fv0.160.0",
-    "publishedDate": "2026-09-01T23:39:13.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.160.0"
-  },
-  {
-    "id": "kubernetes-b472f2bbba07",
-    "title": "Kubernetes v1.37: etcd RangeStream Cuts Memory Use on Large List Reads",
-    "summary": "I am excited to announce that etcd RangeStream is graduating to beta in Kubernetes v1.37. Paired with etcd v3.7, it reduces the memory the API server and etcd need to read a large collection, and makes peak usage more predictable. The cost of large readsThe API server serves most list and watch requests from its in-memory watch cache. Populating that cache requires reading a resource's full state from etcd, at startup and on every re-initialization. For a resource with many objects, or large one",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/01/kubernetes-v1-37-etcd-range-stream/",
-    "publishedDate": "2026-09-01T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "hashicorp-ae8486cecd19",
-    "title": "HashiCorp Vault agentic IAM is now generally available",
-    "summary": "HashiCorp Vault Enterprise advances AI agent security with recent enhancements now generally available.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/hashicorp-vault-agentic-iam-is-now-generally-available",
-    "publishedDate": "2026-09-01T16:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp"
   }
 ]

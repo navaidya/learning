@@ -1,12 +1,92 @@
 [
   {
+    "id": "cncf-video-ae53054619ed",
+    "title": "Open Policy Agent. (OPA) Intro & Deep Dive - Sebastian Spaink, Apple & Johan Fylling, Apple",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=hAPMuBgV1Go",
+    "publishedDate": "2026-12-01T03:46:35.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-video-e072e4b1ac38",
+    "title": "When in-toto Met OPA: Turning Attestations into E2E Security &... Snahil Singh & Trishank Kuppusamy",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=Wg7HMxTq_0U",
+    "publishedDate": "2026-12-01T03:09:12.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-video-68d8ad90c893",
+    "title": "Sandbox Your Agents - Jessica Forrester, Red Hat (ASL)",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=7eptMZ5J064",
+    "publishedDate": "2026-12-01T00:51:18.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-video-55928f740197",
+    "title": "Sandbox Your Agents - Jessica Forrester, Red Hat",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=OOj6mOFNGTA",
+    "publishedDate": "2026-12-01T00:50:39.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-video-f07abc57db6d",
+    "title": "Agentic AI, Assembled in the Open - Jorge Palma, Microsoft (ASL)",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=qPo4vWNfxTs",
+    "publishedDate": "2026-12-01T00:30:55.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "pydantic-ai-ec5fb94d76bf",
     "title": "CLAI2 bleeding",
     "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-11-30T09:52:07.000Z",
+    "publishedDate": "2026-12-01T00:07:58.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +97,48 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langfuse-27d75922f9a7",
+    "title": "v4.90.0",
+    "summary": "What's Changed feat(metrics): add a billable-units view to dashboards, Metrics API v2, MCP and monitorsa by @Steffen911 in #20739 feat(ai-gateway): show user spend budget indicator on overview header by @wochinge in #21172 feat(topics): store topic stable IDs in topic filters while displaying live names by @LysanderKie in #21110 fix(mcp): name Basic auth and the setup page in the 401 response by @jannikmaierhoefer in #20995 docs: add Topics (beta) to README core features by @LysanderKie in #2116",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.90.0",
+    "publishedDate": "2026-11-30T17:43:02.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.90.0"
+  },
+  {
+    "id": "langfuse-09e954a4e9c2",
+    "title": "v4.89.0",
+    "summary": "What's Changed perf(web): bound the trace access lookup on events trace routes by @tobi12345 in #20997 chore(app-shell): remove classic/new navigation switch by @nkabardin in #20999 chore: add CODEOWNERS for security-sensitive paths by @maxdeichmann in #20753 feat(topics): show projected billable units in map cost estimates by @LysanderKie in #20998 feat(ai-gateway): add response guardrail support for JSON and SSE outputs by @wochinge in #20979 refactor(query-ast): compile the v2 traces dashboar",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.89.0",
+    "publishedDate": "2026-11-30T14:31:21.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.89.0"
   },
   {
     "id": "cncf-video-3f1cdf7ce999",
@@ -7458,62 +7580,5 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "owasp-genai"
-  },
-  {
-    "id": "nvidia-security-d090814422bb",
-    "title": "Building an Adaptive Agentic Cybersecurity System with NVIDIA Nemotron",
-    "summary": "AI is changing the pace of cybersecurity. Agentic systems can coordinate work and pursue complex objectives over long horizons. Security teams are beginning to...",
-    "source": "NVIDIA Technical Blog",
-    "sourceId": "nvidia-security",
-    "url": "https://developer.nvidia.com/blog/building-an-adaptive-agentic-cybersecurity-system-with-nvidia-nemotron/",
-    "publishedDate": "2026-09-01T17:00:04.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "infrastructure-security",
-      "news",
-      "infrastructure"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-fb29279d1321",
-    "title": "Observing AI Agents with OpenTelemetry",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/shorts/4xqZNRAHl8I",
-    "publishedDate": "2026-09-01T15:13:52.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "langfuse-9d930b2f9078",
-    "title": "v4.27.0",
-    "summary": "What's Changed Features feat(noramlized-io): hook up parser trace io behind feature flag by @marliessophie in #16775 feat(api): add self-hosted API specification renderer by @wochinge in #16845 feat(trace-table): add cached input tokens and cost by @nimarb in #16767 feat(mcp): add evaluator testing tool by @wochinge in #16870 feat(evals): support multimodal inputs by @wochinge in #16675 feat(in-app-agent): prompt cache breakpoints for Claude behind an OpenAI Responses gateway by @DavidTraina in ",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.27.0",
-    "publishedDate": "2026-09-01T10:55:03.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.27.0"
   }
 ]

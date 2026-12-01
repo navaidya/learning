@@ -1,5 +1,29 @@
 [
   {
+    "project": "vector",
+    "version": "v0.63.0",
+    "publishedDate": "2026-11-30T18:22:23.000Z",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/v0.63.0",
+    "sourceId": "vector",
+    "title": "v0.63.0"
+  },
+  {
+    "project": "opentofu",
+    "version": "v1.13.11",
+    "publishedDate": "2026-11-30T15:11:05.000Z",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
+    "sourceId": "opentofu",
+    "title": "v1.13.11"
+  },
+  {
+    "project": "robusta",
+    "version": "0.56.0",
+    "publishedDate": "2026-11-30T12:36:09.000Z",
+    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.56.0",
+    "sourceId": "robusta",
+    "title": "0.56.0"
+  },
+  {
     "project": "holmesgpt",
     "version": "0.49.0",
     "publishedDate": "2026-11-30T07:54:53.000Z",
@@ -22,14 +46,6 @@
     "url": "https://github.com/backstage/backstage/releases/tag/v1.56.7",
     "sourceId": "backstage",
     "title": "v1.56.7"
-  },
-  {
-    "project": "robusta",
-    "version": "0.56.0-alpha",
-    "publishedDate": "2026-11-26T16:14:51.000Z",
-    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.56.0-alpha",
-    "sourceId": "robusta",
-    "title": "0.56.0-alpha"
   },
   {
     "project": "kubernetes-releases",
@@ -78,14 +94,6 @@
     "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.166.0",
     "sourceId": "opentelemetry-collector",
     "title": "v1.72.0/v0.166.0"
-  },
-  {
-    "project": "opentofu",
-    "version": "v1.13.10",
-    "publishedDate": "2026-11-23T19:10:12.000Z",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.10",
-    "sourceId": "opentofu",
-    "title": "v1.13.10"
   },
   {
     "project": "kubernetes",
@@ -142,14 +150,6 @@
     "url": "https://github.com/cilium/cilium/releases/tag/v1.20.5",
     "sourceId": "cilium",
     "title": "1.20.5"
-  },
-  {
-    "project": "vector",
-    "version": "v0.62.0",
-    "publishedDate": "2026-11-16T17:00:40.000Z",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/v0.62.0",
-    "sourceId": "vector",
-    "title": "v0.62.0"
   },
   {
     "project": "helm",
