@@ -1,5 +1,37 @@
 [
   {
+    "project": "argo",
+    "version": "v3.6.4",
+    "publishedDate": "2026-12-02T02:49:15.000Z",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
+    "sourceId": "argo",
+    "title": "v3.6.4"
+  },
+  {
+    "project": "backstage",
+    "version": "v1.58.0-next.1",
+    "publishedDate": "2026-12-01T17:34:57.000Z",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.1",
+    "sourceId": "backstage",
+    "title": "v1.58.0-next.1"
+  },
+  {
+    "project": "prometheus",
+    "version": "v0.317.0-rc.0",
+    "publishedDate": "2026-12-01T14:58:08.000Z",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.0",
+    "sourceId": "prometheus",
+    "title": "v0.317.0-rc.0"
+  },
+  {
+    "project": "loki",
+    "version": "v4.0.0-rc.4",
+    "publishedDate": "2026-12-01T08:14:46.000Z",
+    "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.4",
+    "sourceId": "loki",
+    "title": "v4.0.0-rc.4"
+  },
+  {
     "project": "vector",
     "version": "v0.63.0",
     "publishedDate": "2026-11-30T18:22:23.000Z",
@@ -32,22 +64,6 @@
     "title": "0.49.0"
   },
   {
-    "project": "loki",
-    "version": "v4.0.0-rc.6",
-    "publishedDate": "2026-11-27T16:23:17.000Z",
-    "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6",
-    "sourceId": "loki",
-    "title": "v4.0.0-rc.6"
-  },
-  {
-    "project": "backstage",
-    "version": "v1.56.7",
-    "publishedDate": "2026-11-27T13:56:53.000Z",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.56.7",
-    "sourceId": "backstage",
-    "title": "v1.56.7"
-  },
-  {
     "project": "kubernetes-releases",
     "version": "v1.35.11",
     "publishedDate": "2026-11-25T14:57:49.000Z",
@@ -70,14 +86,6 @@
     "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.15.0",
     "sourceId": "oci-oke",
     "title": "v9.15.0"
-  },
-  {
-    "project": "argo",
-    "version": "v3.5.9",
-    "publishedDate": "2026-11-24T17:59:43.000Z",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.9",
-    "sourceId": "argo",
-    "title": "v3.5.9"
   },
   {
     "project": "crossplane",
@@ -200,14 +208,6 @@
     "title": "CNCF Hits Major Milestones with Global Community Growth, Record Industry Investment and a New Generation of Projects to Build AI Systems in Production"
   },
   {
-    "project": "prometheus",
-    "version": "3.16.0",
-    "publishedDate": "2026-11-05T16:06:52.000Z",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
-    "sourceId": "prometheus",
-    "title": "3.16.0 / 2026-11-04"
-  },
-  {
     "project": "gateway-api",
     "version": "v1.7.0",
     "publishedDate": "2026-10-29T18:19:26.000Z",
@@ -222,22 +222,6 @@
     "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
     "sourceId": "karpenter",
     "title": "v1.15.1"
-  },
-  {
-    "project": "tempo",
-    "version": "v3.1.1",
-    "publishedDate": "2026-10-21T17:02:10.000Z",
-    "url": "https://github.com/grafana/tempo/releases/tag/v3.1.1",
-    "sourceId": "tempo",
-    "title": "v3.1.1"
-  },
-  {
-    "project": "k8sgpt",
-    "version": "v0.4.41",
-    "publishedDate": "2026-10-21T10:16:28.000Z",
-    "url": "https://github.com/k8sgpt-ai/k8sgpt/releases/tag/v0.4.41",
-    "sourceId": "k8sgpt",
-    "title": "v0.4.41"
   },
   {
     "project": "containerd",

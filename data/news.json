@@ -1,5 +1,243 @@
 [
   {
+    "id": "argo-e70ae69816db",
+    "title": "v3.6.4",
+    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.4/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.4/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container imag",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
+    "publishedDate": "2026-12-02T02:49:15.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.6.4"
+  },
+  {
+    "id": "argo-520b0c0f61df",
+    "title": "stable: chore: bump version to 3.6.4 on release-3.6 branch (#31418)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/stable",
+    "publishedDate": "2026-12-01T22:34:28.000Z",
+    "domain": "gitops",
+    "topics": [
+      "argo",
+      "argocd",
+      "gitops"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "3.6.4"
+  },
+  {
+    "id": "argo-db4ef710ca56",
+    "title": "gitops-engine/v3.6.4: chore: bump version to 3.6.4 on release-3.6 branch (#31418)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.4",
+    "publishedDate": "2026-12-01T22:34:28.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.6.4"
+  },
+  {
+    "id": "argo-d709bf083bf3",
+    "title": "v3.5.10",
+    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.5.10/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.5.10/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container im",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.10",
+    "publishedDate": "2026-12-01T21:53:35.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.5.10"
+  },
+  {
+    "id": "argo-c9c214715f72",
+    "title": "v3.4.16",
+    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.4.16/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.4.16/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container im",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.16",
+    "publishedDate": "2026-12-01T21:52:39.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.4.16"
+  },
+  {
+    "id": "kubernetes-59564f37a7c5",
+    "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+    "summary": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, bu",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+    "publishedDate": "2026-12-01T18:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "backstage-6ca390c296ea",
+    "title": "v1.58.0-next.1",
+    "summary": "See docs/releases/v1.58.0-next.1-changelog.md for more information.",
+    "source": "Backstage",
+    "sourceId": "backstage",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.1",
+    "publishedDate": "2026-12-01T17:34:57.000Z",
+    "domain": "platform-engineering",
+    "topics": [
+      "backstage",
+      "developer-portal",
+      "idp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "backstage",
+    "releaseVersion": "v1.58.0-next.1"
+  },
+  {
+    "id": "vector-2a99c7ad6008",
+    "title": "vdev-v0.3.47",
+    "summary": "perf(ci): shard Kubernetes E2E in the merge queue (#27374)",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.47",
+    "publishedDate": "2026-12-01T17:07:41.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector"
+  },
+  {
+    "id": "prometheus-bb5683734d24",
+    "title": "v0.317.0-rc.0",
+    "summary": "v0.317.0-rc.0",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.0",
+    "publishedDate": "2026-12-01T14:58:08.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "v0.317.0-rc.0"
+  },
+  {
+    "id": "prometheus-ae90b85ab92b",
+    "title": "3.17.0-rc.0 / 2026-11-30",
+    "summary": "Prometheus v3.17.0-rc.0 is out for testing 🎉 Across 188 PRs and 362 changed files (+41,942 / -20,606 lines, the largest code diff of the last five minor releases), 71 contributors (including 36 first-time contributors) landed major Remote Write 2.0, metadata, PromQL, and performance improvements 💪🏽 Thanks everyone! ❤️ Highlights Remote Write 2.0 readiness: experimental stateless and stateless-st modes (#20098), per-batch exemplar coalescing onto matching series (#20070), per-field metadata de",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.0",
+    "publishedDate": "2026-12-01T14:55:51.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "3.17.0-rc.0"
+  },
+  {
+    "id": "cncf-20b0b5670f65",
+    "title": "Building secure AI agent infrastructure with OpenShell",
+    "summary": "A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+    "publishedDate": "2026-12-01T10:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "loki-a0e2fcb16785",
+    "title": "v4.0.0-rc.4",
+    "summary": "4.0.0-rc.4 (2026-11-20) ⚠ BREAKING CHANGES limits: Remove unused max_chunks_per_query limit [release-4.0.0] (#26404) Bug Fixes logline: Backport v4 default and YAML config [release-4.0.0] (#26592) (5ca9e5e) logql: Skip every new series once the Logs Drilldown series limit trips [release-4.0.0] (#26434) (1228128) security/UNKNOWN/pkg/push: Update module golang.org/x/net to v0.62.0 [SECURITY] (release-4.0.0) (#26353) (42b3047) security/UNKNOWN/: Update module github.com/andybalholm/brotli to v1.2.",
+    "source": "Grafana Loki",
+    "sourceId": "loki",
+    "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.4",
+    "publishedDate": "2026-12-01T08:14:46.000Z",
+    "domain": "logging",
+    "topics": [
+      "loki",
+      "logging",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "loki",
+    "releaseVersion": "v4.0.0-rc.4"
+  },
+  {
     "id": "cncf-e33d2566bb3f",
     "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
     "summary": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
@@ -669,26 +907,6 @@
     "releaseVersion": "v3.4.15"
   },
   {
-    "id": "argo-520b0c0f61df",
-    "title": "stable: chore: bump version to 3.6.3 on release-3.6 branch (#31243)",
-    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/stable",
-    "publishedDate": "2026-11-24T15:58:12.000Z",
-    "domain": "gitops",
-    "topics": [
-      "argo",
-      "argocd",
-      "gitops"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "3.6.3"
-  },
-  {
     "id": "argo-982a6e67c973",
     "title": "gitops-engine/v3.6.3: chore: bump version to 3.6.3 on release-3.6 branch (#31243)",
     "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
@@ -1327,26 +1545,6 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "cncf"
-  },
-  {
-    "id": "loki-a0e2fcb16785",
-    "title": "v4.0.0-rc.4",
-    "summary": "4.0.0-rc.4 (2026-11-20) ⚠ BREAKING CHANGES limits: Remove unused max_chunks_per_query limit [release-4.0.0] (#26404) Bug Fixes logline: Backport v4 default and YAML config [release-4.0.0] (#26592) (5ca9e5e) logql: Skip every new series once the Logs Drilldown series limit trips [release-4.0.0] (#26434) (1228128) security/UNKNOWN/pkg/push: Update module golang.org/x/net to v0.62.0 [SECURITY] (release-4.0.0) (#26353) (42b3047) security/UNKNOWN/: Update module github.com/andybalholm/brotli to v1.2.",
-    "source": "Grafana Loki",
-    "sourceId": "loki",
-    "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.4",
-    "publishedDate": "2026-11-20T10:31:52.000Z",
-    "domain": "logging",
-    "topics": [
-      "loki",
-      "logging",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "loki",
-    "releaseVersion": "v4.0.0-rc.4"
   },
   {
     "id": "holmesgpt-42cc67095514",
@@ -7718,26 +7916,6 @@
     "releaseVersion": "v3.271.0"
   },
   {
-    "id": "tempo-c4cc570190f5",
-    "title": "v3.1.1",
-    "summary": "Security deps: Update Go to 1.27.3 (CVE-2026-56857, CVE-2026-56866, CVE-2026-78659, CVE-2026-78660, CVE-2026-78663, CVE-2026-78667, CVE-2026-78669, CVE-2026-94439, CVE-2026-94440, CVE-2026-94448, CVE-2026-97030, CVE-2026-97031, CVE-2026-97032, CVE-2026-111943) (#8148) (@mdisibio)",
-    "source": "Grafana Tempo",
-    "sourceId": "tempo",
-    "url": "https://github.com/grafana/tempo/releases/tag/v3.1.1",
-    "publishedDate": "2026-10-21T17:02:10.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tempo",
-      "tracing",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "tempo",
-    "releaseVersion": "v3.1.1"
-  },
-  {
     "id": "prometheus-535b7f92794b",
     "title": "3.15.1 / 2026-10-21",
     "summary": "[SECURITY] Container images: Update CA certificates to distrust \"emSign ECC Root CA - G3\" and \"Comodo AAA Services root\" following the compromise of eMudhra intermediate CA private keys. [SECURITY] Build with Go 1.27.3 to fix vulnerabilities in net/http, net/textproto, crypto/tls and html/template. [SECURITY] Bump golang.org/x/net to v0.60.0 to fix HTTP/2 vulnerabilities (GO-2026-6603, GO-2026-6610, GO-2026-6611, GO-2026-6612, GO-2026-6617).",
@@ -7756,46 +7934,6 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "3.15.1"
-  },
-  {
-    "id": "tempo-db3d5777ee10",
-    "title": "v3.0.5",
-    "summary": "Security deps: Update Go to 1.26.10 (CVE-2026-111943) (#8147) (@mdisibio)",
-    "source": "Grafana Tempo",
-    "sourceId": "tempo",
-    "url": "https://github.com/grafana/tempo/releases/tag/v3.0.5",
-    "publishedDate": "2026-10-21T15:53:57.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tempo",
-      "tracing",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "tempo",
-    "releaseVersion": "v3.0.5"
-  },
-  {
-    "id": "tempo-d5ac2425cf49",
-    "title": "v2.10.10",
-    "summary": "Security deps: Update Go to 1.26.10 (CVE-2026-111943) (#8146) (@mdisibio)",
-    "source": "Grafana Tempo",
-    "sourceId": "tempo",
-    "url": "https://github.com/grafana/tempo/releases/tag/v2.10.10",
-    "publishedDate": "2026-10-21T14:41:10.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tempo",
-      "tracing",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "tempo",
-    "releaseVersion": "v2.10.10"
   },
   {
     "id": "prometheus-bde7fb4f5c9c",
@@ -7839,24 +7977,6 @@
     "releaseVersion": "3.13.5"
   },
   {
-    "id": "opentelemetry-f3c3a7f0f19a",
-    "title": "The Humans of OpenTelemetry - KubeCon Japan 2026",
-    "summary": "We&rsquo;re back with our fifth edition of Humans of OpenTelemetry, and for the first time, from Japan! At KubeCon + CloudNativeCon Japan 2026 in Yokohama, I interviewed OpenTelemetry end users and practitioners from the Japanese cloud native community, and learned how they got involved with OTel: Yuzuru Ohira (LayerX) Chikahisa Mikata (Loglass) Yoshiki Fujikane (CyberAgent) Takashi Okamoto (NTT DATA) Kohei Sugimoto (MIXI) The interviews were conducted in Japanese, and the transcript below is an",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/humans-of-otel-japan/",
-    "publishedDate": "2026-10-21T11:33:27.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
     "id": "prometheus-18695e59ebcc",
     "title": "v0.313.5",
     "summary": "v0.313.5",
@@ -7875,62 +7995,6 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v0.313.5"
-  },
-  {
-    "id": "k8sgpt-31cc07cc431a",
-    "title": "v0.4.41",
-    "summary": "0.4.41 (2026-10-20) Features add Claude 4.5 and 5.x models for Amazon Bedrock (#1819) (a49636c) enable to source customHeaders from the config file (#1339) (37b87f1) prompt to auto-pull missing ollama models (#1766) (e977dc5) Bug Fixes accept an empty storageClassName in StatefulSet claim templates (#1830) (642c3a4) do not report an unsupported KEDA scaleTargetRef as missing (#1831) (7fd1b40) harden completion calls against empty responses and hangs (#1731) (dca17b9) honor matchExpressions in Ne",
-    "source": "K8sGPT",
-    "sourceId": "k8sgpt",
-    "url": "https://github.com/k8sgpt-ai/k8sgpt/releases/tag/v0.4.41",
-    "publishedDate": "2026-10-21T10:16:28.000Z",
-    "domain": "aiops",
-    "topics": [
-      "k8sgpt",
-      "ai-sre"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "k8sgpt",
-    "releaseVersion": "v0.4.41"
-  },
-  {
-    "id": "openai-d3f519557f32",
-    "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-    "summary": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
-    "publishedDate": "2026-10-21T07:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "openai-1de8e62ff715",
-    "title": "Using thousands of AI agents to uncover new leads in biological data",
-    "summary": "See how OpenAI, PerturbAI, and Scripps Research used distributed AI agents to uncover promising research leads in data from millions of brain cells.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
-    "publishedDate": "2026-10-21T04:50:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "openai",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "openai-9201054eeb4c",
@@ -7970,27 +8034,6 @@
     "releaseRelated": true,
     "releaseProject": "istio",
     "releaseVersion": "1.31.0"
-  },
-  {
-    "id": "istio-c0476567be45",
-    "title": "Announcing Istio 1.31.3",
-    "summary": "This release contains security fixes. This release note describes what&rsquo;s different between Istio 1.31.2 and 1.31.3. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-008. Removed trust in the compromised eMudhra intermediate CA certificates. The CA bundle in the ubun",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/news/releases/1.31.x/announcing-1.31.3/",
-    "publishedDate": "2026-10-21T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "istio",
-    "releaseVersion": "1.31.3"
   },
   {
     "id": "grafana-ed12900797a7",
@@ -9771,44 +9814,5 @@
     "releaseRelated": true,
     "releaseProject": "kubernetes",
     "releaseVersion": "v1.37"
-  },
-  {
-    "id": "kubernetes-d1c3bfab278d",
-    "title": "Kubernetes v1.37: Scale Workloads to Zero with HorizontalPodAutoscaler",
-    "summary": "Kubernetes v1.37 includes API support for horizontal autoscaling of workloads down to zero replicas. This feature is now Beta and enabled by default. A HorizontalPodAutoscaler (HPA) that uses a suitable object metric or external metric can now scale a workload to zero replicas, then bring it back when the metric changes. Before v1.37, you needed an add-on or external component, or you had to enable the Alpha feature gate, to scale from zero. It is now part of core Kubernetes. Scaling to zero rem",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/02/kubernetes-v1-37-hpa-scale-to-zero-beta/",
-    "publishedDate": "2026-09-02T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "opentelemetry-collector-83668bcc07fe",
-    "title": "v1.66.0/v0.160.0",
-    "summary": "Images and binaries here: https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.160.0 End User Changelog 🚩 Deprecations 🚩 pkg/confighttp: Deprecate flat keepalive fields in client and server config in favor of the new keepalive section. (#14020) The following client configuration fields are deprecated in favor of the keepalive section: idle_conn_timeout -> keepalive::idle_conn_timeout max_idle_conns -> keepalive::max_idle_conns max_idle_conns_per_host -> keepalive:",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.160.0",
-    "publishedDate": "2026-09-02T14:38:58.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v1.66.0"
   }
 ]

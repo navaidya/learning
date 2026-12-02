@@ -1,5 +1,102 @@
 [
   {
+    "id": "pydantic-ai-ec5fb94d76bf",
+    "title": "CLAI2 bleeding",
+    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+    "publishedDate": "2026-12-02T04:33:06.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langgraph-bcd6f0113ba9",
+    "title": "langgraph-cli==0.4.45",
+    "summary": "Changes since cli==0.4.44 release(cli): 0.4.45 (#9974) feat(cli): accept unchanged create-only flags when updating an Agent Server (#9943)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
+    "publishedDate": "2026-12-01T20:56:52.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "0.4.45"
+  },
+  {
+    "id": "nvidia-security-0e8d132be248",
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+    "source": "NVIDIA Technical Blog",
+    "sourceId": "nvidia-security",
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+    "publishedDate": "2026-12-01T19:58:05.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "infrastructure-security",
+      "news",
+      "infrastructure"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "langfuse-23543e3a572e",
+    "title": "v4.91.0",
+    "summary": "What's Changed Features feat(topics): add cross-facet filtering and map-scoped persistence in Scatter by @LysanderKie in #21082 feat(topics): add global processing toggle and rule roster to settings by @LysanderKie in #21179 feat(evals): show a docs call to action for traces without messages by @marliessophie in #21228 feat(topics): allow deleting live maps and snapshots by @LysanderKie in #21201 feat(native): measure OTEL shadow decode and assembly CPU time by @sumerman in #21239 feat(evals): a",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.91.0",
+    "publishedDate": "2026-12-01T17:28:28.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "agent-observability",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.91.0"
+  },
+  {
+    "id": "langgraph-30e03c91d877",
+    "title": "langgraph==1.2.25",
+    "summary": "Changes since 1.2.24 release(langgraph): 1.2.25 (#9968) fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved (#9772) fix(langgraph): stream tool events live with stream_mode=\"tools\" alone (#9779) fix(langgraph): add \"tools\" to the public StreamMode type (#9778) refactor(langgraph): name the __root__ channel with a ROOT constant (#9775) chore(deps): bump the minor-and-patch group across 1 directory with 8 updates (#9533)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+    "publishedDate": "2026-12-01T15:43:20.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "1.2.25"
+  },
+  {
     "id": "cncf-video-ae53054619ed",
     "title": "Open Policy Agent. (OPA) Intro & Deep Dive - Sebastian Spaink, Apple & Johan Fylling, Apple",
     "source": "CNCF YouTube",
@@ -78,25 +175,6 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
-  },
-  {
-    "id": "pydantic-ai-ec5fb94d76bf",
-    "title": "CLAI2 bleeding",
-    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-01T00:07:58.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai"
   },
   {
     "id": "langfuse-27d75922f9a7",
@@ -7541,44 +7619,5 @@
     "releaseRelated": true,
     "releaseProject": "phoenix",
     "releaseVersion": "v20.6.0"
-  },
-  {
-    "id": "langfuse-8a323940d60c",
-    "title": "v3.225.7",
-    "summary": "What's Changed fix: prevent OTel prototype-chain clobbering on v3 by @sumerman in #16636 fix(blobstorage): suppress sub-second remainder chunk to prevent silent key collision (v3 backport of #16592) by @Steffen911 in #16678 security(api-keys): gate organization API key creation on the admin-api entitlement (v3 backport of #16596) by @Steffen911 in #16679 security(auth)!: reduce default JWT session max age to 14 days (v3 backport of #16593) by @Steffen911 in #16677 ci(preview): share one GitHub e",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v3.225.7",
-    "publishedDate": "2026-09-02T13:13:27.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "agent-observability",
-      "release"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v3.225.7"
-  },
-  {
-    "id": "owasp-genai-67456931ac02",
-    "title": "OWASP GenAI Security Project Unveils 2026 Top 10 for LLM Applications, New Agent Control Standard and Sponsors as Community Tops 30,000 Members",
-    "summary": "OWASP GenAI Security Project Releases 2026 Top 10 for LLM Applications, Debuts Agent Control Standard and New Resources for Securing Generative and Agentic AI F5, WitnessAI, Evoke Security and Mondoo Inc. join as new sponsors as community expands AI security solutions guidance and surpasses 30,000 members WILMINGTON, Del. — Sept. 2, 2026 — The OWASP […] The post OWASP GenAI Security Project Unveils 2026 Top 10 for LLM Applications, New Agent Control Standard and Sponsors as Community Tops 30,000",
-    "source": "OWASP GenAI Security",
-    "sourceId": "owasp-genai",
-    "url": "https://genai.owasp.org/2026/09/01/owasp-genai-security-project-unveils-2026-top-10-for-llm-applications-new-agent-control-standard-and-sponsors-as-community-tops-30000-members/",
-    "publishedDate": "2026-09-02T04:59:10.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-security",
-      "news",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "owasp-genai"
   }
 ]
