@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-02T04:33:06.000Z",
+    "publishedDate": "2026-12-03T07:29:44.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,96 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "cncf-video-06c728a3076c",
+    "title": "Agentic AI: Let’s Build a Reference Architecture, Live? or at Least Try! - Ricardo Rocha, CERN",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=Gm0Hs5quNTE",
+    "publishedDate": "2026-12-02T20:40:19.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-video-57bde5e085ca",
+    "title": "Dockerfiles Made Software Reproducible. What Makes an Agent Reproducible? - Per Krogslund",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=bGJ5NSg1Z5A",
+    "publishedDate": "2026-12-02T20:40:12.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-video-e65de64a7a93",
+    "title": "Scaling Stateful AI Agents on Kubernetes with Agent Substrate",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/shorts/sgDdocSe6tA",
+    "publishedDate": "2026-12-02T19:43:26.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "langfuse-a3c8e7101ef5",
+    "title": "v4.92.0",
+    "summary": "What's Changed Features feat(ui-customization): add LANGFUSE_UI_HIDE_BOOK_A_CALL to hide Book a call links by @nimarb in #21248 feat(billing): show plan activation after returning from CHB checkout by @Steffen911 in #21196 feat(evals): start decision models on trace messages with a single messages key by @marliessophie in #21271 feat: Add SCIM groups by @jordibosch20 in #19134 feat(web): send ClickHouse billing org id on Salesforce org updates by @Steffen911 in #21217 feat: SCIM groups UI by @jo",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.92.0",
+    "publishedDate": "2026-12-02T17:05:32.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.92.0"
+  },
+  {
+    "id": "pydantic-ai-c0b953ae1012",
+    "title": "v2.78.0 (2026-12-02)",
+    "summary": "What's Changed ⚠️ Compatibility Notes Attach a workspace a capability function supplies before for_run, so for_run can read ctx.workspace by @DouweM in #10528 A for_run now sees a workspace a capability function supplies, where it used to see an unattached placeholder. When nothing else supplies the workspace, the run now calls its capability functions before the other capabilities' for_run instead of alongside them, and under durable execution a capability whose for_run reads ctx.workspace only",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
+    "publishedDate": "2026-12-02T16:07:21.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai",
+    "releaseVersion": "v2.78.0"
   },
   {
     "id": "langgraph-bcd6f0113ba9",
@@ -7396,228 +7486,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.29.0"
-  },
-  {
-    "id": "pydantic-ai-a1b9cd3dba1d",
-    "title": "v2.39.0 (2026-09-03)",
-    "summary": "What's Changed 🚀 Features Add OpenAI gpt-6-astra model support by @dsfaccini in #8055 🐛 Bug Fixes Fix the context_subtree() exporter cache and its span-processor leaks by @dsfaccini in #7667 Restore the Instrumentation spec option include_model_request_parameters and sharpen the undeclared-attribute merge error by @DouweM in #8046 Detect Azure content-filter errors for AzureProvider and for AsyncAzureOpenAI clients on OpenAIProvider by @quinnarnold in #7922 Emit speech finalized by a tool call",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.39.0",
-    "publishedDate": "2026-09-04T04:18:52.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tracing",
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.39.0"
-  },
-  {
-    "id": "phoenix-695005611d90",
-    "title": "arize-phoenix-client: v3.4.0",
-    "summary": "3.4.0 (2026-09-03) ⚠ BREAKING CHANGES server: GET /v1/model_providers no longer returns custom providers or a next_cursor, and built-in entries expose provider rather than kind + provider_key. Custom providers move to GET /v1/custom_model_providers. The endpoint is unreleased, so no published client is affected. Features agents: PXI tool to file GitHub issues with a user-supplied token (#15780) (e3b3dd5) app: add Z.ai as a built-in GLM model provider (#15857) (58b7017) client: add prompt deletio",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v3.4.0",
-    "publishedDate": "2026-09-04T02:39:59.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v3.4.0"
-  },
-  {
-    "id": "phoenix-20cebb0a27ca",
-    "title": "arize-phoenix: v20.7.0",
-    "summary": "20.7.0 (2026-09-03) Features server: move the MCP server to FastMCP 4 and the stateless protocol (#15903) (f11c885) Bug Fixes agents: record the tool name on pxi llm tool schemas (#15693) (3f01ebb) mcp/sql: make AnalyticsSqlError a real exception (#15906) (59c7934) model-pricing: sync minimax pricing from LiteLLM (#15901) (e346f8a), closes #15592 Performance Improvements traces: correlate and scope filtered trace query lowering (#15788) (3b73314) Documentation skills: record the unit-test startu",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.7.0",
-    "publishedDate": "2026-09-03T20:59:35.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.7.0"
-  },
-  {
-    "id": "langfuse-373583d7248f",
-    "title": "v4.28.1",
-    "summary": "What's Changed chore(pricing): flag shut-down Gemini 3 Pro/3.1 Flash-Lite previews, refresh audit snapshot by @langfuse-bot in #17004 chore(deps): bump qs to 6.16.0 by @github-actions[bot] in #16988 chore(deps): bump @humanfs/node to 0.16.8 by @github-actions[bot] in #16989 fix(ci): auto run ci on GHA security PRs by @nimarb in #17008 chore(ci): bump corepack to 0.36.0 by @nimarb in #17005 refactor(web): give notifications a feature front door by @nkabardin in #16795 feat(web): expand timeline r",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.28.1",
-    "publishedDate": "2026-09-03T17:54:52.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.28.1"
-  },
-  {
-    "id": "langfuse-65ff686ed251",
-    "title": "v4.28.0",
-    "summary": "Features feat(evals): track judge prompt metadata by @wochinge in #16880 feat(shared): count ClickHouse query outcomes for read SLIs by @Steffen911 in #16777 feat(experiments): add the search bar to the experiments table by @nkabardin in #16756 feat(worker): add Langfuse agent/tools template dashboard by @nmtrang29 in #16597 feat(experiments): filter datasets by name instead of id by @nkabardin in #16762 feat(experiments): unify experiment score filters across levels by @nkabardin in #16764 feat",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.28.0",
-    "publishedDate": "2026-09-03T09:59:37.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.28.0"
-  },
-  {
-    "id": "practical-ai-acad55804706",
-    "title": "Less about Models; More about Architecture",
-    "summary": "As AI moves from experimentation to enterprise deployment, are organizations thinking too much about models and not enough about architecture? In this episode, Daniel and Chris talk with Chetan Gupta, Chief AI Officer at Rackspace, about the evolution from industrial AI and physical AI to today’s enterprise AI landscape. Discover how organizations can navigate the complex AI landscape responsibly and effectively as they think about AI architecture, model deployment, AI governance, and AI soverei",
-    "source": "Practical AI",
-    "sourceId": "practical-ai",
-    "url": "https://share.transistor.fm/s/ec79b4ac",
-    "publishedDate": "2026-09-03T09:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "podcast",
-      "agent-development",
-      "agentic-operations"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "pydantic-ai-ddc7abac3cc7",
-    "title": "v2.38.0 (2026-09-03)",
-    "summary": "What's Changed ⚠️ Compatibility Notes Give one-off capabilities a default id and a combine rule for repeats by @dsfaccini in #7248 🚀 Features Add context_window to ModelProfile and context_window_used to RunContext by @adtyavrdhn in #4611 Add profile flag to reject streams without finish_reason by @jonashaag in #7096 Add gemini-3.8-flash model by @dsfaccini in #8021 Let application code and capabilities emit typed CustomEvents and CapabilityEvents into the run event stream and subscribe with @o",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.38.0",
-    "publishedDate": "2026-09-03T07:48:28.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.38.0"
-  },
-  {
-    "id": "phoenix-cb633c88562d",
-    "title": "@arizeai/phoenix-mcp@4.3.7",
-    "summary": "Patch Changes Updated dependencies [58b7017] @arizeai/phoenix-client@7.8.0",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-mcp%404.3.7",
-    "publishedDate": "2026-09-03T05:50:28.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "4.3.7"
-  },
-  {
-    "id": "phoenix-b58e2e3bd30a",
-    "title": "@arizeai/phoenix-cli@1.17.0",
-    "summary": "Minor Changes 58b7017: Add Z.ai (GLM models) as a built-in OpenAI-compatible model provider (ZAI). Patch Changes Updated dependencies [58b7017] @arizeai/phoenix-client@7.8.0",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.17.0",
-    "publishedDate": "2026-09-03T05:50:25.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "1.17.0"
-  },
-  {
-    "id": "phoenix-fb340c15852d",
-    "title": "@arizeai/phoenix-client@7.8.0",
-    "summary": "Minor Changes 58b7017: Add Z.ai (GLM models) as a built-in OpenAI-compatible model provider (ZAI).",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%407.8.0",
-    "publishedDate": "2026-09-03T05:50:22.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "7.8.0"
-  },
-  {
-    "id": "phoenix-24e63e7ac547",
-    "title": "arize-phoenix: v20.6.0",
-    "summary": "20.6.0 (2026-09-03) Features app: add Z.ai as a built-in GLM model provider (#15857) (58b7017) js: reorganize assistant settings page into topical tabs (#15801) (c41b8b8) playground: add support for Gemini 3.8 Flash (#15885) (20c8be3) server: add DELETE /projects/{project_identifier}/traces (#15409) (bf659ca) Bug Fixes cost: update built-in model token prices (#15839) (466863d) experiments: count dispatched work items as in-flight (#15832) (0d1d92e) server: replace deprecated json_encoders with ",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.6.0",
-    "publishedDate": "2026-09-03T05:50:07.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.6.0"
   }
 ]

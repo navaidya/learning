@@ -1,5 +1,45 @@
 [
   {
+    "project": "prometheus",
+    "version": "v0.313.6",
+    "publishedDate": "2026-12-03T07:47:59.000Z",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.6",
+    "sourceId": "prometheus",
+    "title": "v0.313.6"
+  },
+  {
+    "project": "containerd",
+    "version": "2.4.3",
+    "publishedDate": "2026-12-03T05:42:43.000Z",
+    "url": "https://github.com/containerd/containerd/releases/tag/v2.4.3",
+    "sourceId": "containerd",
+    "title": "containerd 2.4.3"
+  },
+  {
+    "project": "cilium",
+    "version": "1.21.0-pre.5",
+    "publishedDate": "2026-12-03T02:08:04.000Z",
+    "url": "https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5",
+    "sourceId": "cilium",
+    "title": "1.21.0-pre.5"
+  },
+  {
+    "project": "terraform",
+    "version": "v1.17.3",
+    "publishedDate": "2026-12-02T13:43:10.000Z",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+    "sourceId": "terraform",
+    "title": "v1.17.3"
+  },
+  {
+    "project": "pulumi",
+    "version": "v3.279.0",
+    "publishedDate": "2026-12-02T13:25:02.000Z",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.279.0",
+    "sourceId": "pulumi",
+    "title": "v3.279.0"
+  },
+  {
     "project": "argo",
     "version": "v3.6.4",
     "publishedDate": "2026-12-02T02:49:15.000Z",
@@ -8,20 +48,20 @@
     "title": "v3.6.4"
   },
   {
+    "project": "istio",
+    "version": "8.6",
+    "publishedDate": "2026-12-02T00:00:00.000Z",
+    "url": "https://istio.io/latest/news/security/istio-security-2026-010/",
+    "sourceId": "istio",
+    "title": "ISTIO-SECURITY-2026-010"
+  },
+  {
     "project": "backstage",
     "version": "v1.58.0-next.1",
     "publishedDate": "2026-12-01T17:34:57.000Z",
     "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.1",
     "sourceId": "backstage",
     "title": "v1.58.0-next.1"
-  },
-  {
-    "project": "prometheus",
-    "version": "v0.317.0-rc.0",
-    "publishedDate": "2026-12-01T14:58:08.000Z",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.0",
-    "sourceId": "prometheus",
-    "title": "v0.317.0-rc.0"
   },
   {
     "project": "loki",
@@ -70,14 +110,6 @@
     "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11",
     "sourceId": "kubernetes-releases",
     "title": "v1.35.11"
-  },
-  {
-    "project": "pulumi",
-    "version": "v3.278.0",
-    "publishedDate": "2026-11-25T12:39:32.000Z",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.278.0",
-    "sourceId": "pulumi",
-    "title": "v3.278.0"
   },
   {
     "project": "oci-oke",
@@ -152,28 +184,12 @@
     "title": "Introducing GPT-6.2 Astra and Sol"
   },
   {
-    "project": "cilium",
-    "version": "1.20.5",
-    "publishedDate": "2026-11-17T09:53:42.000Z",
-    "url": "https://github.com/cilium/cilium/releases/tag/v1.20.5",
-    "sourceId": "cilium",
-    "title": "1.20.5"
-  },
-  {
     "project": "helm",
     "version": "v4.3.2",
     "publishedDate": "2026-11-16T02:49:16.000Z",
     "url": "https://github.com/helm/helm/releases/tag/v4.3.2",
     "sourceId": "helm",
     "title": "Helm v4.3.2"
-  },
-  {
-    "project": "istio",
-    "version": "1.30",
-    "publishedDate": "2026-11-13T00:00:00.000Z",
-    "url": "https://istio.io/latest/news/support/announcing-1.30-eol/",
-    "sourceId": "istio",
-    "title": "Support for Istio 1.30 ends on the 16th of December, 2026"
   },
   {
     "project": "grafana",
@@ -190,14 +206,6 @@
     "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
     "sourceId": "kyverno",
     "title": "v1.20.0"
-  },
-  {
-    "project": "terraform",
-    "version": "v1.17.2",
-    "publishedDate": "2026-11-11T11:56:51.000Z",
-    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2",
-    "sourceId": "terraform",
-    "title": "v1.17.2"
   },
   {
     "project": "cncf",
@@ -222,13 +230,5 @@
     "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
     "sourceId": "karpenter",
     "title": "v1.15.1"
-  },
-  {
-    "project": "containerd",
-    "version": "2.4.0",
-    "publishedDate": "2026-09-16T20:08:21.000Z",
-    "url": "https://github.com/containerd/containerd/releases/tag/v2.4.0",
-    "sourceId": "containerd",
-    "title": "containerd 2.4.0"
   }
 ]

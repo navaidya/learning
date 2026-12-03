@@ -1,5 +1,258 @@
 [
   {
+    "id": "prometheus-b49e7937de55",
+    "title": "v0.313.6",
+    "summary": "v0.313.6",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.6",
+    "publishedDate": "2026-12-03T07:47:59.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "v0.313.6"
+  },
+  {
+    "id": "prometheus-343b885af1c4",
+    "title": "v3.13.6",
+    "summary": "v3.13.6",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
+    "publishedDate": "2026-12-03T07:45:21.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "v3.13.6"
+  },
+  {
+    "id": "containerd-c8679be2d472",
+    "title": "containerd 2.4.3",
+    "summary": "Welcome to the v2.4.3 release of containerd! The third patch release for containerd 2.4 contains various fixes and updates. Highlights Container Runtime Interface (CRI) Fix image pulls being cancelled for no progress while layers are being unpacked (#14618) Image Distribution Fix image pulls attempting registry hosts configured without pull capability (#14660) Fix image push hanging indefinitely when registry authorization fails (#14448) Image Storage Fix regression where content copy rejected \"",
+    "source": "containerd",
+    "sourceId": "containerd",
+    "url": "https://github.com/containerd/containerd/releases/tag/v2.4.3",
+    "publishedDate": "2026-12-03T05:42:43.000Z",
+    "domain": "containers",
+    "topics": [
+      "containers",
+      "containerd",
+      "runtime"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "containerd",
+    "releaseVersion": "2.4.3"
+  },
+  {
+    "id": "containerd-69c2c6705ea4",
+    "title": "containerd 2.3.8",
+    "summary": "Welcome to the v2.3.8 release of containerd! The eighth patch release for containerd 2.3 contains various fixes and updates. Highlights Container Runtime Interface (CRI) Fix image pulls being cancelled for no progress while layers are being unpacked (#14619) Image Distribution Fix image pulls attempting registry hosts configured without pull capability (#14661) Fix image push hanging indefinitely when registry authorization fails (#14514) Image Storage Fix regression where content copy rejected ",
+    "source": "containerd",
+    "sourceId": "containerd",
+    "url": "https://github.com/containerd/containerd/releases/tag/v2.3.8",
+    "publishedDate": "2026-12-03T05:39:33.000Z",
+    "domain": "containers",
+    "topics": [
+      "containers",
+      "containerd",
+      "runtime"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "containerd",
+    "releaseVersion": "2.3.8"
+  },
+  {
+    "id": "cilium-c7800deafee6",
+    "title": "1.21.0-pre.5",
+    "summary": "Summary of Changes Major Changes: AWS ENI IPAM: ENIs attached by the operator can now use ENA Express, configured with the eni-ena-express option (disabled, enabled or inherit) (#49618, @gurpalw-b2c2) Enable Kubernetes ClusterNetworkPolicy support and operator CRD installation by default (#49500, @TheBeeZee) Minor Changes: Add alpha Network QoS API CRDs (CiliumQoSMechanism, CiliumQoSClass, CiliumQoSPolicy), gated by --enable-qos. (#48105, @saiaunghlyanhtet) Add multi-pool IPAM observability metr",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5",
+    "publishedDate": "2026-12-03T02:08:04.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "ebpf-cilium",
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.21.0-pre.5"
+  },
+  {
+    "id": "grafana-e6bf5a2a98c3",
+    "title": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
+    "summary": "If there was an incident at your company where an agent leaked credentials or took down production, could you immediately confirm the agent wasn’t yours?Could you verify which projects your agent touched, which commands they ran, which tools, skills, or MCP servers they reached for, and what it all cost? Neither could we. The fact is, the least observable software on many developers' laptops these days is the software writing their code. And you don't have to look far to find examples of agents ",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+    "publishedDate": "2026-12-02T17:03:57.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "grafana",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": false
+  },
+  {
+    "id": "cilium-8bb8dc68a2f2",
+    "title": "1.21.0-pre.5",
+    "summary": "Release v1.21.0-pre.5",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5",
+    "publishedDate": "2026-12-02T16:25:40.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.21.0-pre.5"
+  },
+  {
+    "id": "terraform-79a8f0418be9",
+    "title": "v1.17.3",
+    "summary": "1.17.3 (December 2, 2026)",
+    "source": "Terraform",
+    "sourceId": "terraform",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+    "publishedDate": "2026-12-02T13:43:10.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "terraform",
+    "releaseVersion": "v1.17.3"
+  },
+  {
+    "id": "pulumi-840f74343954",
+    "title": "v3.279.0",
+    "summary": "3.279.0 (2026-12-02) Features [cli] Show the Pulumi ESC hint a provider sends when dynamic credentials may help with a failure #25807 [cli] Show occasional product hints at the end of commands, which can be turned off with PULUMI_DISABLE_HINTS, or one at a time with PULUMI_SKIP_HINTS #25602 [cli] Suggest Pulumi Cloud drift detection when pulumi refresh finds drift #25603 [cli/new] Suggest Pulumi agent skills after pulumi new when they aren't installed #25829 [cli/env] Add --output json to pulumi",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.279.0",
+    "publishedDate": "2026-12-02T13:25:02.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.279.0"
+  },
+  {
+    "id": "cncf-dbf7b84820ff",
+    "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
+    "summary": "Why the data had to get better In December 2025 we shared how we built an observability platform with OpenTelemetry (OTel) and a central LGTM backend (Loki, Grafana, Tempo, Mimir). In our second post, we introduced...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
+    "publishedDate": "2026-12-02T12:00:00.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "vector-651802019f4c",
+    "title": "vdev-v0.3.48",
+    "summary": "chore(vdev): run e2e capture finalization in the harness (#27062)",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.48",
+    "publishedDate": "2026-12-02T10:25:10.000Z",
+    "domain": "logging",
+    "topics": [
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector"
+  },
+  {
+    "id": "pulumi-9f7863f11c7f",
+    "title": "sdk/v3.279.0: stop engine from hanging when resource fails (#25842)",
+    "summary": "Currently when a resource fails during up --refresh --run-program, and another resources state depends on it, that results in the engine hanging. This is because the engine calls Skip() on the refresh step, but that doesn't fulfill the promise, so anything depending on it will never be processed. This also happens with resources that are in awaiting state, because we end up with the same mechanism of skipping resources there. Make Skip() and Fail() fulfill/reject the promise, so the goroutine ca",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.279.0",
+    "publishedDate": "2026-12-02T09:21:57.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.279.0"
+  },
+  {
+    "id": "pulumi-4fed47375983",
+    "title": "pkg/v3.279.0: stop engine from hanging when resource fails (#25842)",
+    "summary": "Currently when a resource fails during up --refresh --run-program, and another resources state depends on it, that results in the engine hanging. This is because the engine calls Skip() on the refresh step, but that doesn't fulfill the promise, so anything depending on it will never be processed. This also happens with resources that are in awaiting state, because we end up with the same mechanism of skipping resources there. Make Skip() and Fail() fulfill/reject the promise, so the goroutine ca",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.279.0",
+    "publishedDate": "2026-12-02T09:21:57.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.279.0"
+  },
+  {
     "id": "argo-e70ae69816db",
     "title": "v3.6.4",
     "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.4/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.4/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container imag",
@@ -19,6 +272,109 @@
     "releaseRelated": true,
     "releaseProject": "argo",
     "releaseVersion": "v3.6.4"
+  },
+  {
+    "id": "istio-377827eaf60f",
+    "title": "ISTIO-SECURITY-2026-010",
+    "summary": "Disclosure Details CVE(s) CVSS Impact Score 8.6 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H Affected Releases 1.32.0 1.31.0 to 1.31.4 1.30.0 to 1.30.8 CVE Istio CVEs GHSA-r567-vfff-9c27 (CVSS score 8.6, High): An xDS NACK for a type the stream had never subscribed to caused istiod to dereference a nil watched resource and exit. The request requires no credentials on port 15010 (or any workload identity on port 15012), and repeating it kept the control plane down, disrupting configuration distri",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/security/istio-security-2026-010/",
+    "publishedDate": "2026-12-02T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "8.6"
+  },
+  {
+    "id": "openai-f9f78bf75028",
+    "title": "Momentic builds software tests that adapt as products change",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "publishedDate": "2026-12-02T00:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "openai"
+  },
+  {
+    "id": "istio-c633a8d46dd7",
+    "title": "Announcing Istio 1.32.1",
+    "summary": "This release contains security fixes and bug fixes to improve robustness. This release note describes what&rsquo;s different between Istio 1.32.0 and 1.32.1. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-010. Istio CVEs GHSA-r567-vfff-9c27 (CVSS score 8.6, High): An xD",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/releases/1.32.x/announcing-1.32.1/",
+    "publishedDate": "2026-12-02T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.32.1"
+  },
+  {
+    "id": "istio-c93235d8ed17",
+    "title": "Announcing Istio 1.31.5",
+    "summary": "This release contains security fixes and bug fixes to improve robustness. This release note describes what&rsquo;s different between Istio 1.31.4 and 1.31.5. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-010. Istio CVEs GHSA-r567-vfff-9c27 (CVSS score 8.6, High): An xD",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/releases/1.31.x/announcing-1.31.5/",
+    "publishedDate": "2026-12-02T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.31.5"
+  },
+  {
+    "id": "istio-b6975c7307e1",
+    "title": "Announcing Istio 1.30.9",
+    "summary": "This release contains security fixes and bug fixes to improve robustness. This release note describes what&rsquo;s different between Istio 1.30.8 and 1.30.9. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-010. Istio CVEs GHSA-r567-vfff-9c27 (CVSS score 8.6, High): An xD",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/releases/1.30.x/announcing-1.30.9/",
+    "publishedDate": "2026-12-02T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.30.9"
   },
   {
     "id": "argo-520b0c0f61df",
@@ -7540,129 +7896,6 @@
     "releaseVersion": "v1.20.14"
   },
   {
-    "id": "crossplane-44f25ad65fa4",
-    "title": "v2.2.7",
-    "summary": "v2.2.7 is a patch release scoped to fixing issues reported by users of Crossplane v2.2 and fixing security related issues in Crossplane and its dependencies. 🎉 Highlights Distrust of compromised eMudhra intermediate CAs: Bumps the Go toolchain to 1.26.10, whose crypto/x509 rejects the compromised eMudhra intermediate certificates (CVE-2026-111943), and removes the AAA Certificate Services and emSign ECC Root CA - G3 roots they chain to from the image's CA bundle (#7959). Truncated package downl",
-    "source": "Crossplane",
-    "sourceId": "crossplane",
-    "url": "https://github.com/crossplane/crossplane/releases/tag/v2.2.7",
-    "publishedDate": "2026-10-22T15:50:33.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "crossplane",
-      "platform-engineering",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "crossplane",
-    "releaseVersion": "v2.2.7"
-  },
-  {
-    "id": "crossplane-b4974d7667a5",
-    "title": "v2.3.7",
-    "summary": "v2.3.7 is a patch release scoped to fixing issues reported by users of Crossplane v2.3 and fixing security related issues in Crossplane and its dependencies. 🎉 Highlights Distrust of compromised eMudhra intermediate CAs: Bumps the Go toolchain to 1.26.10, whose crypto/x509 rejects the compromised eMudhra intermediate certificates (CVE-2026-111943), and removes the AAA Certificate Services and emSign ECC Root CA - G3 roots they chain to from the image's CA bundle (#7958). Truncated package downl",
-    "source": "Crossplane",
-    "sourceId": "crossplane",
-    "url": "https://github.com/crossplane/crossplane/releases/tag/v2.3.7",
-    "publishedDate": "2026-10-22T15:50:25.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "crossplane",
-      "platform-engineering",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "crossplane",
-    "releaseVersion": "v2.3.7"
-  },
-  {
-    "id": "crossplane-24ceaaa0aa87",
-    "title": "v2.4.3",
-    "summary": "v2.4.3 is a patch release scoped to fixing issues reported by users of Crossplane v2.4 and fixing security related issues in Crossplane and its dependencies. 🎉 Highlights Distrust of compromised eMudhra intermediate CAs: Bumps the Go toolchain to 1.26.10, whose crypto/x509 rejects the compromised eMudhra intermediate certificates (CVE-2026-111943), and removes the AAA Certificate Services and emSign ECC Root CA - G3 roots they chain to from the image's CA bundle (#7957). Truncated package downl",
-    "source": "Crossplane",
-    "sourceId": "crossplane",
-    "url": "https://github.com/crossplane/crossplane/releases/tag/v2.4.3",
-    "publishedDate": "2026-10-22T15:50:21.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "crossplane",
-      "platform-engineering",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "crossplane",
-    "releaseVersion": "v2.4.3"
-  },
-  {
-    "id": "argo-1710a9f1b956",
-    "title": "v3.6.0-rc3",
-    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.0-rc3/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.0-rc3/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for contai",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.0-rc3",
-    "publishedDate": "2026-10-22T15:38:05.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo-cd",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.6.0-rc3"
-  },
-  {
-    "id": "argo-e5913f308505",
-    "title": "v3.6.0-rc4",
-    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.0-rc4/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.0-rc4/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for contai",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.0-rc4",
-    "publishedDate": "2026-10-22T15:37:23.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo-cd",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.6.0-rc4"
-  },
-  {
-    "id": "argo-10c3447acdf6",
-    "title": "v3.3.18",
-    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.3.18/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.3.18/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container im",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.3.18",
-    "publishedDate": "2026-10-22T15:14:52.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo-cd",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.3.18"
-  },
-  {
     "id": "opentelemetry-1a0053519eda",
     "title": "Strengthening OpenTelemetry security while preserving API stability",
     "summary": "OpenTelemetry has updated its client versioning policy to make room for security fixes that need to change behavior. Stable SDKs and Contrib components, such as instrumentation libraries and exporters, can now make narrowly scoped, necessary security changes in minor or patch releases, even when those changes affect existing users. Public API compatibility remains protected. The intent is to help users receive security improvements within the major version they already use. Some upgrades may req",
@@ -7682,144 +7915,6 @@
     "releaseProject": "opentelemetry"
   },
   {
-    "id": "crossplane-d239bf5aa971",
-    "title": "apis/v2.3.7",
-    "summary": "Release v2.3.7",
-    "source": "Crossplane",
-    "sourceId": "crossplane",
-    "url": "https://github.com/crossplane/crossplane/releases/tag/apis%2Fv2.3.7",
-    "publishedDate": "2026-10-22T13:45:41.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "crossplane",
-      "platform-engineering",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "crossplane",
-    "releaseVersion": "v2.3.7"
-  },
-  {
-    "id": "crossplane-972c83947d0c",
-    "title": "apis/v2.4.3",
-    "summary": "Release v2.4.3",
-    "source": "Crossplane",
-    "sourceId": "crossplane",
-    "url": "https://github.com/crossplane/crossplane/releases/tag/apis%2Fv2.4.3",
-    "publishedDate": "2026-10-22T13:45:40.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "crossplane",
-      "platform-engineering",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "crossplane",
-    "releaseVersion": "v2.4.3"
-  },
-  {
-    "id": "backstage-be5c72e10a29",
-    "title": "v1.56.2",
-    "summary": "This patch release fixes the following issues: Made the @yarnpkg/* dependencies of @backstage/cli-module-package-manager-yarn optional peers, to work around @yarnpkg/core@4.9.2 breaking installation",
-    "source": "Backstage",
-    "sourceId": "backstage",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.56.2",
-    "publishedDate": "2026-10-22T13:10:25.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "platform-engineering",
-      "backstage",
-      "developer-portal",
-      "idp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "backstage",
-    "releaseVersion": "v1.56.2"
-  },
-  {
-    "id": "loki-79dd696b137d",
-    "title": "helm-loki-7.5.0",
-    "summary": "ci(helm): Bump update-helm-repo pin past blocked app-token SHA (#25558)",
-    "source": "Grafana Loki",
-    "sourceId": "loki",
-    "url": "https://github.com/grafana/loki/releases/tag/helm-loki-7.5.0",
-    "publishedDate": "2026-10-22T12:32:03.000Z",
-    "domain": "logging",
-    "topics": [
-      "loki",
-      "logging",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "loki"
-  },
-  {
-    "id": "cncf-1d7bce931aa8",
-    "title": "Filtering and reducing AI agent telemetry with the OpenTelemetry Collector",
-    "summary": "Turn on an AI coding agent’s telemetry and it throws a wall of text at you. It’s expensive to store and what’s worse, you can’t make sense of it. It’s all OpenTelemetry native, though. So you...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/10/22/filtering-and-reducing-ai-agent-telemetry-with-the-opentelemetry-collector/",
-    "publishedDate": "2026-10-22T11:00:00.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "argo-2e6a9f828167",
-    "title": "gitops-engine/v3.6.0-rc4: chore: bump version to 3.6.0-rc4 on release-3.6 branch (#30347)",
-    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.0-rc4",
-    "publishedDate": "2026-10-22T09:53:28.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.6.0-rc4"
-  },
-  {
-    "id": "terraform-9892c42b2137",
-    "title": "v1.17.0",
-    "summary": "1.17.0 (October 21, 2026) NEW FEATURES: Terraform now supports variables and locals in provider requirements (#39153) A new -minimal-refresh planning option has been added, which will only refresh resources that have proposed changes. (#35290) policy: Terraform Policy is now generally available. The -policies flag for plan, apply, and query no longer requires an experimental build or the -allow-experimental-features flag. Query policies evaluate resources discovered by list blocks and report hum",
-    "source": "Terraform",
-    "sourceId": "terraform",
-    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.0",
-    "publishedDate": "2026-10-22T09:46:11.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "terraform",
-    "releaseVersion": "v1.17.0"
-  },
-  {
     "id": "terraform-e3fd31589712",
     "title": "v1.16.7",
     "summary": "1.16.7 (October 22, 2026) BUG FIXES: command/test: Avoid panic when testing schema w/ deprecated values (#39406) NOTES: Terraform is now built with Go 1.26.10, which no longer trusts certificates issued through a set of compromised eMudhra intermediate CAs (CVE-2026-111943) (#39417)",
@@ -7837,83 +7932,6 @@
     "releaseRelated": true,
     "releaseProject": "terraform",
     "releaseVersion": "v1.16.7"
-  },
-  {
-    "id": "oci-oke-625a7665d8f3",
-    "title": "v9.11.0",
-    "summary": "9.11.0 (October 21, 2026) Added Support for Oracle Public Safety and Security (AI-World) OCI OpenSearch remote reindexing support and tests Support for OCI GoldenGate Release 12 connections Support for OCI Console support for Dynamic Resource VM Resource Management Support for GenAI - Bring Your Own Reservations for DAC Support for Include support for PostgreSQL (Changes to existing API/UI-ONLY) Support child tenancy creation with governance options Support for CDB Clone and Snapshot feature for",
-    "source": "OCI / OKE",
-    "sourceId": "oci-oke",
-    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.11.0",
-    "publishedDate": "2026-10-21T22:25:40.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "oci",
-      "oke",
-      "oracle"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "oci-oke",
-    "releaseVersion": "v9.11.0"
-  },
-  {
-    "id": "vector-5409fb7450dd",
-    "title": "vdev-v0.3.34",
-    "summary": "fix(ci): publish complete coverage with suite flags (#26786)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.34",
-    "publishedDate": "2026-10-21T21:28:08.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
-    "id": "pulumi-fa17226b4ba3",
-    "title": "pkg/v3.271.0: Changelog and go.mod updates for v3.271.0 (#25312)",
-    "summary": "Co-authored-by: github-actions github-actions@github.com",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.271.0",
-    "publishedDate": "2026-10-21T18:02:55.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.271.0"
-  },
-  {
-    "id": "pulumi-70be3d0aa2cc",
-    "title": "v3.271.0",
-    "summary": "3.271.0 (2026-10-21) Features [engine] Add an id field to ReadResourceResponse so providers can return a resolved id that differs from the one supplied on the request; SDKs now surface this id via .id and resolve it as unknown when empty during preview #25228 [cli/policy] Create version 2 of the --policy-pack-config format, nesting policy configs under policies and adding an exceptions field #25280 [auto] Add state commands to the generated automation APIs for NodeJS, Python and Go #25071 [auto]",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.271.0",
-    "publishedDate": "2026-10-21T17:20:09.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.271.0"
   },
   {
     "id": "prometheus-535b7f92794b",
@@ -9787,24 +9805,6 @@
     "sourceId": "kubernetes",
     "url": "https://kubernetes.io/blog/2026/09/04/kubernetes-v1-37-rootless-beta/",
     "publishedDate": "2026-09-04T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "kubernetes-90b5ee36e2b9",
-    "title": "Kubernetes v1.37: DRA Updates",
-    "summary": "Kubernetes 1.37 is here and Dynamic Resource Allocation (DRA) keeps pushing past where it started! This release brings DRA Extended Resource support to GA, a milestone the team has been building toward for three straight releases. Several more features graduate to Beta or GA. A fresh batch of alpha features rounds out the release. I'll dive into what's new for DRA in Kubernetes 1.37! What's stable in 1.37DRA Extended Resource support has graduated to GA. This is the mechanism that lets DRA drive",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/03/kubernetes-v1-37-dra-updates/",
-    "publishedDate": "2026-09-03T18:30:00.000Z",
     "domain": "kubernetes",
     "topics": [
       "kubernetes"
