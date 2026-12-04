@@ -1,5 +1,79 @@
 [
   {
+    "id": "grafana-8b113d0944f0",
+    "title": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
+    "summary": "New York is the city that never sleeps, which makes it a fitting home for a community that's always on call. GrafanaCON 2027 is coming to New York City, April 27-29, 2027.Join us at Convene Brookfield Place in Lower Manhattan for our flagship community conference, where you can discover what's new, what’s next, and what's possible in open source observability for the AI era. Come together with observability practitioners, experts, and contributors to tackle hard questions and shape the next chap",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/",
+    "publishedDate": "2026-12-03T19:36:44.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-3ed65d581889",
+    "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
+    "summary": "One of KubeVirtBMC’s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
+    "publishedDate": "2026-12-03T12:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-ec02305e0a9f",
+    "title": "How we measure alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "publishedDate": "2026-12-03T12:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "prometheus-343b885af1c4",
+    "title": "3.13.6 / 2026-12-02",
+    "summary": "[SECURITY] Build with Go 1.26.11 to fix a vulnerability in net/http (GO-2026-6859). [SECURITY] Bump golang.org/x/net to v0.62.0 to fix HTML parsing vulnerabilities (GO-2026-6860, GO-2026-6866). [SECURITY] Bump OpenTelemetry to v1.47.0 to fix an AttributeValueLengthLimit bypass and W3C baggage parsing memory amplification (GO-2026-6974, GO-2026-6975). [SECURITY] Bump github.com/klauspost/compress to v1.20.2 to fix a panic on two-block frames (GO-2026-6865). [SECURITY] Bump google.golang.org/grpc ",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
+    "publishedDate": "2026-12-03T09:50:22.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "3.13.6"
+  },
+  {
     "id": "prometheus-b49e7937de55",
     "title": "v0.313.6",
     "summary": "v0.313.6",
@@ -18,26 +92,6 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v0.313.6"
-  },
-  {
-    "id": "prometheus-343b885af1c4",
-    "title": "v3.13.6",
-    "summary": "v3.13.6",
-    "source": "Prometheus",
-    "sourceId": "prometheus",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
-    "publishedDate": "2026-12-03T07:45:21.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "promql",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "prometheus",
-    "releaseVersion": "v3.13.6"
   },
   {
     "id": "containerd-c8679be2d472",
@@ -7857,45 +7911,6 @@
     "releaseVersion": "2.2"
   },
   {
-    "id": "vector-0e7053730d08",
-    "title": "vdev-v0.3.35",
-    "summary": "chore(vdev): compile integration suites with their own features (#26783)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.35",
-    "publishedDate": "2026-10-22T15:59:44.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
-    "id": "crossplane-d254171565bf",
-    "title": "v1.20.14",
-    "summary": "v1.20.14 is a patch release scoped to fixing security related issues in Crossplane's dependencies. 🎉 Highlights Distrust of compromised eMudhra intermediate CAs: Bumps the Go toolchain to 1.26.10 (#7956), whose crypto/x509 rejects the compromised eMudhra intermediate certificates (CVE-2026-111943), and removes the AAA Certificate Services and emSign ECC Root CA - G3 roots they chain to from the image's CA bundle (#7960, by moving to the latest distroless/static base image). Dependency security ",
-    "source": "Crossplane",
-    "sourceId": "crossplane",
-    "url": "https://github.com/crossplane/crossplane/releases/tag/v1.20.14",
-    "publishedDate": "2026-10-22T15:50:38.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "crossplane",
-      "platform-engineering",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "crossplane",
-    "releaseVersion": "v1.20.14"
-  },
-  {
     "id": "opentelemetry-1a0053519eda",
     "title": "Strengthening OpenTelemetry security while preserving API stability",
     "summary": "OpenTelemetry has updated its client versioning policy to make room for security fixes that need to change behavior. Stable SDKs and Contrib components, such as instrumentation libraries and exporters, can now make narrowly scoped, necessary security changes in minor or patch releases, even when those changes affect existing users. Public API compatibility remains protected. The intent is to help users receive security improvements within the major version they already use. Some upgrades may req",
@@ -9796,23 +9811,5 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v0.313.3"
-  },
-  {
-    "id": "kubernetes-1560f468b87f",
-    "title": "Kubernetes v1.37: KubeletInUserNamespace (aka Rootless mode) Graduates to Beta",
-    "summary": "Kubernetes v1.37 promotes the KubeletInUserNamespace feature gate to beta. With this feature enabled, all of the node components (kubelet, CRI and OCI runtimes, CNI plugins, and kube-proxy) can run as a non-root user on the host, using a Linux user namespace. This technique is also known as rootless mode. The work started as an experiment in 2018, and was merged into Kubernetes v1.22 (2021) as an alpha feature (Kubernetes Enhancement Proposal KEP-2033). This feature should not be confused with u",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/04/kubernetes-v1-37-rootless-beta/",
-    "publishedDate": "2026-09-04T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
   }
 ]

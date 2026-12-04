@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-03T07:29:44.000Z",
+    "publishedDate": "2026-12-04T07:50:40.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langfuse-f885c9f99ce6",
+    "title": "v4.93.0",
+    "summary": "What's Changed fix(web): align facet chevrons and titles with option rows by @nmtrang29 in #21382 fix(query-ast): bind different Map values as separate placeholders by @niklassemmler in #21374 fix(web): soft halo focus state on buttons by @nmtrang29 in #21383 fix(web): input focus state on field-shaped triggers and the panel dropzone by @nmtrang29 in #21376 refactor(query-ast): compile billable units through the AstView driver by @niklassemmler in #21263 perf(events): add a slim by-id identity r",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.93.0",
+    "publishedDate": "2026-12-03T16:40:46.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.93.0"
   },
   {
     "id": "cncf-video-06c728a3076c",
@@ -7406,85 +7426,5 @@
     "releaseRelated": true,
     "releaseProject": "pydantic-ai",
     "releaseVersion": "v2.41.0"
-  },
-  {
-    "id": "pydantic-ai-8bcd7f7d593c",
-    "title": "v2.40.0 (2026-09-04)",
-    "summary": "What's Changed 🚀 Features Add pydantic_ai.prices.update_in_background() by @adtyavrdhn in #4841 Handle barge-in in the session: handle_barge_in=True, interrupt(played_bytes=...), and played_audio_bytes by @DouweM in #7870 Add provider_factory to infer_realtime_model by @DouweM in #8106 Add @agent.on_event for registering event listeners on an Agent by @DouweM in #8101 Add respond= to RealtimeSession.send() and document that a text turn solicits a reply by @DouweM in #8110 Add RealtimeSession.en",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.40.0",
-    "publishedDate": "2026-09-05T00:09:37.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.40.0"
-  },
-  {
-    "id": "phoenix-3523fbf2b8e0",
-    "title": "arize-phoenix: v20.8.0",
-    "summary": "20.8.0 (2026-09-04) Features add MiniMax provider integration (#14310) (7e01ce7) server: add error-status and latency filters to trace list endpoint (#14037) (aea59d7) Bug Fixes deps: update arize-phoenix-client to 3.4.0 (02b1e51) Documentation Add Phoenix release notes — 2026-09-02 (#15841) (1bfd8e8)",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.8.0",
-    "publishedDate": "2026-09-04T18:32:44.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.8.0"
-  },
-  {
-    "id": "langfuse-c604b02b8d7f",
-    "title": "v4.30.0",
-    "summary": "What's Changed Features feat(experiments): rebuild the results grid around the score columns by @nkabardin in #16917 feat(experiments): a worse-than-comparison filter and a score-by-run matrix by @nkabardin in #16918 Fixes / Improvements fix(web): Truncate SelectInput text by @bezbac in #17077 Chores chore(deps): bump uuid to 14.0.2 by @nimarb in #17086 docs(api): advertise self-hosted API reference by @wochinge in #17084 docs(agents): rank by the handbook, and stop inventing staleness by @nkaba",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.30.0",
-    "publishedDate": "2026-09-04T16:02:41.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.30.0"
-  },
-  {
-    "id": "langfuse-b2bd7b568780",
-    "title": "v4.29.0",
-    "summary": "What's Changed Features feat(auth): gate public-API project routes through the policy seam in all migration modes by @marksalpeter in #16661 feat(experiments): replace the chart grid with one compact metric strip by @nkabardin in #16914 feat(experiments): drop the empty Analytics tab, merge the table settings, explain an empty window by @nkabardin in #16915 feat(experiments): make the comparison selectable, grouped and pre-picked by @nkabardin in #16916 feat(evals): track filter analytics by @wo",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.29.0",
-    "publishedDate": "2026-09-04T14:59:04.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.29.0"
   }
 ]

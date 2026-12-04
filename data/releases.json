@@ -1,11 +1,11 @@
 [
   {
     "project": "prometheus",
-    "version": "v0.313.6",
-    "publishedDate": "2026-12-03T07:47:59.000Z",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.6",
+    "version": "3.13.6",
+    "publishedDate": "2026-12-03T09:50:22.000Z",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
     "sourceId": "prometheus",
-    "title": "v0.313.6"
+    "title": "3.13.6 / 2026-12-02"
   },
   {
     "project": "containerd",
