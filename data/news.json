@@ -1,5 +1,259 @@
 [
   {
+    "id": "vector-559a897f3b40",
+    "title": "vdev-v0.3.49",
+    "summary": "fix(vdev): use daemon-side Docker socket mount paths (#27452)",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.49",
+    "publishedDate": "2026-12-04T20:47:49.000Z",
+    "domain": "logging",
+    "topics": [
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector"
+  },
+  {
+    "id": "karpenter-0180914be025",
+    "title": "v1.15.1",
+    "summary": "Old patch release. v1.15.2 is the latest patch for v1.15. Please upgrade. Chores cherrypicks for v1.15.1 (#3463) #3463 (Derek Frank)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
+    "publishedDate": "2026-12-04T19:45:34.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.15.1"
+  },
+  {
+    "id": "karpenter-38a0f6314eef",
+    "title": "v1.15.0",
+    "summary": "Old patch release. v1.15.2 is the latest patch for v1.15. Please upgrade. Features dra prioritized alternatives support (#3142) #3142 (Ryan Mistretta) metrics: add karpenter_pods_disrupted_total counter (#3015) #3015 (praveen9354) metrics: add consolidation_policy and termination_mode labels to disruption metrics (#3179) #3179 (Derek Frank) add VPA prediction controller and store (#3134) #3134 (Jigisha Patil) default pod topology spread awareness (#3205) #3205 (Andrew Mitchell) account for insta",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.0",
+    "publishedDate": "2026-12-04T19:45:33.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.15.0"
+  },
+  {
+    "id": "karpenter-cfdd4a3ab17e",
+    "title": "v1.14.3",
+    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Chores bump go to 1.26.10 and golang.org/x/net to v0.60.0 (release-v1.14.x) (#3454) #3454 (Derek Frank) cherrypicks for v1.14.3 (#3462) #3462 (Derek Frank)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3",
+    "publishedDate": "2026-12-04T19:45:30.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.3"
+  },
+  {
+    "id": "karpenter-a6101ef554fa",
+    "title": "v1.14.2",
+    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Bug Fixes allow enqueue onto NodeRepair controller if label synced after create (#3366) #3366 (Ryan Mistretta) capacity buffer: watch scalableRef workloads so buffers resolve … (#3387) #3387 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.2",
+    "publishedDate": "2026-12-04T19:45:29.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.2"
+  },
+  {
+    "id": "karpenter-397a1d36ba1d",
+    "title": "v1.14.1",
+    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Chores cherrypicks for v1.14.1 (#3238) #3238 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.1",
+    "publishedDate": "2026-12-04T19:45:27.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.1"
+  },
+  {
+    "id": "karpenter-2abcdcd89af1",
+    "title": "v1.14.0",
+    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Features dra allocator implementation (#3082) #3082 (Jason Deal) add zone label to node/nodeclaim lifecycle metrics (#3096) #3096 (Derek Frank) Support CapacityBuffer API (#3028) #3028 (Sumukha Radhakrishna) consolidateAfter now applies to destination nodes during consolidation (#3006) #3006 (Derek Frank) dra consumable capacity + partitionable devices support (#3110) #3110 (Ryan Mistretta) add offering overrides and multi",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.0",
+    "publishedDate": "2026-12-04T19:45:25.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.0"
+  },
+  {
+    "id": "karpenter-76f3d79427de",
+    "title": "v1.15.2",
+    "summary": "Bug Fixes only treat nodes without reschedulable pods as empty (backport #3695 to v1.15.x) (#3717) #3717 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
+    "publishedDate": "2026-12-04T19:41:23.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.15.2"
+  },
+  {
+    "id": "karpenter-883af0581484",
+    "title": "v1.14.4",
+    "summary": "Bug Fixes only treat nodes without reschedulable pods as empty (backport #3695 to v1.14.x) (#3718) #3718 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4",
+    "publishedDate": "2026-12-04T19:41:23.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.4"
+  },
+  {
+    "id": "kubernetes-releases-be9e554fdf1d",
+    "title": "v1.38.0-rc.0",
+    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
+    "source": "Kubernetes Releases",
+    "sourceId": "kubernetes-releases",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0",
+    "publishedDate": "2026-12-04T16:19:04.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes-releases",
+    "releaseVersion": "v1.38.0-rc.0"
+  },
+  {
+    "id": "kubernetes-releases-41742ee0e78c",
+    "title": "v1.39.0-alpha.0",
+    "summary": "Kubernetes rc release v1.39.0-alpha.0",
+    "source": "Kubernetes Releases",
+    "sourceId": "kubernetes-releases",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.39.0-alpha.0",
+    "publishedDate": "2026-12-04T13:48:51.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes-releases",
+    "releaseVersion": "v1.39.0-alpha.0"
+  },
+  {
+    "id": "opentelemetry-119c98c3b6ef",
+    "title": "OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo",
+    "summary": "Getting code from a developer&rsquo;s editor into production means building it, testing it, deploying it, and then understanding how it behaves once it&rsquo;s running. Internal Developer Platforms (IDPs) promise a &ldquo;golden path&rdquo; through all of that, so developers can focus on business logic instead of wiring up tooling. Observability is one important step in that path as it helps to understand what your workloads are doing. But there are too many observability tools to choose from, t",
+    "source": "OpenTelemetry",
+    "sourceId": "opentelemetry",
+    "url": "https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events/",
+    "publishedDate": "2026-12-04T13:14:46.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "otel",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-ed56d830fd59",
+    "title": "CRI-O ended support for container-level restore",
+    "summary": "TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+    "publishedDate": "2026-12-04T12:30:00.000Z",
+    "domain": "containers",
+    "topics": [
+      "containers",
+      "runtime",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "grafana-8b113d0944f0",
     "title": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
     "summary": "New York is the city that never sleeps, which makes it a fitting home for a community that's always on call. GrafanaCON 2027 is coming to New York City, April 27-29, 2027.Join us at Convene Brookfield Place in Lower Manhattan for our flagship community conference, where you can discover what's new, what’s next, and what's possible in open source observability for the AI era. Come together with observability practitioners, experts, and contributors to tackle hard questions and shape the next chap",
@@ -7198,26 +7452,6 @@
     "releaseVersion": "v1.7.0-rc.2"
   },
   {
-    "id": "karpenter-0180914be025",
-    "title": "v1.15.1",
-    "summary": "Chores cherrypicks for v1.15.1 (#3463) #3463 (Derek Frank)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
-    "publishedDate": "2026-10-23T17:31:13.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.15.1"
-  },
-  {
     "id": "openai-298c8de07d18",
     "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
     "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
@@ -7435,26 +7669,6 @@
     "releaseRelated": true,
     "releaseProject": "kyverno",
     "releaseVersion": "v1.19.2"
-  },
-  {
-    "id": "karpenter-cfdd4a3ab17e",
-    "title": "v1.14.3",
-    "summary": "Chores bump go to 1.26.10 and golang.org/x/net to v0.60.0 (release-v1.14.x) (#3454) #3454 (Derek Frank) cherrypicks for v1.14.3 (#3462) #3462 (Derek Frank)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3",
-    "publishedDate": "2026-10-23T00:00:52.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.14.3"
   },
   {
     "id": "istio-30b241750f6a",
@@ -7692,223 +7906,6 @@
     "releaseRelated": true,
     "releaseProject": "etcd",
     "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "etcd-f9b83be8866e",
-    "title": "etcdutl/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/etcdutl%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:24.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "etcd-685ed946a96f",
-    "title": "server/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:22.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "etcd-b16d4bf90564",
-    "title": "client/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/client%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:20.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "etcd-606eff239050",
-    "title": "client/v2.305.35",
-    "summary": "v2.305.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/client%2Fv2.305.35",
-    "publishedDate": "2026-10-22T21:01:18.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v2.305.35"
-  },
-  {
-    "id": "etcd-5e158aad15f5",
-    "title": "client/pkg/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/client%2Fpkg%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:16.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "etcd-703213627215",
-    "title": "raft/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/raft%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:14.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "etcd-7e551855da9d",
-    "title": "pkg/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/pkg%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:12.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "openai-27825e300358",
-    "title": "Build more responsive apps with the Decisions API",
-    "summary": "Fast, focused, low-cost decisions for any application.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/decisions-api",
-    "publishedDate": "2026-10-22T19:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "pulumi-f7d9cc13eb1c",
-    "title": "sdk/v3.272.0: Keep the unknown outputs of remote components (#25291)",
-    "summary": "A remote component's output that depends on a child resource that's awaiting (or failed, or skipped) is unknown during an update, but the calling program saw it as an empty value, so apply callbacks and dependent resources ran too early with the wrong value. The unknown was lost in four places: The Go provider SDK only kept unknowns in its Construct response during previews. The engine only kept unknowns when reading a Construct response during previews. The Go SDK didn't advertise SupportsParti",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.272.0",
-    "publishedDate": "2026-10-22T18:46:43.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.272.0"
-  },
-  {
-    "id": "hashicorp-9c9d59a171e3",
-    "title": "Drive adoption and operations across hybrid environments with Vault",
-    "summary": "Vault 2.2 accelerates adoption with a more intuitive experience for usability and adoption, and consistent secrets and identity security across hybrid environments.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/drive-adoption-and-operations-across-hybrid-environments-with-vault",
-    "publishedDate": "2026-10-22T16:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp",
-    "releaseVersion": "2.2"
-  },
-  {
-    "id": "hashicorp-f7f98c1d0ca9",
-    "title": "Eliminate Secret Zero for on-prem workloads with Vault 2.2",
-    "summary": "Vault 2.2 introduces TPM Support so on-prem applications can authenticate using a virtual TPM, reducing bootstrap credential distribution and the risk of credential reuse from another machine.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/eliminate-secret-zero-for-on-prem-workloads-with-vault",
-    "publishedDate": "2026-10-22T16:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp",
-    "releaseVersion": "2.2"
   },
   {
     "id": "opentelemetry-1a0053519eda",

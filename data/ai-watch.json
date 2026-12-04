@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-04T07:50:40.000Z",
+    "publishedDate": "2026-12-04T21:14:16.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,27 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langfuse-2c09a3c1599d",
+    "title": "v4.94.0",
+    "summary": "What's Changed Features feat(topics): say when clusters were processed and when they run each day by @nimarb in #21425 feat(web): show metadata keys as tracing table columns by @tobi12345 in #21471 feat(sharing): confirm before a trace or session goes public by @AbdallahAHO in #21047 feat(ee): encrypt the S3 event bucket by @Steffen911 in #21198 feat(ai-gateway): add model access policies by @wochinge in #21439 Fixes fix(query-ast): restamp a rewritten tree only when its input was stamped by @ni",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.94.0",
+    "publishedDate": "2026-12-04T11:01:00.000Z",
+    "domain": "tracing",
+    "topics": [
+      "tracing",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.94.0"
   },
   {
     "id": "langfuse-f885c9f99ce6",

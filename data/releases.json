@@ -1,5 +1,21 @@
 [
   {
+    "project": "karpenter",
+    "version": "v1.15.1",
+    "publishedDate": "2026-12-04T19:45:34.000Z",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
+    "sourceId": "karpenter",
+    "title": "v1.15.1"
+  },
+  {
+    "project": "kubernetes-releases",
+    "version": "v1.38.0-rc.0",
+    "publishedDate": "2026-12-04T16:19:04.000Z",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0",
+    "sourceId": "kubernetes-releases",
+    "title": "v1.38.0-rc.0"
+  },
+  {
     "project": "prometheus",
     "version": "3.13.6",
     "publishedDate": "2026-12-03T09:50:22.000Z",
@@ -102,14 +118,6 @@
     "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.49.0",
     "sourceId": "holmesgpt",
     "title": "0.49.0"
-  },
-  {
-    "project": "kubernetes-releases",
-    "version": "v1.35.11",
-    "publishedDate": "2026-11-25T14:57:49.000Z",
-    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11",
-    "sourceId": "kubernetes-releases",
-    "title": "v1.35.11"
   },
   {
     "project": "oci-oke",
@@ -222,13 +230,5 @@
     "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0",
     "sourceId": "gateway-api",
     "title": "v1.7.0"
-  },
-  {
-    "project": "karpenter",
-    "version": "v1.15.1",
-    "publishedDate": "2026-10-23T17:31:13.000Z",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
-    "sourceId": "karpenter",
-    "title": "v1.15.1"
   }
 ]
