@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-04T21:14:16.000Z",
+    "publishedDate": "2026-12-04T23:21:25.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "pydantic-ai-a33f038f902e",
+    "title": "v2.79.0 (2026-12-04)",
+    "summary": "What's Changed 🚀 Features Add FileSystem(max_media_bytes=) to set the largest image, PDF or video read_file returns as the file itself by @DouweM in #15475 Add ConvertFiles, a harness capability that converts images a model can't read into JPEG or PNG by @DouweM in #15514 Load user-global instruction files via RepoContext.extra_sources and Pax repo_context.global_file_paths by @mpfaffenberger in #15906 Combine two WrapUpAtLimits on one agent into one with a default id by @DouweM in #15501 Emit ",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+    "publishedDate": "2026-12-04T21:37:44.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai",
+    "releaseVersion": "v2.79.0"
   },
   {
     "id": "langfuse-2c09a3c1599d",
