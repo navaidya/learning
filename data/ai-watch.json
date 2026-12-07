@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-06T20:01:42.000Z",
+    "publishedDate": "2026-12-07T00:57:05.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -7465,25 +7465,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.31.0"
-  },
-  {
-    "id": "pydantic-ai-49710368f5d7",
-    "title": "v2.41.0 (2026-09-07)",
-    "summary": "What's Changed 🚀 Features Deprecate fallback_model in favor of fallback_subagent_model on ImageGeneration and XSearch by @dsfaccini in #8077 Add openai-codex provider for ChatGPT/Codex subscription authentication by @mpfaffenberger in #7769 Add a direct image generation API with ImageGenerator by @EgonFerri in #5357 🐛 Bug Fixes Report Anthropic native web searches in RequestUsage.details and price them in cost by @adtyavrdhn in #8169 Wrap botocore transport errors in ModelAPIError in BedrockCo",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.41.0",
-    "publishedDate": "2026-09-08T04:15:21.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.41.0"
   }
 ]

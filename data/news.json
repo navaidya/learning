@@ -1,5 +1,45 @@
 [
   {
+    "id": "helm-0d6ac4e5b580",
+    "title": "Helm v4.3.3",
+    "summary": "Helm v4.3.3 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack: for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwj",
+    "source": "Helm",
+    "sourceId": "helm",
+    "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
+    "publishedDate": "2026-12-07T04:16:01.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "helm",
+      "packaging"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "helm",
+    "releaseVersion": "v4.3.3"
+  },
+  {
+    "id": "helm-b62a89bb4299",
+    "title": "Helm v3.22.2",
+    "summary": "Helm v3.22.2 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack: for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mw",
+    "source": "Helm",
+    "sourceId": "helm",
+    "url": "https://github.com/helm/helm/releases/tag/v3.22.2",
+    "publishedDate": "2026-12-07T04:15:22.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "helm",
+      "packaging"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "helm",
+    "releaseVersion": "v3.22.2"
+  },
+  {
     "id": "vector-559a897f3b40",
     "title": "vdev-v0.3.49",
     "summary": "fix(vdev): use daemon-side Docker socket mount paths (#27452)",
@@ -7946,26 +7986,6 @@
     "releaseVersion": "2.2"
   },
   {
-    "id": "hashicorp-f7f98c1d0ca9",
-    "title": "Eliminate Secret Zero for on-prem workloads with Vault 2.2",
-    "summary": "Vault 2.2 introduces TPM Support so on-prem applications can authenticate using a virtual TPM, reducing bootstrap credential distribution and the risk of credential reuse from another machine.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/eliminate-secret-zero-for-on-prem-workloads-with-vault",
-    "publishedDate": "2026-10-22T16:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp",
-    "releaseVersion": "2.2"
-  },
-  {
     "id": "opentelemetry-1a0053519eda",
     "title": "Strengthening OpenTelemetry security while preserving API stability",
     "summary": "OpenTelemetry has updated its client versioning policy to make room for security fixes that need to change behavior. Stable SDKs and Contrib components, such as instrumentation libraries and exporters, can now make narrowly scoped, necessary security changes in minor or patch releases, even when those changes affect existing users. Public API compatibility remains protected. The intent is to help users receive security improvements within the major version they already use. Some upgrades may req",
@@ -9791,23 +9811,5 @@
     "releaseRelated": true,
     "releaseProject": "kubernetes",
     "releaseVersion": "v1.37"
-  },
-  {
-    "id": "cncf-19b2443eed41",
-    "title": "Cloud Native Computing Foundation Announces Karmada Graduation",
-    "summary": "Multi-cluster, multi-cloud Kubernetes orchestration project reaches production maturity as global enterprises scale AI training and inference across hybrid infrastructure Key Highlights SHANGHAI, China – KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China 2026 –...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/announcements/2026/09/07/cloud-native-computing-foundation-announces-karmada-graduation/",
-    "publishedDate": "2026-09-08T02:06:17.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": false
   }
 ]

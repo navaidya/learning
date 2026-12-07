@@ -1,5 +1,13 @@
 [
   {
+    "project": "helm",
+    "version": "v4.3.3",
+    "publishedDate": "2026-12-07T04:16:01.000Z",
+    "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
+    "sourceId": "helm",
+    "title": "Helm v4.3.3"
+  },
+  {
     "project": "karpenter",
     "version": "v1.15.1",
     "publishedDate": "2026-12-04T19:45:34.000Z",
@@ -190,14 +198,6 @@
     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
     "sourceId": "openai",
     "title": "Introducing GPT-6.2 Astra and Sol"
-  },
-  {
-    "project": "helm",
-    "version": "v4.3.2",
-    "publishedDate": "2026-11-16T02:49:16.000Z",
-    "url": "https://github.com/helm/helm/releases/tag/v4.3.2",
-    "sourceId": "helm",
-    "title": "Helm v4.3.2"
   },
   {
     "project": "grafana",
