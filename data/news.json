@@ -1,5 +1,60 @@
 [
   {
+    "id": "terraform-79a8f0418be9",
+    "title": "v1.17.3",
+    "summary": "1.17.3 (December 2, 2026) NOTES: This patch release contains dependency bumps (#39564) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 (#39540).",
+    "source": "Terraform",
+    "sourceId": "terraform",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+    "publishedDate": "2026-12-07T14:06:57.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "terraform",
+    "releaseVersion": "v1.17.3"
+  },
+  {
+    "id": "vector-c8f79121ad7f",
+    "title": "vdev-v0.3.50",
+    "summary": "chore(website): remove unused kubectl.cue and release references (#27…",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.50",
+    "publishedDate": "2026-12-07T13:45:48.000Z",
+    "domain": "logging",
+    "topics": [
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector"
+  },
+  {
+    "id": "cncf-3df8c4caa2a6",
+    "title": "Choosing a vendor-neutral AI coding harness",
+    "summary": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+    "publishedDate": "2026-12-07T12:30:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "helm-0d6ac4e5b580",
     "title": "Helm v4.3.3",
     "summary": "Helm v4.3.3 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack: for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwj",
@@ -486,25 +541,6 @@
     "releaseRelated": true,
     "releaseProject": "cilium",
     "releaseVersion": "1.21.0-pre.5"
-  },
-  {
-    "id": "terraform-79a8f0418be9",
-    "title": "v1.17.3",
-    "summary": "1.17.3 (December 2, 2026)",
-    "source": "Terraform",
-    "sourceId": "terraform",
-    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
-    "publishedDate": "2026-12-02T13:43:10.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "terraform",
-    "releaseVersion": "v1.17.3"
   },
   {
     "id": "pulumi-840f74343954",
@@ -7966,26 +8002,6 @@
     "releaseRelated": false
   },
   {
-    "id": "hashicorp-9c9d59a171e3",
-    "title": "Drive adoption and operations across hybrid environments with Vault",
-    "summary": "Vault 2.2 accelerates adoption with a more intuitive experience for usability and adoption, and consistent secrets and identity security across hybrid environments.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/drive-adoption-and-operations-across-hybrid-environments-with-vault",
-    "publishedDate": "2026-10-22T16:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp",
-    "releaseVersion": "2.2"
-  },
-  {
     "id": "opentelemetry-1a0053519eda",
     "title": "Strengthening OpenTelemetry security while preserving API stability",
     "summary": "OpenTelemetry has updated its client versioning policy to make room for security fixes that need to change behavior. Stable SDKs and Contrib components, such as instrumentation libraries and exporters, can now make narrowly scoped, necessary security changes in minor or patch releases, even when those changes affect existing users. Public API compatibility remains protected. The intent is to help users receive security improvements within the major version they already use. Some upgrades may req",
@@ -9793,23 +9809,5 @@
     "releaseRelated": true,
     "releaseProject": "cilium",
     "releaseVersion": "1.21.0-pre.2"
-  },
-  {
-    "id": "kubernetes-20f9c0303b71",
-    "title": "Kubernetes v1.37: Advancing Workload-Aware Scheduling",
-    "summary": "AI/ML and complex batch workloads continue to push the boundaries of Kubernetes scheduling. Following the foundational workload-centric enhancements introduced in previous releases, Kubernetes v1.37 delivers the next major milestone in the Workload-Aware Scheduling (WAS) journey. In this release, the core Workload and PodGroup APIs—enabling gang scheduling—along with Workload-Aware Preemption (WAP) and shared DRA ResourceClaims for PodGroups, all graduate to Beta, solidifying their role in the K",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/08/kubernetes-v1-37-advancing-workload-aware-scheduling/",
-    "publishedDate": "2026-09-08T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
   }
 ]

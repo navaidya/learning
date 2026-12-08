@@ -1,5 +1,13 @@
 [
   {
+    "project": "terraform",
+    "version": "v1.17.3",
+    "publishedDate": "2026-12-07T14:06:57.000Z",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+    "sourceId": "terraform",
+    "title": "v1.17.3"
+  },
+  {
     "project": "helm",
     "version": "v4.3.3",
     "publishedDate": "2026-12-07T04:16:01.000Z",
@@ -46,14 +54,6 @@
     "url": "https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5",
     "sourceId": "cilium",
     "title": "1.21.0-pre.5"
-  },
-  {
-    "project": "terraform",
-    "version": "v1.17.3",
-    "publishedDate": "2026-12-02T13:43:10.000Z",
-    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
-    "sourceId": "terraform",
-    "title": "v1.17.3"
   },
   {
     "project": "pulumi",

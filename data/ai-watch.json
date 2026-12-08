@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-07T00:57:05.000Z",
+    "publishedDate": "2026-12-08T02:50:14.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langgraph-8879afcda9f0",
+    "title": "langgraph-cli==0.5.0",
+    "summary": "Changes since cli==0.4.45 release(cli): 0.5.0 (#10027) chore(deps): bump the minor-and-patch group across 1 directory with 9 updates (#9988) chore(deps): bump filelock from 4.3.0 to 4.3.3 in /libs/cli (#10042) chore(deps): bump minimatch from 11.0.8 to 11.0.10 in /libs/cli/js-monorepo-example (#10041) chore(deps): bump filelock from 4.2.9 to 4.3.0 in /libs/cli (#10028) fix(cli): avoid Hadolint warnings for local Python packages (#10006) chore(deps): bump the minor-and-patch group across 1 direct",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+    "publishedDate": "2026-12-07T14:57:46.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "0.5.0"
   },
   {
     "id": "cncf-video-4cde7fc0a5fb",
@@ -7259,211 +7279,5 @@
     "releaseRelated": true,
     "releaseProject": "pydantic-ai",
     "releaseVersion": "v2.42.0"
-  },
-  {
-    "id": "phoenix-42ce4631ca73",
-    "title": "arize-phoenix-client: v3.5.0",
-    "summary": "3.5.0 (2026-09-08) Features add MiniMax provider integration (#14310) (7e01ce7) client: add ATIF tracing to Harbor plugin (#15715) (30dccec) client: add error and latency filters to get_traces in python and typescript clients (c839254) Bug Fixes annotations: validate all configured ID columns, not just the first (#15877) (7654185) ci: format client docs and skip fork PR comments (10915f5) Documentation phoenix-client: create_dataset docstring documented dataset_name, param is name (#15950) (3970",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v3.5.0",
-    "publishedDate": "2026-09-08T22:22:38.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tracing",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v3.5.0"
-  },
-  {
-    "id": "phoenix-88aa30e69194",
-    "title": "arize-phoenix: v20.9.0",
-    "summary": "20.9.0 (2026-09-08) Features client: add ATIF tracing to Harbor plugin (#15715) (30dccec) Bug Fixes agents: stop retrying GitHub calls after an authorization failure (#15917) (18fdcd2) cost: update built-in model token prices (#15971) (83855f7) server: remove PEP 765 return in finally from playground_users.get_user (#15964) (9c531a5) traces: count only leaf LLM spans in project token totals (#15913) (38db726) Documentation add Phoenix and AX selector (#15988) (c1288c9) add Simplified Chinese tra",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.9.0",
-    "publishedDate": "2026-09-08T20:56:33.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tracing",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.9.0"
-  },
-  {
-    "id": "phoenix-af18006d221d",
-    "title": "@arizeai/phoenix-mcp@4.3.9",
-    "summary": "Patch Changes Updated dependencies [c839254] @arizeai/phoenix-client@7.10.0",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-mcp%404.3.9",
-    "publishedDate": "2026-09-08T20:45:55.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "4.3.9"
-  },
-  {
-    "id": "phoenix-9f7cb20ee518",
-    "title": "@arizeai/phoenix-cli@1.18.1",
-    "summary": "Patch Changes Updated dependencies [c839254] @arizeai/phoenix-client@7.10.0",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.18.1",
-    "publishedDate": "2026-09-08T20:45:52.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "1.18.1"
-  },
-  {
-    "id": "phoenix-c961c209679a",
-    "title": "@arizeai/phoenix-client@7.10.0",
-    "summary": "Minor Changes c839254: Add error, minLatencyMs, and maxLatencyMs filters to getTraces, matching the query parameters on GET /v1/projects/{id}/traces (requires Phoenix server >= 20.8.0).",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%407.10.0",
-    "publishedDate": "2026-09-08T20:45:49.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "7.10.0"
-  },
-  {
-    "id": "phoenix-d7a81af11b1d",
-    "title": "@arizeai/phoenix-mcp@4.3.8",
-    "summary": "Patch Changes Updated dependencies [bf047af] @arizeai/phoenix-client@7.9.0",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-mcp%404.3.8",
-    "publishedDate": "2026-09-08T17:51:43.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "4.3.8"
-  },
-  {
-    "id": "phoenix-a350dc14a161",
-    "title": "@arizeai/phoenix-cli@1.18.0",
-    "summary": "Minor Changes bf047af: Add Meta (Muse Spark models) as a built-in OpenAI-compatible model provider (META). Patch Changes Updated dependencies [bf047af] @arizeai/phoenix-client@7.9.0",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.18.0",
-    "publishedDate": "2026-09-08T17:51:40.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "1.18.0"
-  },
-  {
-    "id": "phoenix-dd81d3e48952",
-    "title": "@arizeai/phoenix-client@7.9.0",
-    "summary": "Minor Changes bf047af: Add Meta (Muse Spark models) as a built-in OpenAI-compatible model provider (META).",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%407.9.0",
-    "publishedDate": "2026-09-08T17:51:37.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "7.9.0"
-  },
-  {
-    "id": "langfuse-32ebc97b46f4",
-    "title": "v4.32.0",
-    "summary": "What's Changed Features feat(preview): alert when a labeled preview is not serving by @LysanderKie in #17136 feat(worker): emit export data-freshness lag distribution by @niklassemmler in #17177 Fixes / Improvements fix(datasets): read v4 dataset metrics when preview is enabled by @wochinge in #17171 Chores chore(deps): bump undici to 7.29.1 by @github-actions[bot] in #17159 chore(agents): mark Cursor PRs with the cursor label by @nkabardin in #17164 chore(ci): don't run again on no changes by @",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.32.0",
-    "publishedDate": "2026-09-08T12:53:51.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.32.0"
-  },
-  {
-    "id": "langfuse-146786bc7013",
-    "title": "v4.31.0",
-    "summary": "What's Changed Features feat(analytics): instrument the rebuilt experiments UI by @nkabardin in #16919 feat(traces): show cost source in breakdown tooltip by @hassiebp in #17051 feat(api)!: remove unstable evaluation endpoints by @wochinge in #17056 feat(evals): backfill saved evaluators by @wochinge in #17071 feat(shared): tag ClickHouse query outcome metric by table and label events routes by @niklassemmler in #17073 feat(in-app-agent): improve tool payload and evaluator code rendering by @Lys",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.31.0",
-    "publishedDate": "2026-09-08T11:36:56.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.31.0"
   }
 ]
