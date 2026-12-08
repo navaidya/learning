@@ -1,5 +1,84 @@
 [
   {
+    "id": "backstage-12a26b1b1e98",
+    "title": "v1.58.0-next.2",
+    "summary": "See docs/releases/v1.58.0-next.2-changelog.md for more information.",
+    "source": "Backstage",
+    "sourceId": "backstage",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2",
+    "publishedDate": "2026-12-08T18:04:57.000Z",
+    "domain": "platform-engineering",
+    "topics": [
+      "backstage",
+      "developer-portal",
+      "idp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "backstage",
+    "releaseVersion": "v1.58.0-next.2"
+  },
+  {
+    "id": "prometheus-8a3fcc6c0e74",
+    "title": "3.17.0-rc.1 / 2026-12-08",
+    "summary": "Small rc bump to include big opt-in optimization for remote write users 🤗 [FEATURE] Remote Write: Add experimental queue_config.shard_by_labels to shard remote-write queues by configured label values. #20714",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1",
+    "publishedDate": "2026-12-08T16:29:04.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "3.17.0-rc.1"
+  },
+  {
+    "id": "prometheus-ca26fe07fae3",
+    "title": "v0.317.0-rc.1",
+    "summary": "v0.317.0-rc.1",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.1",
+    "publishedDate": "2026-12-08T14:35:00.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "v0.317.0-rc.1"
+  },
+  {
+    "id": "cncf-1092c3047a92",
+    "title": "Is your language runtime part of the app or part of the platform?",
+    "summary": "Most of us never question the first line of a Dockerfile. FROM python:3.13 or FROM eclipse-temurin:25 feels like part of the application. But that line quietly decides who owns the runtime, how fast it gets patched,...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+    "publishedDate": "2026-12-08T12:30:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cncf",
+    "releaseVersion": "3.13"
+  },
+  {
     "id": "terraform-79a8f0418be9",
     "title": "v1.17.3",
     "summary": "1.17.3 (December 2, 2026) NOTES: This patch release contains dependency bumps (#39564) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 (#39540).",
@@ -7964,44 +8043,6 @@
     "releaseVersion": "v3.5.35"
   },
   {
-    "id": "etcd-dc58df1716e4",
-    "title": "etcdctl/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/etcdctl%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:26.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "openai-27825e300358",
-    "title": "Build more responsive apps with the Decisions API",
-    "summary": "Fast, focused, low-cost decisions for any application.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/decisions-api",
-    "publishedDate": "2026-10-22T19:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
     "id": "opentelemetry-1a0053519eda",
     "title": "Strengthening OpenTelemetry security while preserving API stability",
     "summary": "OpenTelemetry has updated its client versioning policy to make room for security fixes that need to change behavior. Stable SDKs and Contrib components, such as instrumentation libraries and exporters, can now make narrowly scoped, necessary security changes in minor or patch releases, even when those changes affect existing users. Public API compatibility remains protected. The intent is to help users receive security improvements within the major version they already use. Some upgrades may req",
@@ -9770,44 +9811,5 @@
     "releaseRelated": true,
     "releaseProject": "kubernetes",
     "releaseVersion": "v1.37"
-  },
-  {
-    "id": "kubernetes-06f4b9d8c79c",
-    "title": "Kubernetes v1.37: Introducing Node Lifecycle Conditions",
-    "summary": "Kubernetes has many ways to describe what is happening on a Node. Readiness, taints, Pod state, labels, annotations, and provider-specific APIs each expose part of the picture. What has been missing is a shared, Kubernetes-owned way to say that a Node is draining, undergoing maintenance, or undergoing Graceful Node Shutdown. Kubernetes v1.37 introduces five well-known Node conditions that provide that description: DrainInProgress Drained MaintenancePlanned MaintenanceInProgress GracefulNodeShutd",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/09/kubernetes-v1-37-node-lifecycle-conditions/",
-    "publishedDate": "2026-09-09T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "cilium-910d05dfd62f",
-    "title": "1.21.0-pre.2",
-    "summary": "Summary of Changes ⚠️ Due to a release issue, the v1.21.0-pre.1 has not been completed, instead we are publishing v1.21.0-pre.2. This changelog contains the changes from v1.21.0-pre.0 to v1.21.0-pre.2 Major Changes: Add support for Gateway API session persistence (#48029, @thorn3r) Allow use of AWS managed prefix lists in Cilium policies. (#45806, @bodgit) Enable BPF masquerading by default (#47631, @pchaigno) network driver: add sriov device manager (#47387, @bersoare) Minor Changes: Add cilium",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.2",
-    "publishedDate": "2026-09-09T11:50:23.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "ebpf-cilium",
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.21.0-pre.2"
   }
 ]

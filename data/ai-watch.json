@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-08T02:50:14.000Z",
+    "publishedDate": "2026-12-08T18:27:22.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,110 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langfuse-7dd4566e035e",
+    "title": "v4.95.0",
+    "summary": "What's Changed Features feat(topics): filter Open in Tracing to root observations by default by @LysanderKie in #21480 feat(billing): store the cancellation reason and record billing events by @AbdallahAHO in #21090 feat(mcp)!: use versioned widgets for external dashboard authoring by @nkabardin in #21540 feat(audit-logs): download organization audit logs as CSV, JSON or JSONL by @Steffen911 in #21418 feat(billing): show the plan as a card and open the plans from a link by @AbdallahAHO in #21092",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.95.0",
+    "publishedDate": "2026-12-08T16:03:35.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.95.0"
+  },
+  {
+    "id": "phoenix-20f39fbb0924",
+    "title": "arize-phoenix: v22.2.0",
+    "summary": "22.2.0 (2026-12-08) Features cli: add --error / --no-error filters to px trace list (#18378) (1c9f6f0) cli: add px dataset upload command (#18377) (7f907c2) cli: add px prompt create (#17757) (bac887a) evals: language detection (#15023) (c55e498) evals: Sentiment Evaluator (#17034) (0ff4e70) mcp: serve Phoenix skills with the MCP Skills extension (SEP-2640) (#18335) (3f645f3) prompts: create prompt versions with tags atomically (#18185) (78526fd) spans: sort the span list endpoints by more field",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.2.0",
+    "publishedDate": "2026-12-08T09:21:38.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v22.2.0"
+  },
+  {
+    "id": "phoenix-65059475c2c8",
+    "title": "@arizeai/phoenix-cli@1.26.0",
+    "summary": "Minor Changes 7f907c2: Add px dataset upload <file> to create a dataset from a CSV, JSONL, JSON, or Arrow file, or to add examples to one with --append. The format is detected from the file extension and can be overridden with --file-format. A file with no rows is refused instead of creating an empty dataset, an append that matches only existing examples says so, and progress output shows the row count, file size, and elapsed time. bac887a: feat(cli): add px prompt create, which creates a prompt",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.26.0",
+    "publishedDate": "2026-12-08T08:06:17.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "1.26.0"
+  },
+  {
+    "id": "phoenix-5e2035d22b75",
+    "title": "@arizeai/phoenix-evals@2.9.0",
+    "summary": "Minor Changes d4c40ea: Classify multiple criteria in one request. createClassificationEvaluator now also accepts a list of criteria as choices, each with a name, an instruction, labels mapped to optional descriptions, an optional scoreMap and an optional optimizationDirection. It returns a CriteriaClassificationEvaluator whose evaluate resolves to one CriterionResult per criterion. Labels stay constrained to each criterion's labels in the structured-output schema, and a criterion that fails (an ",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.9.0",
+    "publishedDate": "2026-12-08T08:06:14.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "2.9.0"
+  },
+  {
+    "id": "phoenix-8f17ca64766f",
+    "title": "@arizeai/phoenix-client@8.1.0",
+    "summary": "Minor Changes d4c40ea: runExperiment, evaluateExperiment and resumeEvaluation accept a phoenix-evals criteria classification evaluator and record one evaluation per criterion, named after the criterion. A criterion that could not be classified is recorded with no score or label, its reason as the explanation and failure_kind in the metadata. resumeEvaluation re-runs the evaluator when any of its criteria's evaluations is missing or errored. da8995e: Add getModelProviders under the models subpath",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.1.0",
+    "publishedDate": "2026-12-08T08:06:11.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "8.1.0"
   },
   {
     "id": "langgraph-8879afcda9f0",
@@ -7219,65 +7323,5 @@
     "releaseRelated": true,
     "releaseProject": "phoenix",
     "releaseVersion": "2.5.0"
-  },
-  {
-    "id": "langfuse-03d1613d7626",
-    "title": "v4.33.0",
-    "summary": "What's Changed Features feat(public-api): optional startTime on GET /observations/{id} by @niklassemmler in #17193 feat(filters): surface has:/-has: while typing a nullable field name by @nkabardin in #16725 feat(web): add source promt name to playground window content by @tobi12345 in #17248 Fixes / Improvements fix(clickhouse): classify memory limit variants as ClickHouseResourceError by @niklassemmler in #17194 fix(blob-export): start full-history exports at the real data minimum by @niklasse",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.33.0",
-    "publishedDate": "2026-09-09T16:04:02.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.33.0"
-  },
-  {
-    "id": "falco-66daddf15abc",
-    "title": "0.45.0-rc1",
-    "summary": "update(userspace/engine): bump engine version to 0.65.0 Bumping libs to `0.26.0-rc1` moves the driver `SCHEMA_VERSION` from `4.5.1` to `4.5.2`, which changes the engine checksum. The engine version must be bumped accordingly. Signed-off-by: Leonardo Grasso <me@leonardograsso.com>",
-    "source": "Falco",
-    "sourceId": "falco",
-    "url": "https://github.com/falcosecurity/falco/releases/tag/0.45.0-rc1",
-    "publishedDate": "2026-09-09T09:42:42.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "infrastructure-security",
-      "release",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "falco",
-    "releaseVersion": "0.45.0-rc1"
-  },
-  {
-    "id": "pydantic-ai-a1613b1e84f4",
-    "title": "v2.42.0 (2026-09-08)",
-    "summary": "What's Changed ⚠️ Compatibility Notes Reject invalid DeferredToolResults.approvals values by @adtyavrdhn in #8081 🚀 Features Add a GitHubCopilotProvider for GitHub Copilot's OpenAI-compatible API by @dsfaccini in #8059 🐛 Bug Fixes Honor anthropic_disallows_sampling_settings in BedrockConverseModel by @rscholz98 in #7961 Resolve non-object $ref definitions inline in code-mode function signatures by @pydanty in #8056 Validate ToolReturnContent without a Python call per JSON node by @dsfaccini in",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.42.0",
-    "publishedDate": "2026-09-09T03:33:32.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.42.0"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "project": "backstage",
+    "version": "v1.58.0-next.2",
+    "publishedDate": "2026-12-08T18:04:57.000Z",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2",
+    "sourceId": "backstage",
+    "title": "v1.58.0-next.2"
+  },
+  {
+    "project": "prometheus",
+    "version": "3.17.0-rc.1",
+    "publishedDate": "2026-12-08T16:29:04.000Z",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1",
+    "sourceId": "prometheus",
+    "title": "3.17.0-rc.1 / 2026-12-08"
+  },
+  {
+    "project": "cncf",
+    "version": "3.13",
+    "publishedDate": "2026-12-08T12:30:00.000Z",
+    "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+    "sourceId": "cncf",
+    "title": "Is your language runtime part of the app or part of the platform?"
+  },
+  {
     "project": "terraform",
     "version": "v1.17.3",
     "publishedDate": "2026-12-07T14:06:57.000Z",
@@ -30,14 +54,6 @@
     "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0",
     "sourceId": "kubernetes-releases",
     "title": "v1.38.0-rc.0"
-  },
-  {
-    "project": "prometheus",
-    "version": "3.13.6",
-    "publishedDate": "2026-12-03T09:50:22.000Z",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
-    "sourceId": "prometheus",
-    "title": "3.13.6 / 2026-12-02"
   },
   {
     "project": "containerd",
@@ -78,14 +94,6 @@
     "url": "https://istio.io/latest/news/security/istio-security-2026-010/",
     "sourceId": "istio",
     "title": "ISTIO-SECURITY-2026-010"
-  },
-  {
-    "project": "backstage",
-    "version": "v1.58.0-next.1",
-    "publishedDate": "2026-12-01T17:34:57.000Z",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.1",
-    "sourceId": "backstage",
-    "title": "v1.58.0-next.1"
   },
   {
     "project": "loki",
@@ -214,14 +222,6 @@
     "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
     "sourceId": "kyverno",
     "title": "v1.20.0"
-  },
-  {
-    "project": "cncf",
-    "version": "5.5",
-    "publishedDate": "2026-11-10T16:00:00.000Z",
-    "url": "https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/",
-    "sourceId": "cncf",
-    "title": "CNCF Hits Major Milestones with Global Community Growth, Record Industry Investment and a New Generation of Projects to Build AI Systems in Production"
   },
   {
     "project": "gateway-api",
