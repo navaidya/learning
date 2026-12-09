@@ -1,5 +1,119 @@
 [
   {
+    "id": "oci-oke-efeeabe6b002",
+    "title": "v9.16.0",
+    "summary": "9.16.0 (December 9, 2026) Added Support caller-supplied OKE ServiceAccount tokens Optimize in-process provider execution Support public OCI provider package Support for ADB-S: NewDev - Autonomous AI Vector Database Customer-initiated DenseIO diagnostic reboot support with explicit local NVMe data-loss acknowledgement Support for Deprecate optional field kmsKeyId in UpdateFusionEnvironment API Support for PostgreSQL Auto Scaling Support for Data Safe - Audit Trails management for Target Database ",
+    "source": "OCI / OKE",
+    "sourceId": "oci-oke",
+    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.16.0",
+    "publishedDate": "2026-12-09T09:28:30.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "oci",
+      "oke",
+      "oracle"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "oci-oke",
+    "releaseVersion": "v9.16.0"
+  },
+  {
+    "id": "vector-886c85e1ee98",
+    "title": "vdev-v0.3.51",
+    "summary": "fix(ci): retry package publisher reads and remove cutover flag (#27486)",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.51",
+    "publishedDate": "2026-12-09T00:39:39.000Z",
+    "domain": "logging",
+    "topics": [
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector"
+  },
+  {
+    "id": "kubernetes-releases-aec536b2b793",
+    "title": "v1.35.12",
+    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
+    "source": "Kubernetes Releases",
+    "sourceId": "kubernetes-releases",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
+    "publishedDate": "2026-12-09T00:35:58.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes-releases",
+    "releaseVersion": "v1.35.12"
+  },
+  {
+    "id": "kubernetes-releases-8b111298c4a4",
+    "title": "v1.36.8",
+    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
+    "source": "Kubernetes Releases",
+    "sourceId": "kubernetes-releases",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8",
+    "publishedDate": "2026-12-09T00:35:03.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes-releases",
+    "releaseVersion": "v1.36.8"
+  },
+  {
+    "id": "kubernetes-releases-c8127f183ae2",
+    "title": "v1.37.4",
+    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
+    "source": "Kubernetes Releases",
+    "sourceId": "kubernetes-releases",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+    "publishedDate": "2026-12-09T00:34:31.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes-releases",
+    "releaseVersion": "v1.37.4"
+  },
+  {
+    "id": "opentelemetry-3d9262cd99ed",
+    "title": "Signed OpenTelemetry packages for Linux, now at packages.opentelemetry.io",
+    "summary": "In July, we announced the first OpenTelemetry system packages for Linux hosts: install one package, restart your Java, .NET, Node.js, or Python applications, and they are automatically instrumented. That post came with two caveats. The repositories were hosted on GitHub Pages, which is not meant for production workloads, and the packages were not signed, so the install instructions told APT and DNF to skip signature checks. Both caveats are now resolved. The packages are built and signed by a ho",
+    "source": "OpenTelemetry",
+    "sourceId": "opentelemetry",
+    "url": "https://opentelemetry.io/blog/2026/packages-opentelemetry-io/",
+    "publishedDate": "2026-12-08T23:18:28.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "otel",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "backstage-12a26b1b1e98",
     "title": "v1.58.0-next.2",
     "summary": "See docs/releases/v1.58.0-next.2-changelog.md for more information.",
@@ -18,6 +132,24 @@
     "releaseRelated": true,
     "releaseProject": "backstage",
     "releaseVersion": "v1.58.0-next.2"
+  },
+  {
+    "id": "kubernetes-c47852bc8e5c",
+    "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+    "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready. Kueue v0.21 adds a CapacityBuffer admission check, an alpha feature that closes this gap. Kueue now asks the autoscaler for capacity through the Ca",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+    "publishedDate": "2026-12-08T18:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v0.21"
   },
   {
     "id": "prometheus-8a3fcc6c0e74",
@@ -426,6 +558,46 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
+  },
+  {
+    "id": "hashicorp-70c7d7c5f7fb",
+    "title": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
+    "summary": "NSA's December 2026 advisory lists 6 actions toward post-quantum crypto. See how Consul 2.1 X25519MLKEM768 TLS maps to each, and why key exchange is first.",
+    "source": "HashiCorp",
+    "sourceId": "hashicorp",
+    "url": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2",
+    "publishedDate": "2026-12-04T08:00:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "vault",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "hashicorp",
+    "releaseVersion": "2.1"
+  },
+  {
+    "id": "hashicorp-abdab0235a88",
+    "title": "How Do You Turn On Post-Quantum TLS in Consul 2.1? Part 2: A Step-by-Step Guide",
+    "summary": "Enable X25519MLKEM768 hybrid key exchange in Consul 2.1 in 6 steps: inventory, upgrade, mesh TLS, agent TLS, verify the negotiated group, and roll back safely.",
+    "source": "HashiCorp",
+    "sourceId": "hashicorp",
+    "url": "https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide",
+    "publishedDate": "2026-12-04T08:00:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "vault",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "hashicorp",
+    "releaseVersion": "2.1"
   },
   {
     "id": "grafana-8b113d0944f0",
@@ -1187,6 +1359,28 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
+  },
+  {
+    "id": "hashicorp-c29634ec0e17",
+    "title": "Boundary 1.2 secures and enforces guardrails for AI agent access",
+    "summary": "Boundary 1.2 enhances secure infrastructure access for AI agents, machine, and non-human users with a public preview of JWT authentication.",
+    "source": "HashiCorp",
+    "sourceId": "hashicorp",
+    "url": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
+    "publishedDate": "2026-11-30T08:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "terraform",
+      "vault",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "hashicorp",
+    "releaseVersion": "1.2"
   },
   {
     "id": "holmesgpt-ba97719b910d",
@@ -7843,204 +8037,6 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
-  },
-  {
-    "id": "etcd-8adf60e73140",
-    "title": "v3.7.3",
-    "summary": "Please check out CHANGELOG for a full list of changes. And make sure to read upgrade guide before upgrading etcd (there may be breaking changes). For installation guides, please check out play.etcd.io and operating etcd. Latest support status for common architectures and operating systems can be found at supported platforms. Linux ETCD_VER=v3.7.3 # choose either URL GOOGLE_URL=https://storage.googleapis.com/etcd GITHUB_URL=https://github.com/etcd-io/etcd/releases/download DOWNLOAD_URL=${GOOGLE_U",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.3",
-    "publishedDate": "2026-10-22T23:12:51.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.7.3"
-  },
-  {
-    "id": "etcd-4ce165b63c6f",
-    "title": "tests/v3.7.3",
-    "summary": "v3.7.3",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.7.3",
-    "publishedDate": "2026-10-22T23:03:11.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.7.3"
-  },
-  {
-    "id": "etcd-67635dd9bcab",
-    "title": "server/v3.7.3",
-    "summary": "v3.7.3",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.7.3",
-    "publishedDate": "2026-10-22T23:03:05.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.7.3"
-  },
-  {
-    "id": "etcd-44de31e4eac3",
-    "title": "v3.6.16",
-    "summary": "Please check out CHANGELOG for a full list of changes. And make sure to read upgrade guide before upgrading etcd (there may be breaking changes). For installation guides, please check out play.etcd.io and operating etcd. Latest support status for common architectures and operating systems can be found at supported platforms. Linux ETCD_VER=v3.6.16 # choose either URL GOOGLE_URL=https://storage.googleapis.com/etcd GITHUB_URL=https://github.com/etcd-io/etcd/releases/download DOWNLOAD_URL=${GOOGLE_",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.6.16",
-    "publishedDate": "2026-10-22T23:00:22.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.6.16"
-  },
-  {
-    "id": "etcd-0886fd624661",
-    "title": "tests/v3.6.16",
-    "summary": "v3.6.16",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.6.16",
-    "publishedDate": "2026-10-22T22:54:42.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.6.16"
-  },
-  {
-    "id": "etcd-7bd43507e789",
-    "title": "server/v3.6.16",
-    "summary": "v3.6.16",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.6.16",
-    "publishedDate": "2026-10-22T22:54:36.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.6.16"
-  },
-  {
-    "id": "pulumi-b1904c1e6917",
-    "title": "pkg/v3.272.0: Changelog and go.mod updates for v3.272.0 (#25352)",
-    "summary": "Co-authored-by: github-actions github-actions@github.com",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.272.0",
-    "publishedDate": "2026-10-22T22:07:54.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.272.0"
-  },
-  {
-    "id": "etcd-c20d0d9a2baf",
-    "title": "v3.5.35",
-    "summary": "Please check out CHANGELOG for a full list of changes. And make sure to read upgrade guide before upgrading etcd (there may be breaking changes). For installation guides, please check out play.etcd.io and operating etcd. Latest support status for common architectures and operating systems can be found at supported platforms. Linux ETCD_VER=v3.5.35 # choose either URL GOOGLE_URL=https://storage.googleapis.com/etcd GITHUB_URL=https://github.com/etcd-io/etcd/releases/download DOWNLOAD_URL=${GOOGLE_",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.5.35",
-    "publishedDate": "2026-10-22T21:36:15.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
-  },
-  {
-    "id": "pulumi-7f29a3b20de3",
-    "title": "v3.272.0",
-    "summary": "3.272.0 (2026-10-22) Features [cli/display] Collapse policy violations that an exception exempts under Policies: into one line per policy, and add --show-policy-exceptions to up and preview to list them with their exceptions #25290 [engine] Add an AwaitError provider protocol error indicating an operation needs to be awaited; the deployment continues, the resource's outputs are unknown, and the CLI exits with the dedicated ExitAwaitError code (10) #25278 [cli/env] Add pulumi env change-request c",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.272.0",
-    "publishedDate": "2026-10-22T21:29:34.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.272.0"
-  },
-  {
-    "id": "etcd-e7b466300f61",
-    "title": "tests/v3.5.35",
-    "summary": "v3.5.35",
-    "source": "etcd",
-    "sourceId": "etcd",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.5.35",
-    "publishedDate": "2026-10-22T21:01:29.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "etcd",
-      "kubernetes",
-      "control-plane"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "etcd",
-    "releaseVersion": "v3.5.35"
   },
   {
     "id": "opentelemetry-1a0053519eda",

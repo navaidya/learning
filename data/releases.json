@@ -1,11 +1,35 @@
 [
   {
+    "project": "oci-oke",
+    "version": "v9.16.0",
+    "publishedDate": "2026-12-09T09:28:30.000Z",
+    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.16.0",
+    "sourceId": "oci-oke",
+    "title": "v9.16.0"
+  },
+  {
+    "project": "kubernetes-releases",
+    "version": "v1.35.12",
+    "publishedDate": "2026-12-09T00:35:58.000Z",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
+    "sourceId": "kubernetes-releases",
+    "title": "v1.35.12"
+  },
+  {
     "project": "backstage",
     "version": "v1.58.0-next.2",
     "publishedDate": "2026-12-08T18:04:57.000Z",
     "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2",
     "sourceId": "backstage",
     "title": "v1.58.0-next.2"
+  },
+  {
+    "project": "kubernetes",
+    "version": "v0.21",
+    "publishedDate": "2026-12-08T18:00:00.000Z",
+    "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+    "sourceId": "kubernetes",
+    "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers"
   },
   {
     "project": "prometheus",
@@ -48,12 +72,12 @@
     "title": "v1.15.1"
   },
   {
-    "project": "kubernetes-releases",
-    "version": "v1.38.0-rc.0",
-    "publishedDate": "2026-12-04T16:19:04.000Z",
-    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0",
-    "sourceId": "kubernetes-releases",
-    "title": "v1.38.0-rc.0"
+    "project": "hashicorp",
+    "version": "2.1",
+    "publishedDate": "2026-12-04T08:00:00.000Z",
+    "url": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2",
+    "sourceId": "hashicorp",
+    "title": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1"
   },
   {
     "project": "containerd",
@@ -136,14 +160,6 @@
     "title": "0.49.0"
   },
   {
-    "project": "oci-oke",
-    "version": "v9.15.0",
-    "publishedDate": "2026-11-25T12:30:03.000Z",
-    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.15.0",
-    "sourceId": "oci-oke",
-    "title": "v9.15.0"
-  },
-  {
     "project": "crossplane",
     "version": "v2.5.0",
     "publishedDate": "2026-11-24T11:10:39.000Z",
@@ -158,22 +174,6 @@
     "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.166.0",
     "sourceId": "opentelemetry-collector",
     "title": "v1.72.0/v0.166.0"
-  },
-  {
-    "project": "kubernetes",
-    "version": "v1.38",
-    "publishedDate": "2026-11-23T16:00:00.000Z",
-    "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-    "sourceId": "kubernetes",
-    "title": "Kubernetes v1.38 Sneak Peek"
-  },
-  {
-    "project": "hashicorp",
-    "version": "2.0",
-    "publishedDate": "2026-11-20T17:00:00.000Z",
-    "url": "https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity",
-    "sourceId": "hashicorp",
-    "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity"
   },
   {
     "project": "flux",
