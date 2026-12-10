@@ -1,5 +1,53 @@
 [
   {
+    "project": "argo",
+    "version": "v3.6.6",
+    "publishedDate": "2026-12-10T00:45:56.000Z",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
+    "sourceId": "argo",
+    "title": "v3.6.6"
+  },
+  {
+    "project": "kubernetes-releases",
+    "version": "v1.38.0-rc.1",
+    "publishedDate": "2026-12-10T00:16:07.000Z",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1",
+    "sourceId": "kubernetes-releases",
+    "title": "v1.38.0-rc.1"
+  },
+  {
+    "project": "prometheus",
+    "version": "3.13.7",
+    "publishedDate": "2026-12-09T17:47:15.000Z",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.7",
+    "sourceId": "prometheus",
+    "title": "3.13.7 / 2026-12-09"
+  },
+  {
+    "project": "opentelemetry-collector",
+    "version": "v1.73.0",
+    "publishedDate": "2026-12-09T17:36:56.000Z",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0",
+    "sourceId": "opentelemetry-collector",
+    "title": "v1.73.0/v0.167.0"
+  },
+  {
+    "project": "grafana",
+    "version": "13.4",
+    "publishedDate": "2026-12-09T15:25:20.000Z",
+    "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
+    "sourceId": "grafana",
+    "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more"
+  },
+  {
+    "project": "pulumi",
+    "version": "v3.280.0",
+    "publishedDate": "2026-12-09T13:39:00.000Z",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.280.0",
+    "sourceId": "pulumi",
+    "title": "v3.280.0"
+  },
+  {
     "project": "oci-oke",
     "version": "v9.16.0",
     "publishedDate": "2026-12-09T09:28:30.000Z",
@@ -8,12 +56,12 @@
     "title": "v9.16.0"
   },
   {
-    "project": "kubernetes-releases",
-    "version": "v1.35.12",
-    "publishedDate": "2026-12-09T00:35:58.000Z",
-    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12",
-    "sourceId": "kubernetes-releases",
-    "title": "v1.35.12"
+    "project": "istio",
+    "version": "1.32",
+    "publishedDate": "2026-12-09T00:00:00.000Z",
+    "url": "https://istio.io/latest/blog/2026/pqc-update/",
+    "sourceId": "istio",
+    "title": "Istio PQC Update"
   },
   {
     "project": "backstage",
@@ -30,14 +78,6 @@
     "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
     "sourceId": "kubernetes",
     "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers"
-  },
-  {
-    "project": "prometheus",
-    "version": "3.17.0-rc.1",
-    "publishedDate": "2026-12-08T16:29:04.000Z",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1",
-    "sourceId": "prometheus",
-    "title": "3.17.0-rc.1 / 2026-12-08"
   },
   {
     "project": "cncf",
@@ -96,30 +136,6 @@
     "title": "1.21.0-pre.5"
   },
   {
-    "project": "pulumi",
-    "version": "v3.279.0",
-    "publishedDate": "2026-12-02T13:25:02.000Z",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.279.0",
-    "sourceId": "pulumi",
-    "title": "v3.279.0"
-  },
-  {
-    "project": "argo",
-    "version": "v3.6.4",
-    "publishedDate": "2026-12-02T02:49:15.000Z",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
-    "sourceId": "argo",
-    "title": "v3.6.4"
-  },
-  {
-    "project": "istio",
-    "version": "8.6",
-    "publishedDate": "2026-12-02T00:00:00.000Z",
-    "url": "https://istio.io/latest/news/security/istio-security-2026-010/",
-    "sourceId": "istio",
-    "title": "ISTIO-SECURITY-2026-010"
-  },
-  {
     "project": "loki",
     "version": "v4.0.0-rc.4",
     "publishedDate": "2026-12-01T08:14:46.000Z",
@@ -168,14 +184,6 @@
     "title": "v2.5.0"
   },
   {
-    "project": "opentelemetry-collector",
-    "version": "v1.72.0",
-    "publishedDate": "2026-11-23T22:26:33.000Z",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.166.0",
-    "sourceId": "opentelemetry-collector",
-    "title": "v1.72.0/v0.166.0"
-  },
-  {
     "project": "flux",
     "version": "v2.10.1",
     "publishedDate": "2026-11-20T13:10:16.000Z",
@@ -206,14 +214,6 @@
     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
     "sourceId": "openai",
     "title": "Introducing GPT-6.2 Astra and Sol"
-  },
-  {
-    "project": "grafana",
-    "version": "13.3",
-    "publishedDate": "2026-11-12T17:01:40.000Z",
-    "url": "https://grafana.com/blog/an-early-look-at-the-grafana-ui-refresh-building-a-clearer-more-consistent-user-experience/",
-    "sourceId": "grafana",
-    "title": "An early look at the Grafana UI refresh: Building a clearer, more consistent user experience"
   },
   {
     "project": "kyverno",

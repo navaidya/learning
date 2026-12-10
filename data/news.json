@@ -1,5 +1,549 @@
 [
   {
+    "id": "argo-1eb522874d24",
+    "title": "v3.6.6",
+    "summary": "Notev3.6.5 was tagged but never published: its release build failed because a pinned Go base image was missing the linux/ppc64le platform. No images, binaries or GitHub release exist for v3.6.5. v3.6.6 is the next release after v3.6.4 and includes every change that was planned for v3.6.5. Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.6/manifests/install.yaml HA: kubectl create",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
+    "publishedDate": "2026-12-10T00:45:56.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.6.6"
+  },
+  {
+    "id": "argo-50b616ee6ef8",
+    "title": "v3.5.12",
+    "summary": "Notev3.5.11 was tagged but never published: its release build failed because a pinned Go base image was missing the linux/ppc64le platform. No images, binaries or GitHub release exist for v3.5.11. v3.5.12 is the next release after v3.5.10 and includes every change that was planned for v3.5.11. Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.5.12/manifests/install.yaml HA: kubectl ",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.12",
+    "publishedDate": "2026-12-10T00:45:55.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.5.12"
+  },
+  {
+    "id": "argo-a6df07ebb0c9",
+    "title": "v3.4.18",
+    "summary": "Notev3.4.17 was tagged but never published: its release build failed because a pinned Go base image was missing the linux/ppc64le platform. No images, binaries or GitHub release exist for v3.4.17. v3.4.18 is the next release after v3.4.16 and includes every change that was planned for v3.4.17. Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.4.18/manifests/install.yaml HA: kubectl ",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.18",
+    "publishedDate": "2026-12-10T00:45:53.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.4.18"
+  },
+  {
+    "id": "cncf-67138a11628e",
+    "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+    "summary": "At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines. Photo 1: Chad M. Crowell and Diana Todea presenting at...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+    "publishedDate": "2026-12-10T00:30:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "kubernetes-releases-923e491ee2dd",
+    "title": "v1.38.0-rc.1",
+    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
+    "source": "Kubernetes Releases",
+    "sourceId": "kubernetes-releases",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1",
+    "publishedDate": "2026-12-10T00:16:07.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes-releases",
+    "releaseVersion": "v1.38.0-rc.1"
+  },
+  {
+    "id": "cncf-efe4cbb8e6bc",
+    "title": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule",
+    "summary": "Flagship event returns 15–18 March in Barcelona with over a dozen tracks on autonomous agent operations, AI inference economics, sovereign cloud infrastructure, and security resilience Key Highlights KubeCon + CloudNativeCon Europe 2027 takes place 15–18 March...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/",
+    "publishedDate": "2026-12-09T23:16:59.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "argo-520b0c0f61df",
+    "title": "stable: chore: bump version to 3.6.6 on release-3.6 branch (#31651)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/stable",
+    "publishedDate": "2026-12-09T23:08:16.000Z",
+    "domain": "gitops",
+    "topics": [
+      "argo",
+      "argocd",
+      "gitops"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "3.6.6"
+  },
+  {
+    "id": "argo-d3cd3f135179",
+    "title": "gitops-engine/v3.6.6: chore: bump version to 3.6.6 on release-3.6 branch (#31651)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.6",
+    "publishedDate": "2026-12-09T23:08:16.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.6.6"
+  },
+  {
+    "id": "grafana-56bf46545fbf",
+    "title": "Human review in Agent Observability: new functionality for when a judge isn't enough",
+    "summary": "Agent Observability in Grafana Cloud shows what your AI agents do in production: their conversations, their costs, and the quality of their answers. To measure quality, you can evaluate live traffic with LLM judges, rules such as a regex or a JSON schema, or scores that your own code sends.But sometimes automated evaluation isn't enough. While it can help assess clarity, completeness, and compliance with predefined rules, it can't always determine whether the advice is actually correct or approp",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+    "publishedDate": "2026-12-09T19:12:32.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "grafana",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "argo-b495f9cd20c1",
+    "title": "v3.5.11: chore: bump version to 3.5.11 on release-3.5 branch (#31630)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: crenshaw-dev 350466+crenshaw-dev@users.noreply.github.com",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.11",
+    "publishedDate": "2026-12-09T19:02:08.000Z",
+    "domain": "gitops",
+    "topics": [
+      "argo",
+      "argocd",
+      "gitops"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.5.11"
+  },
+  {
+    "id": "argo-6d2fdabd7dbf",
+    "title": "v3.6.5: chore: bump version to 3.6.5 on release-3.6 branch (#31631)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.5",
+    "publishedDate": "2026-12-09T18:59:28.000Z",
+    "domain": "gitops",
+    "topics": [
+      "argo",
+      "argocd",
+      "gitops"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.6.5"
+  },
+  {
+    "id": "argo-58705cc0d0bf",
+    "title": "v3.4.17: chore: bump version to 3.4.17 on release-3.4 branch (#31629)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: crenshaw-dev 350466+crenshaw-dev@users.noreply.github.com",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.17",
+    "publishedDate": "2026-12-09T18:58:34.000Z",
+    "domain": "gitops",
+    "topics": [
+      "argo",
+      "argocd",
+      "gitops"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.4.17"
+  },
+  {
+    "id": "prometheus-d49b0e11cab5",
+    "title": "3.13.7 / 2026-12-09",
+    "summary": "[BUGFIX] Container images: Set --platform on per-arch Docker builds so non-amd64 images build and publish properly. #19437",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.7",
+    "publishedDate": "2026-12-09T17:47:15.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "3.13.7"
+  },
+  {
+    "id": "opentelemetry-collector-838b9e91b028",
+    "title": "v1.73.0/v0.167.0",
+    "summary": "Images and binaries here: https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0 End User Changelog 🛑 Breaking changes 🛑 cmd/mdatagen: Report an error when an existing README is missing the generated status section markers or has them in the wrong order. (#12344) Add <!-- status autogenerated section --> and <!-- end autogenerated section --> to any README that is missing them. Configuration section markers remain optional. pkg/configtls: Reject server TLS con",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0",
+    "publishedDate": "2026-12-09T17:36:56.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v1.73.0"
+  },
+  {
+    "id": "opentelemetry-collector-d84f18f30072",
+    "title": "strmatch/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/strmatch%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:18.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-98048369b65c",
+    "title": "service/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:17.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-23e03ccc5afb",
+    "title": "service/telemetry/telemetrytest/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Ftelemetry%2Ftelemetrytest%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:17.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-409e318319af",
+    "title": "service/hostcapabilities/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fhostcapabilities%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:17.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-0ab6a70cf589",
+    "title": "scraper/xscraper/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fxscraper%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:16.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-923c682cfc42",
+    "title": "scraper/scrapertest/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscrapertest%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:16.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-8b9617dc6a5f",
+    "title": "scraper/scraperhelper/xscraperhelper/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fxscraperhelper%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:16.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-3d7c37daa2cc",
+    "title": "scraper/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:15.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "opentelemetry-collector-66f54b4aaef2",
+    "title": "scraper/scraperhelper/v0.167.0",
+    "summary": "Module set beta, Version v0.167.0",
+    "source": "OpenTelemetry Collector",
+    "sourceId": "opentelemetry-collector",
+    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fv0.167.0",
+    "publishedDate": "2026-12-09T17:36:15.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry-collector",
+    "releaseVersion": "v0.167.0"
+  },
+  {
+    "id": "openai-cb517d005a38",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "publishedDate": "2026-12-09T16:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "openai",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "grafana-6c925c716369",
+    "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more",
+    "summary": "Grafana 13.4 is here, delivering updates that make it easier to create, edit, and manage dashboards, whether you're building visualizations yourself or working with Grafana Assistant.Below are just some of the highlights from this release. You can explore all the updates in the changelog or in the What's New in Grafana 13.4 docs.Faster setup and more flexibility with Grafana AssistantGrafana 13.4 makes it easier to get started with Assistant, and to keep the AI agent close at hand as you work.An",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
+    "publishedDate": "2026-12-09T15:25:20.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "grafana",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "grafana",
+    "releaseVersion": "13.4"
+  },
+  {
+    "id": "prometheus-b323fce27cc7",
+    "title": "v0.313.7",
+    "summary": "v0.313.7",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.7",
+    "publishedDate": "2026-12-09T14:26:33.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "v0.313.7"
+  },
+  {
+    "id": "pulumi-60979575f07f",
+    "title": "v3.280.0",
+    "summary": "3.280.0 (2026-12-08) Features [cli/policy] Publish the policy IDs that policy packs declare to Pulumi Cloud #25936 [cli/import] Add --strip-secrets flag to pulumi import #25984 [cli] Add pulumi skill list command #26031 [cli] Add pulumi skill get command #26032 [cli] Add pulumi skill install command #26034 Bug Fixes [cli] Fix the access token link in the login prompt including a trailing colon #26003 [cli] Fix pulumi logs decrypt and pulumi logs share failing with \"bufio.Scanner: token too long\"",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.280.0",
+    "publishedDate": "2026-12-09T13:39:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.280.0"
+  },
+  {
     "id": "oci-oke-efeeabe6b002",
     "title": "v9.16.0",
     "summary": "9.16.0 (December 9, 2026) Added Support caller-supplied OKE ServiceAccount tokens Optimize in-process provider execution Support public OCI provider package Support for ADB-S: NewDev - Autonomous AI Vector Database Customer-initiated DenseIO diagnostic reboot support with explicit local NVMe data-loss acknowledgement Support for Deprecate optional field kmsKeyId in UpdateFusionEnvironment API Support for PostgreSQL Auto Scaling Support for Data Safe - Audit Trails management for Target Database ",
@@ -96,6 +640,27 @@
     "releaseVersion": "v1.37.4"
   },
   {
+    "id": "istio-82b9f12ee64f",
+    "title": "Istio PQC Update",
+    "summary": "The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA advisory recommending the immediate adoption of post-quantum cryptography. Summary Istio 1.32+ supports the NSA’s recommended hybrid curve by default on all TLS connections. On earlier versions (1.26+), you can add it to ingress and egress gateways by setting meshConfig.tlsDefaults.ecdhCurves. Mesh mTLS has no curve setting, so removing standa",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/blog/2026/pqc-update/",
+    "publishedDate": "2026-12-09T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.32"
+  },
+  {
     "id": "opentelemetry-3d9262cd99ed",
     "title": "Signed OpenTelemetry packages for Linux, now at packages.opentelemetry.io",
     "summary": "In July, we announced the first OpenTelemetry system packages for Linux hosts: install one package, restart your Java, .NET, Node.js, or Python applications, and they are automatically instrumented. That post came with two caveats. The repositories were hosted on GitHub Pages, which is not meant for production workloads, and the packages were not signed, so the install instructions told APT and DNF to skip signature checks. Both caveats are now resolved. The packages are built and signed by a ho",
@@ -150,6 +715,44 @@
     "releaseRelated": true,
     "releaseProject": "kubernetes",
     "releaseVersion": "v0.21"
+  },
+  {
+    "id": "pulumi-1b1451c2e81e",
+    "title": "sdk/v3.280.0: Unbundle the YAML language runtime and download it on demand (#26058)",
+    "summary": "Stop bundling pulumi-language-yaml with the CLI. This follows the Java runtime change in #25205 and is part of #23357. A dedicated smoke test for YAML has been added. pulumi/pulumi-docker-containers#925 adds a dedicated pulumi/pulumi-yaml docker image, since this PR will remove it from the pulumi/pulumi-base image.",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.280.0",
+    "publishedDate": "2026-12-08T17:14:21.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.280.0"
+  },
+  {
+    "id": "pulumi-ab57f5ca8d42",
+    "title": "pkg/v3.280.0: Unbundle the YAML language runtime and download it on demand (#26058)",
+    "summary": "Stop bundling pulumi-language-yaml with the CLI. This follows the Java runtime change in #25205 and is part of #23357. A dedicated smoke test for YAML has been added. pulumi/pulumi-docker-containers#925 adds a dedicated pulumi/pulumi-yaml docker image, since this PR will remove it from the pulumi/pulumi-base image.",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.280.0",
+    "publishedDate": "2026-12-08T17:14:21.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.280.0"
   },
   {
     "id": "prometheus-8a3fcc6c0e74",
@@ -1010,26 +1613,6 @@
     "releaseRelated": true,
     "releaseProject": "istio",
     "releaseVersion": "1.30.9"
-  },
-  {
-    "id": "argo-520b0c0f61df",
-    "title": "stable: chore: bump version to 3.6.4 on release-3.6 branch (#31418)",
-    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/stable",
-    "publishedDate": "2026-12-01T22:34:28.000Z",
-    "domain": "gitops",
-    "topics": [
-      "argo",
-      "argocd",
-      "gitops"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "3.6.4"
   },
   {
     "id": "argo-db4ef710ca56",
@@ -7233,229 +7816,6 @@
     "releaseVersion": "v0.164.0"
   },
   {
-    "id": "openai-d42fb1eb3362",
-    "title": "Retell uses OpenAI models to help power 100M monthly calls",
-    "summary": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/retell-ai",
-    "publishedDate": "2026-10-27T15:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "grafana-31588df96572",
-    "title": "Agent Observability FAQ: Understand the value of monitoring, evaluating, and improving your AI agents",
-    "summary": "Agents have quickly become part of the tech landscape as organizations embrace AI across their businesses. But embracing agents also means embracing the monitoring best practices that have long been part of engineers' workflows: tracking performance, catching errors, and responding to incidents But it doesn't stop there. Agents also introduce new challenges. They can give different answers to the same question, be confidently wrong without throwing an error, and turn one request into a long chai",
-    "source": "Grafana Labs",
-    "sourceId": "grafana",
-    "url": "https://grafana.com/blog/agent-observability-faq-understand-the-value-of-monitoring-evaluating-and-improving-your-ai-agents/",
-    "publishedDate": "2026-10-27T14:32:18.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "grafana",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-cbeca2c8839f",
-    "title": "Over 500 Golden Kubestronauts: The evolving standard for cloud native mastery",
-    "summary": "Since launching the Kubestronaut program at KubeCon Paris in 2024, the community has grown faster than expected. Today, more than 570 professionals have reached an even higher bar: Golden Kubestronaut status. Becoming a standard Kubestronaut is...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/10/27/over-500-golden-kubestronauts-the-evolving-standard-for-cloud-native-mastery/",
-    "publishedDate": "2026-10-27T11:30:00.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-89c54995104a",
-    "title": "OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo",
-    "summary": "Getting code from a developer’s editor into production means building it, testing it, deploying it, and then understanding how it behaves once it’s running. Internal Developer Platforms (IDPs) promise a “golden path” through all of that,...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/10/27/opentelemetry-powered-distributed-tracing-and-kubernetes-events-in-openchoreo/",
-    "publishedDate": "2026-10-27T11:00:00.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "openai-a3a879144b29",
-    "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-    "summary": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-    "publishedDate": "2026-10-27T07:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "openai",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "kubernetes-72f530f5e4c9",
-    "title": "Announcing the Workload Conformance Working Group",
-    "summary": "We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group. The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standardCertified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads. Nothi",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
-    "publishedDate": "2026-10-27T04:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "vector-8bdd65f6ae45",
-    "title": "vdev-v0.3.36",
-    "summary": "chore(ci): only fail deny on new errors and run daily (#26846)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.36",
-    "publishedDate": "2026-10-26T19:40:26.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
-    "id": "loki-dae45124d707",
-    "title": "v3.6.19",
-    "summary": "3.6.19 (2026-10-20) Bug Fixes security: Bump Go to 1.26.10 [SECURITY] (release-3.6.x) (#25457) (de41836)",
-    "source": "Grafana Loki",
-    "sourceId": "loki",
-    "url": "https://github.com/grafana/loki/releases/tag/v3.6.19",
-    "publishedDate": "2026-10-26T17:05:50.000Z",
-    "domain": "logging",
-    "topics": [
-      "loki",
-      "logging",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "loki",
-    "releaseVersion": "v3.6.19"
-  },
-  {
-    "id": "opentelemetry-2860151fd3ac",
-    "title": "The case for OpenTelemetry maintainership",
-    "summary": "I believe OpenTelemetry&rsquo;s primary constraint isn&rsquo;t ideas, code contributions, or adoption, but maintainers. About me I&rsquo;ve been working on OpenTelemetry since early 2021. I&rsquo;m a maintainer of opentelemetry-java, opentelemetry-configuration, and opentelemetry-injector, and a member of the Technical Committee. In that time I&rsquo;ve worked at two observability companies, New Relic and now Grafana Labs, in roles with a charter to work on OpenTelemetry while also engaging in i",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/case-for-opentelemetry-maintainership/",
-    "publishedDate": "2026-10-26T17:00:03.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "hashicorp-9f2999dc4f8a",
-    "title": "Announcing the public preview of HashiCorp Vault Arc: Evolve security for emerging workloads",
-    "summary": "HashiCorp Vault Arc enters public preview, advancing security governance and supporting emerging machine and agentic workloads.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/announcing-the-public-preview-of-hashicorp-vault-arc-evolve-security-for-emerging",
-    "publishedDate": "2026-10-26T16:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "flux-9fe8a9dc9139",
-    "title": "v2.10.0",
-    "summary": "Highlights Flux v2.10.0 is a feature release. Users are encouraged to upgrade for the best experience. Overview of the new features: Object identity is generally available; the ObjectLevelWorkloadIdentity feature gate is retired SPIFFE mTLS for inter-controller communication Notification Event, Alert and Provider APIs promoted to v1 OCIRepository as a chart source for HelmRelease SOPS decryption for files encrypted with comment regexes, and --override-manager-before-dry-run (Kustomization) Image",
-    "source": "Flux",
-    "sourceId": "flux",
-    "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.0",
-    "publishedDate": "2026-10-26T15:54:58.000Z",
-    "domain": "gitops",
-    "topics": [
-      "flux",
-      "gitops",
-      "cd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "flux",
-    "releaseVersion": "v2.10.0"
-  },
-  {
-    "id": "loki-98b9c922c45c",
-    "title": "v3.7.9",
-    "summary": "3.7.9 (2026-10-20) Bug Fixes deps: Update github.com/thanos-io/objstore digest to 72d3b9f (release-3.7.x) (#25389) (e7d6809) deps: Update go4.org/netipx digest to 3075585 (release-3.7.x) (#25390) (24be2f4) deps: Update k8s.io/utils digest to cf1189d (release-3.7.x) (#25391) (a5218df) ingester: Concurrent WAL Append() calls could lead to inconsitent record order and irrecoverable WAL state (#25125) (72aa93e) Limit request body size for ruler \"CreateRuleGroup\" API and LogQLAnalyzer API [release-3.",
-    "source": "Grafana Loki",
-    "sourceId": "loki",
-    "url": "https://github.com/grafana/loki/releases/tag/v3.7.9",
-    "publishedDate": "2026-10-26T15:36:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "loki",
-      "logging",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "loki",
-    "releaseVersion": "v3.7.9"
-  },
-  {
     "id": "opentelemetry-collector-44fe0c5d3754",
     "title": "v1.70.0/v0.164.0",
     "summary": "Images and binaries here: https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.164.0 End User Changelog 💡 Enhancements 💡 cmd/mdatagen: Add support for supported_platforms in component metadata, allowing generated component tests to target explicitly supported platforms (#13319) 🧰 Bug fixes 🧰 cmd/mdatagen: Fix the generated dataPointKey function triggering gosec G115 (uint64 to int64 conversion) in components that use mdatagen. (#16176) The generated hash values ",
@@ -7702,282 +8062,6 @@
     "releaseRelated": false
   },
   {
-    "id": "hashicorp-8495483c8fc2",
-    "title": "Strengthen security for agentic AI with new Vault, Verify, Boundary, and Secure Hub capabilities",
-    "summary": "Explore new capabilities across HashiCorp Vault, IBM Verify, Boundary, and Secure Hub designed to strengthen identity, access, and security governance for agentic AI workloads.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/strengthen-security-for-agentic-ai-with-new-vault-verify-boundary-and-secure-hub",
-    "publishedDate": "2026-10-26T05:11:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "istio-2dc1c31519df",
-    "title": "Closing the Gap: Bringing Sidecar-Level Tracing to Istio's Ambient Mode with Kiali",
-    "summary": "Istio&rsquo;s ambient mode has steadily evolved across recent releases. Although it achieved GA in version 1.24, behavior has evolved as features have changed and stabilized in subsequent releases. With the release of Istio 1.29 and Kiali 2.25, we can now confidently state that tracing in ambient mode has reached full parity with sidecar mode. The Role of Waypoint Proxies As background, it is important to note that Layer 7 (L7) telemetry — both metrics and traces — is provided by waypoint proxie",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/blog/2026/closing-the-gap-bringing-sidecar-level-tracing-to-istio-ambient-and-kiali/",
-    "publishedDate": "2026-10-26T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "istio",
-    "releaseVersion": "1.24"
-  },
-  {
-    "id": "gateway-api-ce943420720d",
-    "title": "v1.7.0-rc.3",
-    "summary": "Note: v1.7.0-rc.2 was retired due to a problem on its release manifests Major Changes Since v1.7.0-rc.1 Feature Added pre-routing listener filters (filters) to ListenerSet (GEP-5224). (#5370, @snorwin) Bug or Regression Reverted HTTPRouteRetry.Attempts back to *int and lowered its minimum value to 0 so retries can be disabled per rule. (#5387, @mikemorris) Added CEL validation for LabelKey in XBackend's endpointSelector.matchLabels. (#5397, @snorwin) Marked the TLSRouteMixedMode feature as Stand",
-    "source": "Gateway API",
-    "sourceId": "gateway-api",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0-rc.3",
-    "publishedDate": "2026-10-23T22:15:01.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "gateway-api",
-    "releaseVersion": "v1.7.0-rc.3"
-  },
-  {
-    "id": "gateway-api-592d36af92da",
-    "title": "conformance/v1.7.0-rc.3: chore: release v1.7.0-rc.3 (#5423)",
-    "summary": "Signed-off-by: Ricardo Pchevuzinske Katz katz@redhat.com",
-    "source": "Gateway API",
-    "sourceId": "gateway-api",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/conformance%2Fv1.7.0-rc.3",
-    "publishedDate": "2026-10-23T20:16:59.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "gateway-api",
-    "releaseVersion": "v1.7.0-rc.3"
-  },
-  {
-    "id": "gateway-api-eccf0d867e09",
-    "title": "v1.7.0-rc.2",
-    "summary": "Feature Added pre-routing listener filters (filters) to ListenerSet (GEP-5224). (#5370, @snorwin) Bug or Regression Reverted HTTPRouteRetry.Attempts back to *int and lowered its minimum value to 0 so retries can be disabled per rule. (#5387, @mikemorris) Added CEL validation for LabelKey in XBackend's endpointSelector.matchLabels. (#5397, @snorwin) Marked the TLSRouteMixedMode feature as Standard channel rather than Experimental. (#5412, @rikatz) Lowered the go directive in go.mod and conformanc",
-    "source": "Gateway API",
-    "sourceId": "gateway-api",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0-rc.2",
-    "publishedDate": "2026-10-23T17:52:19.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "gateway-api",
-    "releaseVersion": "v1.7.0-rc.2"
-  },
-  {
-    "id": "openai-298c8de07d18",
-    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-    "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-    "publishedDate": "2026-10-23T17:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "opentelemetry-3d5a54dab4dc",
-    "title": "Help us understand how you use OpenTelemetry's ecosystem lists",
-    "summary": "Do you use OpenTelemetry&rsquo;s registry or ecosystem lists? Comment on the issue and tell us which pages you need and why. We are reviewing the future of these pages. Understanding how people use them will help us focus our efforts within the maintainer time available. Which pages are affected? We have frozen new entries and updates to the following lists while we consider retiring or changing them: Registry: libraries, Collector components, and other tools for using and extending OpenTelemetr",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/ecosystem-lists-user-feedback/",
-    "publishedDate": "2026-10-23T16:07:27.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cilium-e26fa5c7874b",
-    "title": "1.20.4",
-    "summary": "Security patch release Out-of-band security patch release to fix CVE-2026-111943 (golang/go#82345): upgrades Go to 1.26.10 so that the compromised eMudhra intermediate CA certificates are no longer trusted, and updates all dependencies to their latest patch versions. Summary of Changes Minor Changes: alibabacloud: support RRSA (RAM Roles for Service Accounts) credentials in the IPAM allocator, alongside static AccessKeys and ECS instance RAM roles (Backport PR #49474, Upstream PR #49093, @4n4nd)",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/v1.20.4",
-    "publishedDate": "2026-10-23T14:51:39.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.20.4"
-  },
-  {
-    "id": "cilium-13df71db286e",
-    "title": "1.19.10",
-    "summary": "Security patch release Out-of-band security patch release to fix CVE-2026-111943 (golang/go#82345): upgrades Go to 1.26.10 so that the compromised eMudhra intermediate CA certificates are no longer trusted, and updates all dependencies to their latest patch versions. Summary of Changes Bugfixes: CiliumEnvoyConfig now only redirects Services in its own namespace, as documented; service references in CiliumClusterwideEnvoyConfig without a namespace default to \"default\" again. (Backport PR #49475, ",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/v1.19.10",
-    "publishedDate": "2026-10-23T14:51:33.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "ebpf-cilium",
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.19.10"
-  },
-  {
-    "id": "cilium-5020de2b93db",
-    "title": "1.18.16",
-    "summary": "Security patch release Out-of-band security patch release to fix CVE-2026-111943 (golang/go#82345): upgrades Go to 1.26.10 so that the compromised eMudhra intermediate CA certificates are no longer trusted, and updates all dependencies to their latest patch versions. Summary of Changes Bugfixes: CiliumEnvoyConfig now only redirects Services in its own namespace, as documented; service references in CiliumClusterwideEnvoyConfig without a namespace default to \"default\" again. (Backport PR #49476, ",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/v1.18.16",
-    "publishedDate": "2026-10-23T14:51:27.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "ebpf-cilium",
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.18.16"
-  },
-  {
-    "id": "cilium-c62625dfc0b2",
-    "title": "1.20.4",
-    "summary": "Release v1.20.4",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/1.20.4",
-    "publishedDate": "2026-10-23T14:11:32.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.20.4"
-  },
-  {
-    "id": "cilium-be8084c281ea",
-    "title": "1.19.10",
-    "summary": "Release v1.19.10",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/1.19.10",
-    "publishedDate": "2026-10-23T14:10:40.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.19.10"
-  },
-  {
-    "id": "cilium-6e232668b99a",
-    "title": "1.18.16",
-    "summary": "Release v1.18.16",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/1.18.16",
-    "publishedDate": "2026-10-23T14:10:04.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.18.16"
-  },
-  {
-    "id": "cncf-87f276b20e85",
-    "title": "Multi-tenant GPU Kubernetes on simulated hardware with Kamaji and HAMi",
-    "summary": "GPU teams usually face a bad trade-off. Give every team its own Kubernetes cluster and you pay for a control plane per team. Put everyone in one shared cluster and you get weak isolation. Either way,...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/10/23/multi-tenant-gpu-kubernetes-on-simulated-hardware-with-kamaji-and-hami/",
-    "publishedDate": "2026-10-23T11:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
     "id": "hashicorp-128d75e1cc7a",
     "title": "Boundary 1.1 improves target discovery, external app integration, and introduces MCP server",
     "summary": "Boundary 1.1 improves integration with app tokens, simplifies cross-account AWS host discovery, and introduces an MCP server.",
@@ -7998,45 +8082,6 @@
     "releaseRelated": true,
     "releaseProject": "hashicorp",
     "releaseVersion": "1.1"
-  },
-  {
-    "id": "kyverno-a64b97845b2a",
-    "title": "v1.19.2",
-    "summary": "Security Kyverno v1.19.2 addresses 24 published GitHub Security Advisories: 9 Critical, 14 High, and 1 Moderate. The fixes include: Cherry-pick workflow script-injection hardening (Critical): GHSA-5gq8-3xxc-jm92 (#18014). API path validation and namespace confinement (Critical): GHSA-3xfv-vq8x-qhg4, GHSA-pcx2-xcq4-65vf, GHSA-4pqm-wqq6-h9q2, GHSA-p58h-r4j3-h5vx, and GHSA-rcxg-3f92-3mgr (#17984, #18021). NamespacedMutatingPolicy target confinement (Critical and High): GHSA-jcw5-3wcg-fqx5, GHSA-f96",
-    "source": "Kyverno",
-    "sourceId": "kyverno",
-    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.2",
-    "publishedDate": "2026-10-23T04:36:19.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kyverno",
-      "kubernetes",
-      "policy"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kyverno",
-    "releaseVersion": "v1.19.2"
-  },
-  {
-    "id": "istio-30b241750f6a",
-    "title": "Istio at KubeCon North America 2026: Let’s Connect in Salt Lake City!",
-    "summary": "Get ready for a packed agenda of Istio activities at KubeCon + CloudNativeCon North America 2026, including Istio Day sessions in the Cloud Native Theater on AI-aware traffic management, multicluster scalability, and agent identity, a ContribFest for new contributors, and chances to meet maintainers and fellow community members in person. Istio Day at Cloud Native Theater Join us at Istio Day on Wednesday, November 11 2026, part of the Cloud Native Theater at KubeCon + CloudNativeCon North Ameri",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/blog/2026/kubecon-na/",
-    "publishedDate": "2026-10-23T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "opentelemetry-1a0053519eda",
@@ -9782,24 +9827,6 @@
     "domain": "prometheus",
     "topics": [
       "prometheus",
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "kubernetes-e2763381898a",
-    "title": "Kubernetes v1.37: Scheduler Preemption for In-Place Pod Resize (Alpha)",
-    "summary": "In Kubernetes, resource allocation has historically been a static decision made during a Pod's initial scheduling and placement. With the graduation of the core in-Place Pod resize feature to General Availability in v1.35, application developers and cluster operators gained the powerful ability to dynamically adjust CPU and memory allocations of running containers without incurring disruptive restarts or application downtime. However, in-place resizing introduced a unique resource scheduling gap",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/10/kubernetes-v1-37-scheduler-preemption-for-in-place-pod-resize-alpha/",
-    "publishedDate": "2026-09-10T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
       "kubernetes"
     ],
     "importance": "critical",
