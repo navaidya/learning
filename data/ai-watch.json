@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-10T03:46:12.000Z",
+    "publishedDate": "2026-12-11T00:12:47.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,147 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langgraph-1a0fb07d740b",
+    "title": "langgraph==1.3.2",
+    "summary": "Changes since 1.3.1 fix(langgraph): bump TranscriptChannel's version on unchanged writes (#10106) fix(langgraph): require langgraph-sdk 0.4.16 or newer (#10107) release(checkpoint-sqlite): 3.2.0 (#10104) release(checkpoint-postgres): 3.3.0 (#10105) feat(langgraph): wire TranscriptChannel into Pregel (#10097) fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) release(langgraph): 1.3.2 (#10100) fix(langgraph): make subgraph drains safe to resume (#10088) chore(deps-dev",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2",
+    "publishedDate": "2026-12-10T17:48:10.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "1.3.2"
+  },
+  {
+    "id": "langgraph-ee61227c693f",
+    "title": "langgraph-checkpoint-sqlite==3.2.0",
+    "summary": "Changes since checkpointsqlite==3.1.3 release(checkpoint-sqlite): 3.2.0 (#10104) fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) chore(deps-dev): bump the minor-and-patch group across 1 directory with 3 updates (#9953) chore(checkpoint-sqlite): drop Python 3.10 support (#9981) release(checkpoint): 4.3.2 (#9699) chore(deps-dev): bump the minor-and-patch group in /libs/checkpoint-sqlite with 5 updates (#9525)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
+    "publishedDate": "2026-12-10T17:30:16.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "3.2.0"
+  },
+  {
+    "id": "langgraph-27954e4b5752",
+    "title": "langgraph-checkpoint-postgres==3.3.0",
+    "summary": "Changes since checkpointpostgres==3.2.1 release(checkpoint-postgres): 3.3.0 (#10105) fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) chore(deps): bump the minor-and-patch group across 1 directory with 5 updates (#9955) chore: remove obsolete Python 3.10 compatibility paths (#9985) chore(checkpoint-postgres): drop Python 3.10 support (#9980) chore(deps): bump the minor-and-patch group in /libs/checkpoint-postgres with 6 updates (#9524)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
+    "publishedDate": "2026-12-10T17:27:22.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "3.3.0"
+  },
+  {
+    "id": "langgraph-aeed7eb47fee",
+    "title": "langgraph-sdk==0.4.16",
+    "summary": "Changes since sdk==0.4.15 release(sdk-py): 0.4.16 (#10103) fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) release(langgraph): 1.3.2 (#10100) release(langgraph): 1.3.1 (#10096)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.16",
+    "publishedDate": "2026-12-10T17:22:19.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "0.4.16"
+  },
+  {
+    "id": "langfuse-aafeaf84fa7b",
+    "title": "v4.97.0",
+    "summary": "What's Changed Features feat(billing): tell users redeemed credits are not shown in billing settings by @jannikmaierhoefer in #21817 feat(worker): raise topics max input chars to 800k and track context-window overflows by @LysanderKie in #21848 feat(mcp-bench): MCP benchmark run with Harbor by @tobi12345 in #21831 feat(web): add project sort to organization overview by @bezbac in #21862 feat(web): rebuild the first tracing setup on Traces, Observations and Events by @AbdallahAHO in #21807 feat(a",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.97.0",
+    "publishedDate": "2026-12-10T15:06:49.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.97.0"
+  },
+  {
+    "id": "langfuse-af9b4b358999",
+    "title": "v4.96.0",
+    "summary": "What's Changed feat(events-dispatch): make trace transcript max characters configurable by @LysanderKie in #21773 fix(topics): raise cluster naming output token limit to 4096 by @LysanderKie in #21775 perf(topics): build the neighbour graph from an f32 cosine kNN by @LysanderKie in #21776 fix(topics): name topics in parallel and keep one failed name from failing the refit by @LysanderKie in #21763 fix(widgets): handle over-limit pivot tables without Sentry noise by @nkabardin in #21784 fix(topic",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.96.0",
+    "publishedDate": "2026-12-10T10:14:50.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.96.0"
+  },
+  {
+    "id": "practical-ai-4247f37db411",
+    "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+    "summary": "How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the challenges of integrating agentic AI into enterprise software. They explore zero-trust principles, least-privilege access, observability, software supply chain risks, and the importance of making risk management an enabler rather than a roadblock. They also look ahead to how AI agents could automate mundane work",
+    "source": "Practical AI",
+    "sourceId": "practical-ai",
+    "url": "https://share.transistor.fm/s/0c5ed172",
+    "publishedDate": "2026-12-10T10:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "podcast",
+      "agent-development"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "langgraph-738fbc44fcee",
@@ -7214,107 +7355,5 @@
     "releaseRelated": true,
     "releaseProject": "pydantic-ai",
     "releaseVersion": "v2.43.0"
-  },
-  {
-    "id": "phoenix-a917af954263",
-    "title": "arize-phoenix: v20.10.0",
-    "summary": "20.10.0 (2026-09-11) Features add Claude Code plugin and marketplace (ff2abd8) add installable Phoenix Codex plugin (bdb3178) dsl: span-level cost filtering (#15172) (9cad275) evals: completeness evaluator (#15767) (63805d0) filters: support filtering annotations by identifier (#15817) (6e4c368) mcp: add a Cursor plugin for the remote MCP server and public skills (570d280) mcp: include the Phoenix docs MCP in the Cursor plugin (75fd29c) prompts: expose version metadata in GraphQL (#15979) (4595e",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.10.0",
-    "publishedDate": "2026-09-11T18:07:58.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.10.0"
-  },
-  {
-    "id": "phoenix-e13d671b8cc9",
-    "title": "arize-phoenix-evals: v3.8.0",
-    "summary": "3.8.0 (2026-09-11) Features evals: add retrieval relevance evaluator (#14766) (7efa7b2) evals: add session-level pii_detection evaluator (#15096) (0e3b2c2) evals: completeness evaluator (#15767) (63805d0) evals: deprecate document relevance evaluators (#15991) (d67ea3f) Bug Fixes evals: use non-blocking sleep in async rate limiter (#15404) (2ecfd47) upgrade to anthropic SDK v1 (#15588) (b28cf94)",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v3.8.0",
-    "publishedDate": "2026-09-11T16:37:25.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v3.8.0"
-  },
-  {
-    "id": "langfuse-98084498a67d",
-    "title": "v4.35.0",
-    "summary": "What's Changed Features feat(filters): unify sidebar search and saved views by @nkabardin in #17316 feat(experiments): name the expected variables when a dataset does not match by @nkabardin in #17275 feat(experiments): colour-code the compared runs, align a score cell's icons, and lighten the dark-mode red by @nkabardin in #17277 feat(evals): polish evaluator controls and version history by @wochinge in #17315 feat(session): Timeline UI improvements by @bezbac in #17313 feat(sessions): Add obse",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.35.0",
-    "publishedDate": "2026-09-11T12:39:21.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.35.0"
-  },
-  {
-    "id": "falco-99ca35fad25b",
-    "title": "0.45.0-rc2",
-    "summary": "chore(cmake): bump libs to `0.26.0-rc2` Pin `FALCOSECURITY_LIBS_VERSION` to the `0.26.0-rc2` tag, cut from the libs `release/0.26.x` branch. `DRIVER_VERSION` stays at `11.0.0-rc1+driver` (no driver changes since `0.26.0-rc1`). Signed-off-by: Leonardo Grasso <me@leonardograsso.com>",
-    "source": "Falco",
-    "sourceId": "falco",
-    "url": "https://github.com/falcosecurity/falco/releases/tag/0.45.0-rc2",
-    "publishedDate": "2026-09-11T08:19:21.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "infrastructure-security",
-      "release",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "falco",
-    "releaseVersion": "0.45.0-rc2"
-  },
-  {
-    "id": "langfuse-f2d08ba32bfa",
-    "title": "v4.34.0",
-    "summary": "What's Changed Features feat(api): say legacy endpoints delay data by about 10 minutes by @maxdeichmann in #17260 feat(api): attach _deprecation to successful legacy ingestion writes by @maxdeichmann in #17261 feat(sessions): Redesigned timeline by @bezbac in #17016 feat(auth): add user-triggered session revocation by @marksalpeter in #17255 feat(ai-gateway): bootstrap Rust service and development workflow by @hassiebp in #17188 feat(gateway): add organization control plane by @wochinge in #1708",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.34.0",
-    "publishedDate": "2026-09-11T08:17:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.34.0"
   }
 ]

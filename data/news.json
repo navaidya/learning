@@ -1,24 +1,215 @@
 [
   {
+    "id": "grafana-b0455f94df78",
+    "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+    "summary": "LGTM, meet your model.Whether you're building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today's AI era, you shouldn't have to dig around to understand which services are involved or what telemetry is available. That's why we built an open model that works with any agent to explore your open source Grafana environment so you can find and use those relevant signals more efficiently.Today, we’re releasing Grafana O11y-1 Flash, an open weight",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+    "publishedDate": "2026-12-10T16:54:10.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "dashboards",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "grafana-da5afe95fa8a",
+    "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+    "summary": "Traditional system failures are often hard to miss, with floods of alerts and a cascade of user complaints. But that's not always the case with AI agents, which can confidently churn out bad responses without ever throwing an error. It's that quiet failure mode that presents a new challenge, one that requires specialized tooling to give you greater confidence in your agentic workloads.With Agent Observability in Grafana Cloud, you can already use online evaluations to catch these types of failur",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/introducing-gavel-1/",
+    "publishedDate": "2026-12-10T16:54:05.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "grafana",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "argo-1eb522874d24",
     "title": "v3.6.6",
-    "summary": "Notev3.6.5 was tagged but never published: its release build failed because a pinned Go base image was missing the linux/ppc64le platform. No images, binaries or GitHub release exist for v3.6.5. v3.6.6 is the next release after v3.6.4 and includes every change that was planned for v3.6.5. Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.6/manifests/install.yaml HA: kubectl create",
+    "summary": "Notev3.6.5 was tagged but never published: its release build failed because a pinned Go base image was missing the linux/ppc64le platform. No images, binaries or GitHub release exist for v3.6.5. v3.6.6 is the next release after v3.6.4 and includes every change that was planned for v3.6.5. WarningHelm no longer resolves external $refs in values.schema.json. This release upgrades the bundled Helm from 4.3.2 to 4.3.3, a security release for GHSA-93vf-7wpc-3qjq. Helm now refuses every http://, https",
     "source": "Argo",
     "sourceId": "argo",
     "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
-    "publishedDate": "2026-12-10T00:45:56.000Z",
+    "publishedDate": "2026-12-10T14:56:33.000Z",
     "domain": "gitops",
     "topics": [
-      "gitops",
-      "argo-cd",
       "argo",
-      "argocd"
+      "argocd",
+      "gitops"
     ],
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "argo",
     "releaseVersion": "v3.6.6"
+  },
+  {
+    "id": "cncf-d0b877365d91",
+    "title": "More than fake nodes: Who uses KWOK and how",
+    "summary": "It started with a poster At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Dibyo Mukherjee, Lead Software Engineer at Adobe, presented a poster on November 11: Snapshot, Replay, Verify: A KWOK CI Pattern...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
+    "publishedDate": "2026-12-10T14:00:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "flux-9c3fd6f71413",
+    "title": "v2.10.2",
+    "summary": "Highlights Flux v2.10.2 is a patch release that hardens artifact fetching and fixes several controller regressions. source-controller now verifies the digest of every layer of an OCI artifact after extracting it, so a truncated or corrupted layer fails the fetch instead of publishing an artifact whose contents do not match its digest, and it reads every certificate in a notation PEM bundle stored in a Secret. Helm index and chart downloads now enforce the configured size limits while reading, in",
+    "source": "Flux",
+    "sourceId": "flux",
+    "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.2",
+    "publishedDate": "2026-12-10T13:37:24.000Z",
+    "domain": "gitops",
+    "topics": [
+      "flux",
+      "gitops",
+      "cd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "flux",
+    "releaseVersion": "v2.10.2"
+  },
+  {
+    "id": "tempo-ca2c984dfd85",
+    "title": "v3.1.2",
+    "summary": "🔒 Security 🔒 deps: Update github.com/andybalholm/brotli to v1.2.7, fixing excessive memory allocation when decompressing crafted streams (CVE-2026-111497). (#8186) (@electron0zero) deps: Build Tempo with Go 1.27.4 to pick up upstream security and bug fixes. (#8452) (@carles-grafana) deps: Update github.com/go-jose/go-jose/v4 to v4.1.6 to pick up upstream security fixes (CVE-2026-116585, CVE-2026-116586, CVE-2026-116587). (#8197) (@renovate) deps: Update github.com/klauspost/compress to v1.20.2",
+    "source": "Grafana Tempo",
+    "sourceId": "tempo",
+    "url": "https://github.com/grafana/tempo/releases/tag/v3.1.2",
+    "publishedDate": "2026-12-10T12:15:02.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "tempo",
+      "tracing",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "tempo",
+    "releaseVersion": "v3.1.2"
+  },
+  {
+    "id": "cncf-4f77fd18dcdd",
+    "title": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
+    "summary": "Trust is the beating heart of Linkerd. OK, fine, we can be a little less dramatic about that. But one of the most important things that Linkerd does is set things up to allow microservices to...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
+    "publishedDate": "2026-12-10T12:00:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "tempo-32a47dcefa34",
+    "title": "v3.0.6",
+    "summary": "🔒 Security 🔒 overrides: Prevent race condition when status endpoints are read during user-configurable overrides reloads. (#8597) (@ruslan-mikhailov) deps: Update golang.org/x/net to v0.62.0 to pick up upstream security fixes (CVE-2026-78661, CVE-2026-97045). (#8200) (@renovate) deps: Update github.com/go-jose/go-jose/v4 to v4.1.6, fixing a denial-of-service vulnerability when parsing JWKs containing crafted RSA keys (CVE-2026-116587). (#8196) (@renovate) deps: Update github.com/andybalholm/br",
+    "source": "Grafana Tempo",
+    "sourceId": "tempo",
+    "url": "https://github.com/grafana/tempo/releases/tag/v3.0.6",
+    "publishedDate": "2026-12-10T10:35:43.000Z",
+    "domain": "tracing",
+    "topics": [
+      "tempo",
+      "tracing",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "tempo",
+    "releaseVersion": "v3.0.6"
+  },
+  {
+    "id": "tempo-d7351cddfa32",
+    "title": "v2.10.11",
+    "summary": "🔒 Security 🔒 overrides: Prevent race condition when status endpoints are read during user-configurable overrides reloads. (#8596) (@ruslan-mikhailov) deps: Update golang.org/x/net to v0.62.0 to pick up upstream security fixes (CVE-2026-78661, CVE-2026-97045). (#8199) (@renovate) deps: Update github.com/go-jose/go-jose/v4 to v4.1.6, fixing a denial-of-service vulnerability when parsing JWKs containing crafted RSA keys (CVE-2026-116587). (#8195) (@renovate) deps: Update github.com/klauspost/comp",
+    "source": "Grafana Tempo",
+    "sourceId": "tempo",
+    "url": "https://github.com/grafana/tempo/releases/tag/v2.10.11",
+    "publishedDate": "2026-12-10T10:31:22.000Z",
+    "domain": "tracing",
+    "topics": [
+      "tempo",
+      "tracing",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "tempo",
+    "releaseVersion": "v2.10.11"
+  },
+  {
+    "id": "helm-0d6ac4e5b580",
+    "title": "Helm v4.3.3",
+    "summary": "Helm v4.3.3 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack: for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwj",
+    "source": "Helm",
+    "sourceId": "helm",
+    "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
+    "publishedDate": "2026-12-10T05:17:39.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "helm",
+      "packaging"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "helm",
+    "releaseVersion": "v4.3.3"
+  },
+  {
+    "id": "helm-b62a89bb4299",
+    "title": "Helm v3.22.2",
+    "summary": "Helm v3.22.2 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack: for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mw",
+    "source": "Helm",
+    "sourceId": "helm",
+    "url": "https://github.com/helm/helm/releases/tag/v3.22.2",
+    "publishedDate": "2026-12-10T05:17:23.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "helm",
+      "packaging"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "helm",
+    "releaseVersion": "v3.22.2"
   },
   {
     "id": "argo-50b616ee6ef8",
@@ -867,46 +1058,6 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
-  },
-  {
-    "id": "helm-0d6ac4e5b580",
-    "title": "Helm v4.3.3",
-    "summary": "Helm v4.3.3 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack: for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mwj",
-    "source": "Helm",
-    "sourceId": "helm",
-    "url": "https://github.com/helm/helm/releases/tag/v4.3.3",
-    "publishedDate": "2026-12-07T04:16:01.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "helm",
-      "packaging"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "helm",
-    "releaseVersion": "v4.3.3"
-  },
-  {
-    "id": "helm-b62a89bb4299",
-    "title": "Helm v3.22.2",
-    "summary": "Helm v3.22.2 is a security release. Users are encouraged to upgrade to mitigate reported security vulnerabilities. The community keeps growing, and we'd love to see you there! Join the discussion in Kubernetes Slack: for questions and just to hang out for discussing PRs, code, and bugs Test, debug, and contribute charts: ArtifactHub/packages Notable Changes Please see the related GHSA's for full details: GHSA-2hw7-vh8c-mm54 GHSA-93vf-7wpc-3qjq GHSA-7jrj-346p-74mh GHSA-pc4m-vgvp-h97q GHSA-57p9-mw",
-    "source": "Helm",
-    "sourceId": "helm",
-    "url": "https://github.com/helm/helm/releases/tag/v3.22.2",
-    "publishedDate": "2026-12-07T04:15:22.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "helm",
-      "packaging"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "helm",
-    "releaseVersion": "v3.22.2"
   },
   {
     "id": "vector-559a897f3b40",
@@ -7469,25 +7620,6 @@
     "releaseVersion": "v0.164.0"
   },
   {
-    "id": "terraform-d39e8c90964e",
-    "title": "v1.17.1",
-    "summary": "1.17.1 (October 28, 2026) BUG FIXES: fmt: The original content of a file is now preserved if Terraform experiences an error writing to the original file. (#39303) Always evaluate module policies during destroy plan (#39455) stacks: report every policy result for a replaced resource instead of only one of them (#39453)",
-    "source": "Terraform",
-    "sourceId": "terraform",
-    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.1",
-    "publishedDate": "2026-10-28T18:02:22.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "terraform",
-    "releaseVersion": "v1.17.1"
-  },
-  {
     "id": "prometheus-d9b54a91d71f",
     "title": "v0.316.0-rc.2",
     "summary": "v0.316.0-rc.2",
@@ -7528,26 +7660,6 @@
     "releaseVersion": "3.16.0-rc.2"
   },
   {
-    "id": "grafana-e92794675a23",
-    "title": "Evaluate AI models for observability: o11y-bench joins Fireworks' Specialized Intelligence Index and reaches v1.1",
-    "summary": "When evaluating AI models for observability, generating a plausible query or explanation isn't enough. Teams need to know whether an agent's conclusions are supported by telemetry, whether its changes to dashboards actually work, and whether it can deliver reliable results consistently.This is why we built o11y-bench, Grafana Labs' open benchmark for evaluating AI models on observability and SRE tasks. And today, we're excited to share two updates: o11y-bench is now part of the Specialized Intel",
-    "source": "Grafana Labs",
-    "sourceId": "grafana",
-    "url": "https://grafana.com/blog/evaluate-ai-models-for-observability-o11y-bench-joins-fireworks-specialized-intelligence-index-and-reaches-v1-1/",
-    "publishedDate": "2026-10-28T16:08:24.000Z",
-    "domain": "grafana",
-    "topics": [
-      "grafana",
-      "dashboards",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "grafana",
-    "releaseVersion": "v1.1"
-  },
-  {
     "id": "pulumi-c3da962beff8",
     "title": "sdk/v3.273.0: Update module golang.org/x/net to v0.62.0 [SECURITY] (#25431)",
     "summary": "This PR contains the following updates: | Package | Change | Age | Confidence | |---|---|---|---| | golang.org/x/net | v0.60.0 → v0.62.0 | | | | golang.org/x/net | v0.61.0 → v0.62.0 | | | WarningSome dependencies could not be looked up. Check the Dependency Dashboard for more information. Avoid quadratic complexity when coalescing text nodes in html in golang.org/x/net CVE-2026-78661 / GO-2026-6860 More information Details When coalescing adjacent text nodes in addText and fosterParent, appendin",
@@ -7565,60 +7677,6 @@
     "releaseRelated": true,
     "releaseProject": "pulumi",
     "releaseVersion": "v3.273.0"
-  },
-  {
-    "id": "openai-75e2017ed4c5",
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "publishedDate": "2026-10-28T13:15:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "openai-2fc8e689e413",
-    "title": "Legora is building the agentic operating system for legal work",
-    "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-    "publishedDate": "2026-10-28T09:30:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "openai-41c97fe8dc29",
-    "title": "Legora is building the agentic operating system for legal work",
-    "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/legora",
-    "publishedDate": "2026-10-28T09:30:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "kubernetes-releases-2a84455c8255",
@@ -7734,45 +7792,6 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v3.16.0-rc.1"
-  },
-  {
-    "id": "backstage-2ebb625a4dec",
-    "title": "v1.57.0-next.0",
-    "summary": "See docs/releases/v1.57.0-next.0-changelog.md for more information.",
-    "source": "Backstage",
-    "sourceId": "backstage",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.57.0-next.0",
-    "publishedDate": "2026-10-27T17:44:00.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "backstage",
-      "developer-portal",
-      "idp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "backstage",
-    "releaseVersion": "v1.57.0-next.0"
-  },
-  {
-    "id": "vector-eb6c70bc239e",
-    "title": "vdev-v0.3.37",
-    "summary": "chore(ci): announce releases on Discord (#26897)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.37",
-    "publishedDate": "2026-10-27T17:32:18.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
   },
   {
     "id": "prometheus-10985660e895",
@@ -9815,24 +9834,5 @@
     "releaseRelated": true,
     "releaseProject": "cncf",
     "releaseVersion": "1.20"
-  },
-  {
-    "id": "kubernetes-b23e96a33235",
-    "title": "Kubernetes v1.37: Native Histograms Graduates to Beta",
-    "summary": "I'm excited to announce that native histogram support for Kubernetes metrics is graduating to Beta and is enabled by default in Kubernetes v1.37! Native histograms (previously introduced as Alpha in Kubernetes v1.36 under KEP-5808) bring high-resolution, low-cardinality observability to Kubernetes metrics. By adopting Prometheus Native Histograms, Kubernetes components now expose latency and duration metrics with far greater accuracy while significantly reducing telemetry storage and scraping ov",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta/",
-    "publishedDate": "2026-09-11T18:30:00.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
   }
 ]
