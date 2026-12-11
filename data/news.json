@@ -1,5 +1,101 @@
 [
   {
+    "id": "hashicorp-bf70351820ed",
+    "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+    "summary": "Terraform Enterprise 2.1 introduces new capabilities to strengthen infrastructure governance, streamline automation, and simplify enterprise infrastructure operations.",
+    "source": "HashiCorp",
+    "sourceId": "hashicorp",
+    "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+    "publishedDate": "2026-12-11T14:00:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "vault",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "hashicorp",
+    "releaseVersion": "2.1"
+  },
+  {
+    "id": "cncf-f18d9d01f8f1",
+    "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+    "summary": "A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The final result...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+    "publishedDate": "2026-12-11T12:00:00.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "grafana-b1746f6c50d1",
+    "title": "パナソニック コネクト、SaaS共通プラットフォームの統合可観測性基盤に「Grafana Cloud」を採用",
+    "summary": "英語版はこちら— AIを活用したフルスタック運用の更なる高度化と、AIエージェント監視を同時に推進 —オープンな可観測性（オブザーバビリティ）クラウドを提供するGrafana Labs（日本法人：グラファナラボ日本合同会社）は本日、パナソニックコネクトが、同社のクラウドエンジニアリングセンター（CEC）が管理する共通SaaS基盤の統合オブザーバビリティプラットフォームとして、Grafana Cloudを採用したことを発表しました。パナソニックコネクトは、Grafana Cloudの導入によって本番環境と開発環境の監視基盤を一本化し、運用高度化AI「Grafana Assistant」を活用して顧客向けサービスを支えるフルスタック環境の運用を効率化します。さらに、自社SaaSに組み込むAIエージェントの監視基盤として「Grafana Cloud Agent Observability」を導入します。採用の背景と目的パナソニック コネクトのクラウドエンジニアリングセンター（CEC）では、同社が展開する多様な顧客向けSaaSを支える共通プラットフォームの開発・運用を担っています。SaaSの規",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/",
+    "publishedDate": "2026-12-11T10:29:14.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "prometheus-5ef2c68bce9b",
+    "title": "3.17.0 / 2026-12-10",
+    "summary": "TL;DR CHANGELOG [SECURITY] Build: Bump Go to 1.26.10 (CVE-2026-111943). #20156 [SECURITY] Dependencies: Bump golang.org/x/net to v0.62.0 (CVE-2026-78661 / GO-2026-6860, CVE-2026-97045 / GO-2026-6866). #20211 [SECURITY] UI: Fix open redirect in the /graph compatibility redirect, where .. segments in the query string were resolved into the redirect target. #20055 [CHANGE] Kubernetes SD: __meta_kubernetes_service_loadbalancer_ip is again populated only from spec.loadBalancerIP, reverting the change",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+    "publishedDate": "2026-12-11T09:08:54.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "3.17.0"
+  },
+  {
+    "id": "prometheus-184bf2481ad9",
+    "title": "v0.317.0",
+    "summary": "v0.317.0",
+    "source": "Prometheus",
+    "sourceId": "prometheus",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0",
+    "publishedDate": "2026-12-11T08:19:59.000Z",
+    "domain": "prometheus",
+    "topics": [
+      "prometheus",
+      "promql",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "prometheus",
+    "releaseVersion": "v0.317.0"
+  },
+  {
     "id": "grafana-b0455f94df78",
     "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
     "summary": "LGTM, meet your model.Whether you're building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today's AI era, you shouldn't have to dig around to understand which services are involved or what telemetry is available. That's why we built an open model that works with any agent to explore your open source Grafana environment so you can find and use those relevant signals more efficiently.Today, we’re releasing Grafana O11y-1 Flash, an open weight",
@@ -7506,97 +7602,6 @@
     "releaseRelated": true,
     "releaseProject": "grafana",
     "releaseVersion": "13.3"
-  },
-  {
-    "id": "openai-d28967fce9c6",
-    "title": "How we detect frontier model misalignment",
-    "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "publishedDate": "2026-10-29T09:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "pulumi-5a72e1c25071",
-    "title": "pkg/v3.273.0: Changelog and go.mod updates for v3.273.0 (#25440)",
-    "summary": "Co-authored-by: github-actions github-actions@github.com",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.273.0",
-    "publishedDate": "2026-10-29T08:23:01.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.273.0"
-  },
-  {
-    "id": "kubernetes-eaceb9188b83",
-    "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
-    "summary": "In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (Red Hat) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. IntroductionsFrederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo: I'm a Senior Staff Software Engineer at",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/",
-    "publishedDate": "2026-10-29T05:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-38160a4a38b0",
-    "title": "Volcano v1.16 Released: NamespaceQueue, fairshare, and a broader HyperNode ecosystem",
-    "summary": "Volcano v1.16.0 is available . v1.16.0 introduces NamespaceQueue and the fairshare plugin. Tenants can use hierarchical queues within their own namespaces to organize quotas and queue hierarchies within administrator-authorized resource pools. Fairshare brings historical resource consumption...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/10/28/volcano-v1-16-released-namespacequeue-fairshare-and-a-broader-hypernode-ecosystem/",
-    "publishedDate": "2026-10-28T20:45:08.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cncf",
-    "releaseVersion": "v1.16"
-  },
-  {
-    "id": "pulumi-f1aae1d00811",
-    "title": "v3.273.0",
-    "summary": "3.273.0 (2026-10-28) Features [auto] Add up to the generated automation APIs for NodeJS, Python and Go #25055 [auto] Add logs commands to the generated automation APIs for NodeJS, Python and Go #25065 [pcl] Add a resourceExists builtin that checks whether a resource with a given ID exists without adopting it into the stack #25321 [sdkgen/nodejs] Generate static exists methods that check whether a resource with a given ID exists without adopting it into the stack #25329 [programgen/nodejs] Suppor",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.273.0",
-    "publishedDate": "2026-10-28T19:51:35.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.273.0"
   },
   {
     "id": "opentelemetry-2fceeec47152",

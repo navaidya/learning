@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-11T00:12:47.000Z",
+    "publishedDate": "2026-12-11T15:27:11.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langgraph-0732ea916717",
+    "title": "langgraph-cli==0.5.1",
+    "summary": "Changes since cli==0.5.0 release(cli): 0.5.1 (#10114) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) fix(cli): honor --agent-server-type for --image-uri and --push-to on data planes (#9944) chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-example with 3 updates (#10055) chore(deps): bump the minor-and-patch group in /libs/cli/js-examples with 3 updates (#10059) chore(deps): bump langgraph-api from 0.19.1 to 0.19.3 in /libs/cli in the minor-and-pat",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+    "publishedDate": "2026-12-11T00:26:40.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "0.5.1"
   },
   {
     "id": "langgraph-1a0fb07d740b",
@@ -7292,68 +7312,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.36.0"
-  },
-  {
-    "id": "phoenix-ae3bad79cd84",
-    "title": "arize-phoenix: v20.11.0",
-    "summary": "20.11.0 (2026-09-12) Features annotations: add GraphQL mutations for span, trace, and session notes (#16053) (e374a4d) mcp: serve the shared skills root on the /mcp mount (#15726) (dd2e22d) skills: add phoenix-error-analysis skill (#15727) (df349f2) Bug Fixes mcp: carry lifespan state into in-process tool dispatch (#16109) (a516ac3) Documentation restructure the Claude Code plugin docs as its own section (400d187)",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.11.0",
-    "publishedDate": "2026-09-12T04:26:27.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.11.0"
-  },
-  {
-    "id": "phoenix-91c7cdff1f8d",
-    "title": "arize-phoenix-sqlean: v0.1.2",
-    "summary": "0.1.2 (2026-09-12) Bug Fixes phoenix-sqlean: fix memory-safety and correctness bugs in the C driver (#14546) (6f2d5e9)",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.1.2",
-    "publishedDate": "2026-09-12T03:54:59.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v0.1.2"
-  },
-  {
-    "id": "pydantic-ai-11a1a84e460f",
-    "title": "v2.43.0 (2026-09-11)",
-    "summary": "What's Changed 🚀 Features Add a first-run banner describing the run, and open clai sessions with it by @DouweM in #7447 🐛 Bug Fixes Preserve text part boundaries after tool calls in OpenAIChatModel by @KaranJayakumar in #8235 fix(temporal): key tool opt-out checks on operation kind, not an MCP import by @adtyavrdhn in #8257 New Contributors @KaranJayakumar made their first contribution in #8235 Full Changelog: v2.42.0...v2.43.0",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.43.0",
-    "publishedDate": "2026-09-12T00:54:42.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-development",
-      "release"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.43.0"
   }
 ]

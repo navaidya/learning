@@ -1,5 +1,21 @@
 [
   {
+    "project": "hashicorp",
+    "version": "2.1",
+    "publishedDate": "2026-12-11T14:00:00.000Z",
+    "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+    "sourceId": "hashicorp",
+    "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
+  },
+  {
+    "project": "prometheus",
+    "version": "3.17.0",
+    "publishedDate": "2026-12-11T09:08:54.000Z",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+    "sourceId": "prometheus",
+    "title": "3.17.0 / 2026-12-10"
+  },
+  {
     "project": "argo",
     "version": "v3.6.6",
     "publishedDate": "2026-12-10T14:56:33.000Z",
@@ -38,14 +54,6 @@
     "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1",
     "sourceId": "kubernetes-releases",
     "title": "v1.38.0-rc.1"
-  },
-  {
-    "project": "prometheus",
-    "version": "3.13.7",
-    "publishedDate": "2026-12-09T17:47:15.000Z",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.7",
-    "sourceId": "prometheus",
-    "title": "3.13.7 / 2026-12-09"
   },
   {
     "project": "opentelemetry-collector",
@@ -126,14 +134,6 @@
     "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
     "sourceId": "karpenter",
     "title": "v1.15.1"
-  },
-  {
-    "project": "hashicorp",
-    "version": "2.1",
-    "publishedDate": "2026-12-04T08:00:00.000Z",
-    "url": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2",
-    "sourceId": "hashicorp",
-    "title": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1"
   },
   {
     "project": "containerd",
