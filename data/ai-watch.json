@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-11T15:27:11.000Z",
+    "publishedDate": "2026-12-12T10:01:36.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,127 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langgraph-cc1f19d0bec0",
+    "title": "langgraph==1.3.3",
+    "summary": "Changes since 1.3.2 release(langgraph): 1.3.3 (#10141) feat(langgraph): deprecate v3 event streaming (#10137) fix(langgraph): let two runs on one TranscriptChannel thread both finish (#10109) fix(langgraph): stop an async run once one of its saves has failed (#10139) test(langgraph): cover going back in time on a TranscriptChannel thread (#10115) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) fix(langgraph): only project finalized AIMessages into run.messages (#9226)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+    "publishedDate": "2026-12-12T00:30:23.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "1.3.3"
+  },
+  {
+    "id": "langgraph-0829b6b2418b",
+    "title": "langgraph-sdk==0.4.17",
+    "summary": "Changes since sdk==0.4.16 release(langgraph): 1.3.3 (#10141) release(sdk-py): 0.4.17 (#10140) feat(sdk-py): deprecate client.threads.stream() (#10138) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
+    "publishedDate": "2026-12-12T00:27:42.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "0.4.17"
+  },
+  {
+    "id": "phoenix-060b6b6621c2",
+    "title": "arize-phoenix-client: v5.0.0",
+    "summary": "5.0.0 (2026-12-11) ⚠ BREAKING CHANGES online project evals (#13989) Features online project evals (#13989) (20e9aec) server: add prompt clone REST endpoint (#18442) (ad9ea5e) Bug Fixes client: reject nonpositive AsyncExecutor concurrency (5619196), closes #18655 client: stop experiment status output from crashing on Windows (#18412) (9bca080) Documentation remove roadmap links from READMEs (#18685) (ab46816)",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.0.0",
+    "publishedDate": "2026-12-11T22:10:50.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v5.0.0"
+  },
+  {
+    "id": "phoenix-5a3c22edbfd0",
+    "title": "arize-phoenix: v23.0.0",
+    "summary": "23.0.0 (2026-12-11) ⚠ BREAKING CHANGES online project evals (#13989) Features online project evals (#13989) (20e9aec) server: add prompt clone REST endpoint (#18442) (ad9ea5e) Bug Fixes deps: update arize-phoenix-client to 4.0.0 (#18623) (32c2b83) deps: update arize-phoenix-evals to 4.0.0 (#18618) (dd1abdf) playground: sync built-in model prices and model lists (#18646) (44e3fbf) playground: sync built-in model prices and model lists (#18692) (82a1756) Documentation evals: explain multi-criteria",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0",
+    "publishedDate": "2026-12-11T22:00:05.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v23.0.0"
+  },
+  {
+    "id": "langfuse-ded0e2403c9d",
+    "title": "v4.98.0",
+    "summary": "What's Changed feat(plan-locks): name the plan that lifts a limit, with one way forward by @AbdallahAHO in #21864 feat(web): offer one next step after the first trace by @AbdallahAHO in #21833 feat(web): make Traces the only tracing setup by @AbdallahAHO in #21835 chore: require maintainer review for database migrations by @hassiebp in #21861 feat(web): say what is missing on empty Sessions and Users pages by @AbdallahAHO in #21834 fix(transcript): preserve thread continuity when distinct histor",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.98.0",
+    "publishedDate": "2026-12-11T21:49:19.000Z",
+    "domain": "tracing",
+    "topics": [
+      "tracing",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.98.0"
+  },
+  {
+    "id": "pydantic-ai-39e969beae68",
+    "title": "v2.81.0 (2026-12-11)",
+    "summary": "What's Changed 🚀 Features Report tool exceptions to the model in Pax's stock agent with ReportToolErrors, and let harness ReportToolErrors pass WorkspaceUnavailableError through by @DouweM in #15012 Pax: publish the full idle check so a supervisor can restart a session safely by @mpfaffenberger in #16775 Let ConversationSearch take a SearchableHistorySource that searches its own index by @dsfaccini in #16599 Give vendored code and git submodules no authority in a trusted Pax folder with workspa",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0",
+    "publishedDate": "2026-12-11T18:51:02.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai",
+    "releaseVersion": "v2.81.0"
   },
   {
     "id": "langgraph-0732ea916717",
