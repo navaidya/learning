@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-12T10:01:36.000Z",
+    "publishedDate": "2026-12-13T04:16:49.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "phoenix-05f41837356a",
+    "title": "arize-phoenix-evals: v5.0.0",
+    "summary": "5.0.0 (2026-12-12) ⚠ BREAKING CHANGES online project evals (#13989) Features online project evals (#13989) (20e9aec) Documentation evals: explain multi-criteria classification (#18570) (d7572e7) remove roadmap links from READMEs (#18685) (ab46816)",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.0.0",
+    "publishedDate": "2026-12-12T10:47:19.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v5.0.0"
   },
   {
     "id": "langgraph-cc1f19d0bec0",
