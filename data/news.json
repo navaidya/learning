@@ -7604,6 +7604,40 @@
     "releaseVersion": "13.3"
   },
   {
+    "id": "openai-d28967fce9c6",
+    "title": "How we detect frontier model misalignment",
+    "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+    "publishedDate": "2026-10-29T09:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "kubernetes-eaceb9188b83",
+    "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
+    "summary": "In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (TensorScale AI) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. IntroductionsFrederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo: I'm a Senior Staff Software Engi",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/",
+    "publishedDate": "2026-10-29T05:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "opentelemetry-2fceeec47152",
     "title": "Faster, smaller checkpoints: the File Log receiver now uses protobuf",
     "summary": "If you run the File Log receiver with a storage extension, the Collector writes a checkpoint every time it polls your log files. That checkpoint is how the receiver remembers where it stopped reading, so a restart does not lose or duplicate logs. For years that checkpoint format was JSON. Starting with OpenTelemetry Collector Contrib v0.164.0, checkpoints are always written as protobuf. On our benchmarks, saving a checkpoint is almost 5 times faster, loading one is more than 5 times faster, and ",
@@ -7623,6 +7657,25 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry",
     "releaseVersion": "v0.164.0"
+  },
+  {
+    "id": "terraform-d39e8c90964e",
+    "title": "v1.17.1",
+    "summary": "1.17.1 (October 28, 2026) BUG FIXES: fmt: The original content of a file is now preserved if Terraform experiences an error writing to the original file. (#39303) Always evaluate module policies during destroy plan (#39455) stacks: report every policy result for a replaced resource instead of only one of them (#39453)",
+    "source": "Terraform",
+    "sourceId": "terraform",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.1",
+    "publishedDate": "2026-10-28T18:02:22.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "terraform",
+    "releaseVersion": "v1.17.1"
   },
   {
     "id": "prometheus-d9b54a91d71f",
@@ -7682,6 +7735,42 @@
     "releaseRelated": true,
     "releaseProject": "pulumi",
     "releaseVersion": "v3.273.0"
+  },
+  {
+    "id": "openai-75e2017ed4c5",
+    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+    "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
+    "publishedDate": "2026-10-28T13:15:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-41c97fe8dc29",
+    "title": "Legora is building the agentic operating system for legal work",
+    "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/legora",
+    "publishedDate": "2026-10-28T09:30:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "kubernetes-releases-2a84455c8255",
@@ -7838,6 +7927,115 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry",
     "releaseVersion": "v0.164.0"
+  },
+  {
+    "id": "openai-d42fb1eb3362",
+    "title": "Retell uses OpenAI models to help power 100M monthly calls",
+    "summary": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/retell-ai",
+    "publishedDate": "2026-10-27T15:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-a3a879144b29",
+    "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+    "summary": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/oracle-apps-in-chatgpt",
+    "publishedDate": "2026-10-27T07:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "openai",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "kubernetes-72f530f5e4c9",
+    "title": "Announcing the Workload Conformance Working Group",
+    "summary": "We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group. The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standardCertified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads. Nothi",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
+    "publishedDate": "2026-10-27T04:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "opentelemetry-2860151fd3ac",
+    "title": "The case for OpenTelemetry maintainership",
+    "summary": "I believe OpenTelemetry&rsquo;s primary constraint isn&rsquo;t ideas, code contributions, or adoption, but maintainers. About me I&rsquo;ve been working on OpenTelemetry since early 2021. I&rsquo;m a maintainer of opentelemetry-java, opentelemetry-configuration, and opentelemetry-injector, and a member of the Technical Committee. In that time I&rsquo;ve worked at two observability companies, New Relic and now Grafana Labs, in roles with a charter to work on OpenTelemetry while also engaging in i",
+    "source": "OpenTelemetry",
+    "sourceId": "opentelemetry",
+    "url": "https://opentelemetry.io/blog/2026/case-for-opentelemetry-maintainership/",
+    "publishedDate": "2026-10-26T17:00:03.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "otel",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "hashicorp-9f2999dc4f8a",
+    "title": "Announcing the public preview of HashiCorp Vault Arc: Evolve security for emerging workloads",
+    "summary": "HashiCorp Vault Arc enters public preview, advancing security governance and supporting emerging machine and agentic workloads.",
+    "source": "HashiCorp",
+    "sourceId": "hashicorp",
+    "url": "https://www.hashicorp.com/blog/announcing-the-public-preview-of-hashicorp-vault-arc-evolve-security-for-emerging",
+    "publishedDate": "2026-10-26T16:00:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "vault",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "flux-9fe8a9dc9139",
+    "title": "v2.10.0",
+    "summary": "Highlights Flux v2.10.0 is a feature release. Users are encouraged to upgrade for the best experience. Overview of the new features: Object identity is generally available; the ObjectLevelWorkloadIdentity feature gate is retired SPIFFE mTLS for inter-controller communication Notification Event, Alert and Provider APIs promoted to v1 OCIRepository as a chart source for HelmRelease SOPS decryption for files encrypted with comment regexes, and --override-manager-before-dry-run (Kustomization) Image",
+    "source": "Flux",
+    "sourceId": "flux",
+    "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.0",
+    "publishedDate": "2026-10-26T15:54:58.000Z",
+    "domain": "gitops",
+    "topics": [
+      "flux",
+      "gitops",
+      "cd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "flux",
+    "releaseVersion": "v2.10.0"
   },
   {
     "id": "opentelemetry-collector-44fe0c5d3754",
@@ -8082,6 +8280,64 @@
       "cloud-native"
     ],
     "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "gateway-api-ce943420720d",
+    "title": "v1.7.0-rc.3",
+    "summary": "Note: v1.7.0-rc.2 was retired due to a problem on its release manifests Major Changes Since v1.7.0-rc.1 Feature Added pre-routing listener filters (filters) to ListenerSet (GEP-5224). (#5370, @snorwin) Bug or Regression Reverted HTTPRouteRetry.Attempts back to *int and lowered its minimum value to 0 so retries can be disabled per rule. (#5387, @mikemorris) Added CEL validation for LabelKey in XBackend's endpointSelector.matchLabels. (#5397, @snorwin) Marked the TLSRouteMixedMode feature as Stand",
+    "source": "Gateway API",
+    "sourceId": "gateway-api",
+    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0-rc.3",
+    "publishedDate": "2026-10-23T22:15:01.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "gateway-api",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "gateway-api",
+    "releaseVersion": "v1.7.0-rc.3"
+  },
+  {
+    "id": "gateway-api-592d36af92da",
+    "title": "conformance/v1.7.0-rc.3: chore: release v1.7.0-rc.3 (#5423)",
+    "summary": "Signed-off-by: Ricardo Pchevuzinske Katz katz@redhat.com",
+    "source": "Gateway API",
+    "sourceId": "gateway-api",
+    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/conformance%2Fv1.7.0-rc.3",
+    "publishedDate": "2026-10-23T20:16:59.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "gateway-api",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "gateway-api",
+    "releaseVersion": "v1.7.0-rc.3"
+  },
+  {
+    "id": "openai-298c8de07d18",
+    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+    "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+    "publishedDate": "2026-10-23T17:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
   },
@@ -9553,291 +9809,5 @@
     "releaseRelated": true,
     "releaseProject": "containerd",
     "releaseVersion": "1.12.0-rc.1"
-  },
-  {
-    "id": "opentelemetry-collector-7a34112d805e",
-    "title": "service/telemetry/telemetrytest/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Ftelemetry%2Ftelemetrytest%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:02.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-3fffac4eaafc",
-    "title": "service/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-ea57844c2462",
-    "title": "service/hostcapabilities/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fhostcapabilities%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-dd9e2fedbb24",
-    "title": "scraper/xscraper/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fxscraper%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-815d299ea377",
-    "title": "scraper/scrapertest/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscrapertest%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-d1a736861435",
-    "title": "scraper/scraperhelper/xscraperhelper/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fxscraperhelper%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-5e9edb25427f",
-    "title": "scraper/scraperhelper/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fscraperhelper%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:01.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-4c5da2169918",
-    "title": "scraper/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:00.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "opentelemetry-collector-f0dbfc98ad62",
-    "title": "receiver/xreceiver/v0.161.0",
-    "summary": "Module set beta, Version v0.161.0",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/receiver%2Fxreceiver%2Fv0.161.0",
-    "publishedDate": "2026-09-14T21:27:00.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v0.161.0"
-  },
-  {
-    "id": "prometheus-0ad0c326dcc7",
-    "title": "3.15.0-rc.0 / 2026-09-09",
-    "summary": "[CHANGE] PromQL: A range query whose end was not aligned to step caused subqueries inside it to evaluate past the parent's last actual step, inflating peakSamples in the query stats and against the query.max-samples limit, and wasting storage I/O reading samples that were never used in the result. Add tests to prevent regression of the fix made in #18081. #18598 [CHANGE] PromQL: Do not register a start timestamp reset if the start timestamp hasn't changed between subsequent samples. #19454 [CHAN",
-    "source": "Prometheus",
-    "sourceId": "prometheus",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.15.0-rc.0",
-    "publishedDate": "2026-09-14T19:17:49.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "promql",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "prometheus",
-    "releaseVersion": "3.15.0-rc.0"
-  },
-  {
-    "id": "prometheus-1b8628004d54",
-    "title": "v0.315.0-rc.0",
-    "summary": "v0.315.0-rc.0",
-    "source": "Prometheus",
-    "sourceId": "prometheus",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.315.0-rc.0",
-    "publishedDate": "2026-09-14T18:41:42.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "promql",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "prometheus",
-    "releaseVersion": "v0.315.0-rc.0"
-  },
-  {
-    "id": "kubernetes-4b75b9864fa0",
-    "title": "Kubernetes v1.37: Memory QoS Graduates to Beta",
-    "summary": "Memory QoS has graduated to Beta in Kubernetes v1.37 and is now enabled by default. On Linux nodes running cgroup v2, the feature uses the memory controller to give the kernel better guidance on how to treat container memory. It was first introduced as Alpha in v1.22, and expanded in v1.36 with tiered memory reservation. This post covers what changed in v1.37, what the Beta promotion means for cluster operators, and how to configure the feature. What changed in v1.37Memory QoS is Beta and enable",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/",
-    "publishedDate": "2026-09-14T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "kubernetes-081539c8be00",
-    "title": "Kubernetes Changed Block Tracking API - Beta Differences",
-    "summary": "Changed Block Tracking (CBT) support for CSI drivers shipped as Alpha in September 2025. With the March 2026 v1.0.0 release of the external-snapshot-metadata project, the feature moved to Beta. If you aren't yet familiar with changed block tracking for storage in Kubernetes, the Alpha announcement covers the motivation, the three primary components (the CSI SnapshotMetadata gRPC service, the SnapshotMetadataService CRD, and the external-snapshot-metadata sidecar), and a walkthrough of how to use",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/",
-    "publishedDate": "2026-09-14T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.0.0"
-  },
-  {
-    "id": "cncf-a433dd823abf",
-    "title": "Cilium 1.20: Gateway API ExternalAuth, TCPRoute/UDPRoute, ENI IPAM for IPv6, and more",
-    "summary": "Cilium 1.20, the second major open source Cilium release of 2026 after Cilium 1.19, is finally here. Three themes stand out in this release: Thank you to every contributor, reviewer and maintainer who made Cilium 1.20...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/09/14/cilium-1-20-gateway-api-externalauth-tcproute-udproute-eni-ipam-for-ipv6-and-more/",
-    "publishedDate": "2026-09-14T10:45:49.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "ebpf-cilium",
-      "cilium",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "cncf",
-    "releaseVersion": "1.20"
   }
 ]
