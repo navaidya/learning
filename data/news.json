@@ -1,5 +1,178 @@
 [
   {
+    "id": "cncf-848ab406741f",
+    "title": "The platform must account for what its agents do",
+    "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+    "publishedDate": "2026-12-15T12:30:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-6276ecf02783",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "publishedDate": "2026-12-15T06:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "karpenter-76f3d79427de",
+    "title": "v1.15.2",
+    "summary": "Old patch release. v1.15.3 is the latest patch for v1.15. Please upgrade. Bug Fixes only treat nodes without reschedulable pods as empty (backport #3695 to v1.15.x) (#3717) #3717 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
+    "publishedDate": "2026-12-15T00:11:16.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.15.2"
+  },
+  {
+    "id": "karpenter-0180914be025",
+    "title": "v1.15.1",
+    "summary": "Old patch release. v1.15.3 is the latest patch for v1.15. Please upgrade. Chores cherrypicks for v1.15.1 (#3463) #3463 (Derek Frank)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
+    "publishedDate": "2026-12-15T00:11:15.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.15.1"
+  },
+  {
+    "id": "karpenter-38a0f6314eef",
+    "title": "v1.15.0",
+    "summary": "Old patch release. v1.15.3 is the latest patch for v1.15. Please upgrade. Features dra prioritized alternatives support (#3142) #3142 (Ryan Mistretta) metrics: add karpenter_pods_disrupted_total counter (#3015) #3015 (praveen9354) metrics: add consolidation_policy and termination_mode labels to disruption metrics (#3179) #3179 (Derek Frank) add VPA prediction controller and store (#3134) #3134 (Jigisha Patil) default pod topology spread awareness (#3205) #3205 (Andrew Mitchell) account for insta",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.0",
+    "publishedDate": "2026-12-15T00:11:13.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.15.0"
+  },
+  {
+    "id": "karpenter-1f7deb0682ff",
+    "title": "v1.15.3",
+    "summary": "Bug Fixes revert consolidation candidate sort to disruption cost (backport #3459 to v1.15.x) (#3761) #3761 (Derek Frank)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.3",
+    "publishedDate": "2026-12-15T00:10:56.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.15.3"
+  },
+  {
+    "id": "cncf-545532134a9b",
+    "title": "What carries over from NGINX to Gateway API, and what comes next",
+    "summary": "For many Kubernetes teams, NGINX has been the front door for years. Usually, it got there through an Ingress controller. Now Kubernetes teams are exploring transitioning from the Ingress API to Gateway API, per CNCF’s recommendation,...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
+    "publishedDate": "2026-12-14T21:54:37.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "gateway-api",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": false
+  },
+  {
+    "id": "vector-58938b6a9bf2",
+    "title": "v0.64.0",
+    "summary": "The COSE team is happy to announce Vector 0.64.0! 🚀 Vector is a lightweight, ultra-fast tool for building observability pipelines that puts you in control of your data. Thanks to the 23 contributors who made the 36 changes in this release: 5 breaking changes 3 new features 5 enhancements 5 performance improvements 18 bug fixes Upgrading to 0.64? Read the upgrade guide. View the full release notes · See upcoming releases on the release calendar.",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/v0.64.0",
+    "publishedDate": "2026-12-14T18:39:33.000Z",
+    "domain": "logging",
+    "topics": [
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector",
+    "releaseVersion": "v0.64.0"
+  },
+  {
+    "id": "openai-6b47347d51fb",
+    "title": "Is insurance the answer?",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "publishedDate": "2026-12-14T18:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "openai",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "loki-4222b4b11dba",
     "title": "v4.0.0-rc.7",
     "summary": "4.0.0-rc.7 (2026-12-14) Features kafka: Support configurable SASL mechanism [release-4.0.0] (#26847) (2ed7771) Bug Fixes config: Apply common filesystem chunks_directory to object_store config [release-4.0.0] (#27038) (ff8d852) deps/security: Update Go to 1.27.5 [release-4.0.0] (#27094) (877d711) deps: Update github.com/grafana/dskit and indirect dependencies [release-4.0.0] (#27012) (14a6e21) ingester: Fix non-determinism in ingester sync flushes [release-4.0.0] (#26895) (3672544) lbac: Apply l",
@@ -32,6 +205,24 @@
     "topics": [
       "cncf",
       "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-e7d1442e1656",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "publishedDate": "2026-12-14T00:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
     ],
     "importance": "medium",
     "architectureShift": false,
@@ -1213,46 +1404,6 @@
     "releaseProject": "vector"
   },
   {
-    "id": "karpenter-0180914be025",
-    "title": "v1.15.1",
-    "summary": "Old patch release. v1.15.2 is the latest patch for v1.15. Please upgrade. Chores cherrypicks for v1.15.1 (#3463) #3463 (Derek Frank)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.1",
-    "publishedDate": "2026-12-04T19:45:34.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.15.1"
-  },
-  {
-    "id": "karpenter-38a0f6314eef",
-    "title": "v1.15.0",
-    "summary": "Old patch release. v1.15.2 is the latest patch for v1.15. Please upgrade. Features dra prioritized alternatives support (#3142) #3142 (Ryan Mistretta) metrics: add karpenter_pods_disrupted_total counter (#3015) #3015 (praveen9354) metrics: add consolidation_policy and termination_mode labels to disruption metrics (#3179) #3179 (Derek Frank) add VPA prediction controller and store (#3134) #3134 (Jigisha Patil) default pod topology spread awareness (#3205) #3205 (Andrew Mitchell) account for insta",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.0",
-    "publishedDate": "2026-12-04T19:45:33.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.15.0"
-  },
-  {
     "id": "karpenter-cfdd4a3ab17e",
     "title": "v1.14.3",
     "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Chores bump go to 1.26.10 and golang.org/x/net to v0.60.0 (release-v1.14.x) (#3454) #3454 (Derek Frank) cherrypicks for v1.14.3 (#3462) #3462 (Derek Frank)",
@@ -1331,26 +1482,6 @@
     "releaseRelated": true,
     "releaseProject": "karpenter",
     "releaseVersion": "v1.14.0"
-  },
-  {
-    "id": "karpenter-76f3d79427de",
-    "title": "v1.15.2",
-    "summary": "Bug Fixes only treat nodes without reschedulable pods as empty (backport #3695 to v1.15.x) (#3717) #3717 (Ryan Mistretta)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
-    "publishedDate": "2026-12-04T19:41:23.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.15.2"
   },
   {
     "id": "karpenter-883af0581484",
@@ -8059,44 +8190,6 @@
     "releaseRelated": false
   },
   {
-    "id": "hashicorp-9f2999dc4f8a",
-    "title": "Announcing the public preview of HashiCorp Vault Arc: Evolve security for emerging workloads",
-    "summary": "HashiCorp Vault Arc enters public preview, advancing security governance and supporting emerging machine and agentic workloads.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/announcing-the-public-preview-of-hashicorp-vault-arc-evolve-security-for-emerging",
-    "publishedDate": "2026-10-26T16:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "flux-9fe8a9dc9139",
-    "title": "v2.10.0",
-    "summary": "Highlights Flux v2.10.0 is a feature release. Users are encouraged to upgrade for the best experience. Overview of the new features: Object identity is generally available; the ObjectLevelWorkloadIdentity feature gate is retired SPIFFE mTLS for inter-controller communication Notification Event, Alert and Provider APIs promoted to v1 OCIRepository as a chart source for HelmRelease SOPS decryption for files encrypted with comment regexes, and --override-manager-before-dry-run (Kustomization) Image",
-    "source": "Flux",
-    "sourceId": "flux",
-    "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.0",
-    "publishedDate": "2026-10-26T15:54:58.000Z",
-    "domain": "gitops",
-    "topics": [
-      "flux",
-      "gitops",
-      "cd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "flux",
-    "releaseVersion": "v2.10.0"
-  },
-  {
     "id": "opentelemetry-collector-44fe0c5d3754",
     "title": "v1.70.0/v0.164.0",
     "summary": "Images and binaries here: https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.164.0 End User Changelog 💡 Enhancements 💡 cmd/mdatagen: Add support for supported_platforms in component metadata, allowing generated component tests to target explicitly supported platforms (#13319) 🧰 Bug fixes 🧰 cmd/mdatagen: Fix the generated dataPointKey function triggering gosec G115 (uint64 to int64 conversion) in components that use mdatagen. (#16176) The generated hash values ",
@@ -8339,64 +8432,6 @@
       "cloud-native"
     ],
     "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "gateway-api-ce943420720d",
-    "title": "v1.7.0-rc.3",
-    "summary": "Note: v1.7.0-rc.2 was retired due to a problem on its release manifests Major Changes Since v1.7.0-rc.1 Feature Added pre-routing listener filters (filters) to ListenerSet (GEP-5224). (#5370, @snorwin) Bug or Regression Reverted HTTPRouteRetry.Attempts back to *int and lowered its minimum value to 0 so retries can be disabled per rule. (#5387, @mikemorris) Added CEL validation for LabelKey in XBackend's endpointSelector.matchLabels. (#5397, @snorwin) Marked the TLSRouteMixedMode feature as Stand",
-    "source": "Gateway API",
-    "sourceId": "gateway-api",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0-rc.3",
-    "publishedDate": "2026-10-23T22:15:01.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "gateway-api",
-    "releaseVersion": "v1.7.0-rc.3"
-  },
-  {
-    "id": "gateway-api-592d36af92da",
-    "title": "conformance/v1.7.0-rc.3: chore: release v1.7.0-rc.3 (#5423)",
-    "summary": "Signed-off-by: Ricardo Pchevuzinske Katz katz@redhat.com",
-    "source": "Gateway API",
-    "sourceId": "gateway-api",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/conformance%2Fv1.7.0-rc.3",
-    "publishedDate": "2026-10-23T20:16:59.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "gateway-api",
-    "releaseVersion": "v1.7.0-rc.3"
-  },
-  {
-    "id": "openai-298c8de07d18",
-    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-    "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-    "publishedDate": "2026-10-23T17:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
   },
@@ -9768,44 +9803,5 @@
     "releaseRelated": true,
     "releaseProject": "containerd",
     "releaseVersion": "1.12.0"
-  },
-  {
-    "id": "opentelemetry-7b7c72fb5cd9",
-    "title": "Kubernetes attributes processor reaches v1.0.0 milestone",
-    "summary": "The Kubernetes attributes processor, which enriches your telemetry with Kubernetes metadata, has officially moved to v1.0.0! You can try it out on your custom distro, and it is also available as part of the latest opentelemetry-collector-contrib and opentelemetry-collector-k8s distro releases. Being v1.0.0 means the component is now verified to fulfill the &lsquo;stable&rsquo; stability criteria including requirements around testing, benchmarking, documentation and telemetry stability. It also e",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/k8s-attributes-processor-v1/",
-    "publishedDate": "2026-09-16T04:59:27.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry",
-    "releaseVersion": "v1.0.0"
-  },
-  {
-    "id": "kubernetes-993e015ba316",
-    "title": "Kubernetes v1.37: Pod-Level Resource Managers graduated to Beta",
-    "summary": "With the release of Kubernetes v1.37, the Pod-Level Resource Managers feature has graduated to Beta status (disabled by default)! First introduced as an Alpha feature in Kubernetes v1.36, this enhancement builds on Pod-Level Resources by equipping Kubelet's Topology Manager, CPU Manager, and Memory Manager to use Pod-level resource declarations (.spec.resources) directly when making hardware placement decisions. Bringing pod-level resources to node managersBefore this feature, obtaining exclusiv",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/",
-    "publishedDate": "2026-09-15T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
   }
 ]

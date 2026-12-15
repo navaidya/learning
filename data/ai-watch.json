@@ -1,12 +1,32 @@
 [
   {
+    "id": "langfuse-24706881c750",
+    "title": "v4.99.0",
+    "summary": "What's Changed feat(authz): resolve authorization contexts for ephemeral credentials by @marksalpeter in #21782 feat(rbac): resolve signed-in sessions through ContextResolver by @marksalpeter in #21901 chore(pricing): add gpt-6.3-astra, remove retired gpt-5/o3 models by @langfuse-pr-automation[bot] in #21907 feat(web): plan-lock tracking with the page's organization and project by @AbdallahAHO in #21972 test(worker): drop duplicate tab-whitespace template test by @nkabardin in #21985 test(worker",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.99.0",
+    "publishedDate": "2026-12-15T13:47:07.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.99.0"
+  },
+  {
     "id": "pydantic-ai-ec5fb94d76bf",
     "title": "CLAI2 bleeding",
     "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-14T15:38:06.000Z",
+    "publishedDate": "2026-12-15T12:46:50.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +37,82 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "phoenix-bb4b72da995e",
+    "title": "arize-phoenix-sqlean: v0.2.3",
+    "summary": "0.2.3 (2026-12-15) Bug Fixes phoenix-sqlean: bump bundled SQLite to 3.55.0 (#18747) (b82b40b)",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.3",
+    "publishedDate": "2026-12-15T01:26:36.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v0.2.3"
+  },
+  {
+    "id": "langgraph-79dfde7ac389",
+    "title": "langgraph-checkpoint-conformance==0.0.3",
+    "summary": "Initial release",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+    "publishedDate": "2026-12-14T23:05:17.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "0.0.3"
+  },
+  {
+    "id": "langgraph-a3ddc0a26bb6",
+    "title": "langgraph-checkpoint==4.4.0",
+    "summary": "Changes since checkpoint==4.3.2 release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directory (#10052) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116) chore(deps-dev): bump the major group in /libs/checkpoint with 2 updates (#10061) feat(langgraph): add TranscriptChannel (#10089) feat(checkpoint): add transcript storage to the saver interface (#9725) chore(deps):",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+    "publishedDate": "2026-12-14T22:29:11.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "4.4.0"
+  },
+  {
+    "id": "cncf-video-d14faf9b2c8a",
+    "title": "ChatLoopBackOff Episode 84: Agent Substrate with Henrik & Eitan",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=N9VQQKYLa0Q",
+    "publishedDate": "2026-12-14T16:58:15.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "phoenix-05f41837356a",
@@ -7297,63 +7393,5 @@
     "releaseRelated": true,
     "releaseProject": "phoenix",
     "releaseVersion": "v20.13.0"
-  },
-  {
-    "id": "langfuse-2e31352efcd7",
-    "title": "v3.225.8",
-    "summary": "What's Changed security: Resolve redirect paths with the URL constructor (v3 backport of #16928) by @Steffen911 in #17526 fix(ingestion): merge same-timestamp events in arrival order (v3 backport of #16925) by @Steffen911 in #17527 fix(shared): propagate GCS source-stream errors through pipeline() (v3 backport of #16995) by @Steffen911 in #17529 Full Changelog: v3.225.7...v3.225.8",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v3.225.8",
-    "publishedDate": "2026-09-16T11:26:54.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v3.225.8"
-  },
-  {
-    "id": "cncf-video-81688d8bcdb9",
-    "title": "Automated agent and bot traffic has officially surpassed human web traffic for the first time.",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/shorts/1AnXS5qUYDM",
-    "publishedDate": "2026-09-16T09:45:29.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "langfuse-ad6cd1bf12b3",
-    "title": "v4.37.0",
-    "summary": "What's Changed Features feat(ai-gateway): capture Responses facts in debug logs by @hassiebp in #17442 feat(mcp): Add batchUpsertDatasetItems tool by @bezbac in #17463 feat(worker): add Rust native addon scaffold (@langfuse/native) by @sumerman in #17062 feat(query-ast): declare per-table dedup without events LIMIT BY by @niklassemmler in #16981 feat(ai-gateway): upload finalized generations to Langfuse by @hassiebp in #17470 feat(query-ast): bind values with the compared column's ClickHouse typ",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.37.0",
-    "publishedDate": "2026-09-16T09:06:14.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.37.0"
   }
 ]
