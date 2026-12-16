@@ -1,12 +1,32 @@
 [
   {
+    "id": "pydantic-ai-1a7713375376",
+    "title": "v2.82.0 (2026-12-16)",
+    "summary": "What's Changed 🚀 Features Store InstructionDeltaPart's authority as a source, with authority derived from it by @DouweM in #16521 Add ModelProfile.announcement_omits_quoted_content to leave \"or quoted content\" out of the announcement by @DouweM in #15432 Spell a decision-model rubric explicitly with Rubric() and UseAsRubric, and deprecate inferring one from whole numbers by @DouweM in #15975 Add a public DurableEngineSuite that checks every capability case and scenario on a durable engine, with",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0",
+    "publishedDate": "2026-12-16T21:33:34.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai",
+    "releaseVersion": "v2.82.0"
+  },
+  {
     "id": "pydantic-ai-ec5fb94d76bf",
     "title": "CLAI2 bleeding",
     "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-16T05:29:34.000Z",
+    "publishedDate": "2026-12-16T20:54:04.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +37,98 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "cncf-video-db28d97feabd",
+    "title": "OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=nrBZwPj3Rr0",
+    "publishedDate": "2026-12-16T19:04:20.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-video-4e16fb354a70",
+    "title": "OpenRiti (formerly OpenChoreo): Developer Platform for Both Humans and Agents - Sameera Jayasoma",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=h1GczDRXxsQ",
+    "publishedDate": "2026-12-16T19:00:38.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "langgraph-91250821b1b2",
+    "title": "langgraph==1.3.4",
+    "summary": "Changes since 1.3.3 release(langgraph): 1.3.4 (#10208) release(checkpoint): 4.4.1 (#10207) feat(langgraph): deprecate step_timeout on invoke() and stream() (#10205) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+    "publishedDate": "2026-12-16T17:53:02.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "1.3.4"
+  },
+  {
+    "id": "langgraph-a2165dd1ba82",
+    "title": "langgraph-checkpoint==4.4.1",
+    "summary": "Changes since checkpoint==4.4.0 release(checkpoint): 4.4.1 (#10207) fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors (#10206)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+    "publishedDate": "2026-12-16T17:15:24.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "4.4.1"
+  },
+  {
+    "id": "phoenix-255f412d5f92",
+    "title": "arize-phoenix-evals: v5.1.0",
+    "summary": "5.1.0 (2026-12-16) Features evals: support Google Gemini Decisions API (gemini-decision-1) (#17989) (465406c) Bug Fixes evals: allow overriding max_retries in OpenAI, Azure, and Anthropic LLM factories (#18597) (2ae07b3)",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.0",
+    "publishedDate": "2026-12-16T16:59:19.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v5.1.0"
   },
   {
     "id": "langgraph-c87d7e6bd92c",
@@ -7329,26 +7441,5 @@
     "releaseRelated": true,
     "releaseProject": "phoenix",
     "releaseVersion": "v20.14.0"
-  },
-  {
-    "id": "langfuse-823ffcd238b2",
-    "title": "v4.38.0",
-    "summary": "What's Changed Features feat(api)!: reject legacy reads for new organizations by @maxdeichmann in #17487 feat(ci): deploy AI Gateway automatically to staging by @hassiebp in #17532 feat(api): attribute legacy GET rejections to clients by @maxdeichmann in #17539 feat(web): persistent trace summary strip with tags by @nmtrang29 in #17536 feat(filters): metadata key presence operators; coerce legacy empty-substring filters by @niklassemmler in #17357 feat(ai-gateway): isolate caller tracing context",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.38.0",
-    "publishedDate": "2026-09-17T15:26:11.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tracing",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.38.0"
   }
 ]

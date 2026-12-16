@@ -1,11 +1,51 @@
 [
   {
+    "project": "kubernetes-releases",
+    "version": "v1.38.0",
+    "publishedDate": "2026-12-16T16:26:03.000Z",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+    "sourceId": "kubernetes-releases",
+    "title": "v1.38.0"
+  },
+  {
+    "project": "oci-oke",
+    "version": "v10.0.0",
+    "publishedDate": "2026-12-16T16:16:52.000Z",
+    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v10.0.0",
+    "sourceId": "oci-oke",
+    "title": "v10.0.0"
+  },
+  {
+    "project": "argo",
+    "version": "v3.7.0-rc1",
+    "publishedDate": "2026-12-16T16:15:29.000Z",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.7.0-rc1",
+    "sourceId": "argo",
+    "title": "v3.7.0-rc1"
+  },
+  {
+    "project": "pulumi",
+    "version": "v3.281.0",
+    "publishedDate": "2026-12-16T13:40:03.000Z",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.281.0",
+    "sourceId": "pulumi",
+    "title": "v3.281.0"
+  },
+  {
     "project": "etcd",
     "version": "v3.7.5",
     "publishedDate": "2026-12-16T00:38:52.000Z",
     "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5",
     "sourceId": "etcd",
     "title": "v3.7.5"
+  },
+  {
+    "project": "kubernetes",
+    "version": "v1.38",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+    "sourceId": "kubernetes",
+    "title": "Kubernetes v1.38: The Lotus of the Heart"
   },
   {
     "project": "backstage",
@@ -22,14 +62,6 @@
     "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4",
     "sourceId": "karpenter",
     "title": "v1.14.4"
-  },
-  {
-    "project": "argo",
-    "version": "v3.5.13",
-    "publishedDate": "2026-12-15T18:13:16.000Z",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.13",
-    "sourceId": "argo",
-    "title": "v3.5.13"
   },
   {
     "project": "opentelemetry",
@@ -104,14 +136,6 @@
     "title": "Helm v4.3.3"
   },
   {
-    "project": "kubernetes-releases",
-    "version": "v1.38.0-rc.1",
-    "publishedDate": "2026-12-10T00:16:07.000Z",
-    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1",
-    "sourceId": "kubernetes-releases",
-    "title": "v1.38.0-rc.1"
-  },
-  {
     "project": "opentelemetry-collector",
     "version": "v1.73.0",
     "publishedDate": "2026-12-09T17:36:56.000Z",
@@ -128,36 +152,12 @@
     "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more"
   },
   {
-    "project": "pulumi",
-    "version": "v3.280.0",
-    "publishedDate": "2026-12-09T13:39:00.000Z",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.280.0",
-    "sourceId": "pulumi",
-    "title": "v3.280.0"
-  },
-  {
-    "project": "oci-oke",
-    "version": "v9.16.0",
-    "publishedDate": "2026-12-09T09:28:30.000Z",
-    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.16.0",
-    "sourceId": "oci-oke",
-    "title": "v9.16.0"
-  },
-  {
     "project": "istio",
     "version": "1.32",
     "publishedDate": "2026-12-09T00:00:00.000Z",
     "url": "https://istio.io/latest/blog/2026/pqc-update/",
     "sourceId": "istio",
     "title": "Istio PQC Update"
-  },
-  {
-    "project": "kubernetes",
-    "version": "v0.21",
-    "publishedDate": "2026-12-08T18:00:00.000Z",
-    "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
-    "sourceId": "kubernetes",
-    "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers"
   },
   {
     "project": "cncf",
@@ -230,13 +230,5 @@
     "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
     "sourceId": "kyverno",
     "title": "v1.20.0"
-  },
-  {
-    "project": "gateway-api",
-    "version": "v1.7.0",
-    "publishedDate": "2026-10-29T18:19:26.000Z",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0",
-    "sourceId": "gateway-api",
-    "title": "v1.7.0"
   }
 ]

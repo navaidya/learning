@@ -1,5 +1,139 @@
 [
   {
+    "id": "grafana-66b7f1125558",
+    "title": "Grafana Assistant's new built-in skills: reduce the context switching to better fit how you work",
+    "summary": "Organizations use Grafana for a wide range of use cases today, which means the way you work in the platform depends on the questions you need to answer, the data sources you use, and the way your team works. As a result, what you find often shapes what you want to do next.You need an experience that adapts with you, which is why we're changing Grafana Assistant to help you make those decisions as you go, without having to choose a mode up front or explain the same context again. Earlier this yea",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/grafana-assistant-s-new-built-in-skills-reduce-the-context-switching-to-better-fit-how-you-work/",
+    "publishedDate": "2026-12-16T17:27:43.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "kubernetes-releases-9a9a7260b6df",
+    "title": "v1.38.0",
+    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
+    "source": "Kubernetes Releases",
+    "sourceId": "kubernetes-releases",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+    "publishedDate": "2026-12-16T16:26:03.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes-releases",
+    "releaseVersion": "v1.38.0"
+  },
+  {
+    "id": "oci-oke-9f7ff2719ea0",
+    "title": "v10.0.0",
+    "summary": "10.0.0 (December 16, 2026) Added Support for Exadata Fleet Update - Search criteria for Exadata Releases 26.1 Support for Java Management Service 11.0 OCI Cache IPv6 endpoint support with acceptance tests and example Support for OKE: Portable Subnet Selection for Public and Private Kubernetes Load Balancers Support for invoice reconciliation in Metering Computation Support OpenSearch cluster and pipeline customer logging Support for OCI Control Center (OCC) 4.9 Feature Release Deprecation Remove",
+    "source": "OCI / OKE",
+    "sourceId": "oci-oke",
+    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v10.0.0",
+    "publishedDate": "2026-12-16T16:16:52.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "oci",
+      "oke",
+      "oracle"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "oci-oke",
+    "releaseVersion": "v10.0.0"
+  },
+  {
+    "id": "argo-7e5e051c2d6d",
+    "title": "v3.7.0-rc1",
+    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.7.0-rc1/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.7.0-rc1/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for contai",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.7.0-rc1",
+    "publishedDate": "2026-12-16T16:15:29.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.7.0-rc1"
+  },
+  {
+    "id": "argo-ca2ed86d4339",
+    "title": "gitops-engine/v3.7.0-rc1: chore: bump version to 3.7.0-rc1 on release-3.7 branch (#31785)",
+    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.7.0-rc1",
+    "publishedDate": "2026-12-16T15:12:14.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.7.0-rc1"
+  },
+  {
+    "id": "pulumi-f78ef04f7863",
+    "title": "v3.281.0",
+    "summary": "3.281.0 (2026-12-15) Features [sdk/go] Add ID to policyx policy args #26014 [cli] Add experimental pulumi agent commands to manage agents, their tasks, and their automations in Pulumi Cloud #25958 [auto] Add org webhook commands to the generated automation APIs for NodeJS, Python and Go #25068 [cli] Add experimental pulumi org start-trial command to start a Pulumi Cloud trial for an organization #25953 [cli] Add experimental pulumi org invite to invite people to a Pulumi Cloud organization by em",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.281.0",
+    "publishedDate": "2026-12-16T13:40:03.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.281.0"
+  },
+  {
+    "id": "cncf-a00e8a70dfe3",
+    "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
+    "summary": "KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences, and working towards a more inclusive cloud native...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
+    "publishedDate": "2026-12-16T12:30:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "etcd-5fcf69bb38c1",
     "title": "v3.7.5",
     "summary": "Please check out CHANGELOG for a full list of changes. And make sure to read upgrade guide before upgrading etcd (there may be breaking changes). For installation guides, please check out play.etcd.io and operating etcd. Latest support status for common architectures and operating systems can be found at supported platforms. Linux ETCD_VER=v3.7.5 # choose either URL GOOGLE_URL=https://storage.googleapis.com/etcd GITHUB_URL=https://github.com/etcd-io/etcd/releases/download DOWNLOAD_URL=${GOOGLE_U",
@@ -200,6 +334,24 @@
     "releaseVersion": "v3.6.18"
   },
   {
+    "id": "kubernetes-995e10c33d73",
+    "title": "Kubernetes v1.38: The Lotus of the Heart",
+    "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community. This release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28 have graduated to Beta, and 29 are entering Alpha",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+    "publishedDate": "2026-12-16T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v1.38"
+  },
+  {
     "id": "backstage-e1599286bd69",
     "title": "v1.58.0",
     "summary": "These are the release notes for the v1.58.0 release of Backstage. A huge thanks to the whole team of maintainers and contributors as well as the amazing Backstage Community for the hard work in getting this release developed and done. Highlights BREAKING: Backend logging The default backend and dynamic plugin loggers no longer depend directly on Winston. DefaultRootLoggerService and DefaultRootAuditorService replace the Winston-named classes, which remain available as deprecated aliases. Custom ",
@@ -219,6 +371,44 @@
     "releaseRelated": true,
     "releaseProject": "backstage",
     "releaseVersion": "v1.58.0"
+  },
+  {
+    "id": "pulumi-aa1df8ebaa2f",
+    "title": "sdk/v3.281.0",
+    "summary": "Add experimental pulumi agent commands to manage agents, tasks, and…",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.281.0",
+    "publishedDate": "2026-12-15T21:09:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.281.0"
+  },
+  {
+    "id": "pulumi-8d3d4c040b30",
+    "title": "pkg/v3.281.0",
+    "summary": "Add experimental pulumi agent commands to manage agents, tasks, and…",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.281.0",
+    "publishedDate": "2026-12-15T21:09:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.281.0"
   },
   {
     "id": "karpenter-883af0581484",
@@ -7910,24 +8100,6 @@
     "releaseRelated": false
   },
   {
-    "id": "openai-598c6194c0d3",
-    "title": "Qodo builds context into AI code review with Codex",
-    "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/qodo-codex-plugin",
-    "publishedDate": "2026-11-02T00:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
     "id": "opentelemetry-450c1c0b5763",
     "title": "OpenTelemetry eBPF Instrumentation reaches v1.0.0",
     "summary": "We&rsquo;re excited to announce v1.0.0 of OpenTelemetry eBPF Instrumentation—OBI! OBI brings OpenTelemetry observability to running Linux applications without requiring changes to their source code. It uses eBPF, together with runtime-specific instrumentation, to capture application metrics and traces across services, languages, and frameworks. You can start with request rates, errors, latency, and service dependencies, then build deeper visibility as your needs grow. This release fulfills the f",
@@ -7946,155 +8118,6 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry",
     "releaseVersion": "v1.0.0"
-  },
-  {
-    "id": "vector-8a0d56147cdc",
-    "title": "vdev-v0.3.38",
-    "summary": "chore(vdev): compile Vector once per e2e job (#26784)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.38",
-    "publishedDate": "2026-10-30T09:55:56.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
-    "id": "cncf-e13bb5a65d1d",
-    "title": "KubeCon + CloudNativeCon NA 2026: End User TAB recommendations and tips",
-    "summary": "KubeCon + CloudNativeCon NA 2026 in Salt Lake City will bring the cloud native community together with projects, vendors and end users in what is one of the largest open source events. In this post, we...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/10/29/kubecon-cloudnativecon-na-2026-end-user-tab-recommendations-and-tips/",
-    "publishedDate": "2026-10-30T00:43:04.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "opentofu-0b6b19ad60f0",
-    "title": "v1.13.5",
-    "summary": "1.13.5",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.5",
-    "publishedDate": "2026-10-29T21:42:59.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.5"
-  },
-  {
-    "id": "opentofu-fb7f5851f0e6",
-    "title": "v1.12.11",
-    "summary": "BUG FIXES: Fixed panic when provided invalid state encryption configuration. (#4784)",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.11",
-    "publishedDate": "2026-10-29T19:37:42.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.12.11"
-  },
-  {
-    "id": "opentofu-3a1cb9fcbe63",
-    "title": "v1.13.4",
-    "summary": "1.13.4",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.4",
-    "publishedDate": "2026-10-29T18:35:38.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.4"
-  },
-  {
-    "id": "gateway-api-980d52795e37",
-    "title": "v1.7.0",
-    "summary": "Major Themes Graduating to Standard HTTPRoute Retries (GEP-1731): the retry configuration of an HTTPRoute rule (codes, attempts and backoff) is promoted to the Standard channel, together with the HTTPRouteRetryCodes and HTTPRouteRetryConnectionError conformance features. The backoff field is implementation-specific because backoff behavior, especially jitter, varies between implementations. (#5357, @snorwin, #5359, @mikemorris) New in Experimental Gateway Address Routability (GEP-5093): routabil",
-    "source": "Gateway API",
-    "sourceId": "gateway-api",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0",
-    "publishedDate": "2026-10-29T18:19:26.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "gateway-api",
-    "releaseVersion": "v1.7.0"
-  },
-  {
-    "id": "cncf-6c97fe8bb17d",
-    "title": "The boundary problem in agentic AI is a platform problem",
-    "summary": "An autonomous agent will do exactly what its tools let it do, and no more. This sounds like a constraint. In practice it is the whole risk, because the set of things an agent’s tools let...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/10/29/the-boundary-problem-in-agentic-ai-is-a-platform-problem/",
-    "publishedDate": "2026-10-29T18:11:50.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "opentofu-936d40c3b2fa",
-    "title": "v1.12.10",
-    "summary": "1.12.10",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.10",
-    "publishedDate": "2026-10-29T17:12:07.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.12.10"
   },
   {
     "id": "opentelemetry-2fceeec47152",
@@ -9803,25 +9826,5 @@
     "importance": "high",
     "architectureShift": true,
     "releaseRelated": false
-  },
-  {
-    "id": "opentofu-0b1714f0beaa",
-    "title": "v1.13.0-rc1",
-    "summary": "The v1.13.x release series is supported until August 1 2027. 1.13.0 (Unreleased) UPGRADE NOTES: The \"winrm\" connection type for provisioners is no longer supported. (#4012) This connection type was deprecated in OpenTofu v1.12, and now removed in v1.13. Some of the upstream libraries OpenTofu was using to implement these features are no longer maintained, so it's not viable for us to offer this anymore. Modern Windows versions now support OpenSSH, and so we suggest that anyone currently relying ",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.0-rc1",
-    "publishedDate": "2026-09-17T15:24:48.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "opentofu",
-      "iac"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.0-rc1"
   }
 ]
