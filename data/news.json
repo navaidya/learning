@@ -1,5 +1,489 @@
 [
   {
+    "id": "etcd-5fcf69bb38c1",
+    "title": "v3.7.5",
+    "summary": "Please check out CHANGELOG for a full list of changes. And make sure to read upgrade guide before upgrading etcd (there may be breaking changes). For installation guides, please check out play.etcd.io and operating etcd. Latest support status for common architectures and operating systems can be found at supported platforms. Linux ETCD_VER=v3.7.5 # choose either URL GOOGLE_URL=https://storage.googleapis.com/etcd GITHUB_URL=https://github.com/etcd-io/etcd/releases/download DOWNLOAD_URL=${GOOGLE_U",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5",
+    "publishedDate": "2026-12-16T00:38:52.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.7.5"
+  },
+  {
+    "id": "etcd-bb2bab3ca9a8",
+    "title": "tests/v3.7.5",
+    "summary": "v3.7.5",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.7.5",
+    "publishedDate": "2026-12-16T00:28:17.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.7.5"
+  },
+  {
+    "id": "etcd-5d494dd2f889",
+    "title": "etcdutl/v3.7.5",
+    "summary": "v3.7.5",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/etcdutl%2Fv3.7.5",
+    "publishedDate": "2026-12-16T00:28:13.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.7.5"
+  },
+  {
+    "id": "etcd-fdf96ad2417b",
+    "title": "server/v3.7.5",
+    "summary": "v3.7.5",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.7.5",
+    "publishedDate": "2026-12-16T00:28:11.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.7.5"
+  },
+  {
+    "id": "etcd-829fc6766ea9",
+    "title": "pkg/v3.7.5",
+    "summary": "v3.7.5",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/pkg%2Fv3.7.5",
+    "publishedDate": "2026-12-16T00:28:04.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.7.5"
+  },
+  {
+    "id": "etcd-499be1438d2c",
+    "title": "v3.6.18",
+    "summary": "Please check out CHANGELOG for a full list of changes. And make sure to read upgrade guide before upgrading etcd (there may be breaking changes). For installation guides, please check out play.etcd.io and operating etcd. Latest support status for common architectures and operating systems can be found at supported platforms. Linux ETCD_VER=v3.6.18 # choose either URL GOOGLE_URL=https://storage.googleapis.com/etcd GITHUB_URL=https://github.com/etcd-io/etcd/releases/download DOWNLOAD_URL=${GOOGLE_",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.6.18",
+    "publishedDate": "2026-12-16T00:19:28.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.6.18"
+  },
+  {
+    "id": "etcd-99c2332fa742",
+    "title": "tests/v3.6.18",
+    "summary": "v3.6.18",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/tests%2Fv3.6.18",
+    "publishedDate": "2026-12-16T00:12:55.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.6.18"
+  },
+  {
+    "id": "etcd-380d9f278f97",
+    "title": "etcdutl/v3.6.18",
+    "summary": "v3.6.18",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/etcdutl%2Fv3.6.18",
+    "publishedDate": "2026-12-16T00:12:51.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.6.18"
+  },
+  {
+    "id": "etcd-1d59d9a11f47",
+    "title": "server/v3.6.18",
+    "summary": "v3.6.18",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/server%2Fv3.6.18",
+    "publishedDate": "2026-12-16T00:12:48.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.6.18"
+  },
+  {
+    "id": "etcd-05d48489827b",
+    "title": "pkg/v3.6.18",
+    "summary": "v3.6.18",
+    "source": "etcd",
+    "sourceId": "etcd",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/pkg%2Fv3.6.18",
+    "publishedDate": "2026-12-16T00:12:42.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "etcd",
+      "kubernetes",
+      "control-plane"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "etcd",
+    "releaseVersion": "v3.6.18"
+  },
+  {
+    "id": "backstage-e1599286bd69",
+    "title": "v1.58.0",
+    "summary": "These are the release notes for the v1.58.0 release of Backstage. A huge thanks to the whole team of maintainers and contributors as well as the amazing Backstage Community for the hard work in getting this release developed and done. Highlights BREAKING: Backend logging The default backend and dynamic plugin loggers no longer depend directly on Winston. DefaultRootLoggerService and DefaultRootAuditorService replace the Winston-named classes, which remain available as deprecated aliases. Custom ",
+    "source": "Backstage",
+    "sourceId": "backstage",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0",
+    "publishedDate": "2026-12-15T21:17:57.000Z",
+    "domain": "platform-engineering",
+    "topics": [
+      "platform-engineering",
+      "backstage",
+      "developer-portal",
+      "idp"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "backstage",
+    "releaseVersion": "v1.58.0"
+  },
+  {
+    "id": "karpenter-883af0581484",
+    "title": "v1.14.4",
+    "summary": "Old patch release. v1.14.5 is the latest patch for v1.14. Please upgrade. Bug Fixes only treat nodes without reschedulable pods as empty (backport #3695 to v1.14.x) (#3718) #3718 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4",
+    "publishedDate": "2026-12-15T19:26:23.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.4"
+  },
+  {
+    "id": "karpenter-cfdd4a3ab17e",
+    "title": "v1.14.3",
+    "summary": "Old patch release. v1.14.5 is the latest patch for v1.14. Please upgrade. Chores bump go to 1.26.10 and golang.org/x/net to v0.60.0 (release-v1.14.x) (#3454) #3454 (Derek Frank) cherrypicks for v1.14.3 (#3462) #3462 (Derek Frank)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3",
+    "publishedDate": "2026-12-15T19:26:22.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.3"
+  },
+  {
+    "id": "karpenter-a6101ef554fa",
+    "title": "v1.14.2",
+    "summary": "Old patch release. v1.14.5 is the latest patch for v1.14. Please upgrade. Bug Fixes allow enqueue onto NodeRepair controller if label synced after create (#3366) #3366 (Ryan Mistretta) capacity buffer: watch scalableRef workloads so buffers resolve … (#3387) #3387 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.2",
+    "publishedDate": "2026-12-15T19:26:20.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.2"
+  },
+  {
+    "id": "karpenter-397a1d36ba1d",
+    "title": "v1.14.1",
+    "summary": "Old patch release. v1.14.5 is the latest patch for v1.14. Please upgrade. Chores cherrypicks for v1.14.1 (#3238) #3238 (Ryan Mistretta)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.1",
+    "publishedDate": "2026-12-15T19:26:18.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.1"
+  },
+  {
+    "id": "karpenter-2abcdcd89af1",
+    "title": "v1.14.0",
+    "summary": "Old patch release. v1.14.5 is the latest patch for v1.14. Please upgrade. Features dra allocator implementation (#3082) #3082 (Jason Deal) add zone label to node/nodeclaim lifecycle metrics (#3096) #3096 (Derek Frank) Support CapacityBuffer API (#3028) #3028 (Sumukha Radhakrishna) consolidateAfter now applies to destination nodes during consolidation (#3006) #3006 (Derek Frank) dra consumable capacity + partitionable devices support (#3110) #3110 (Ryan Mistretta) add offering overrides and multi",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.0",
+    "publishedDate": "2026-12-15T19:26:17.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.0"
+  },
+  {
+    "id": "karpenter-c53a4c35f56e",
+    "title": "v1.14.5",
+    "summary": "Bug Fixes revert consolidation candidate sort to disruption cost (backport #3459 to v1.14.x) (#3746) #3746 (Drew Sirenko)",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.5",
+    "publishedDate": "2026-12-15T19:25:56.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.14.5"
+  },
+  {
+    "id": "argo-853f350f3a44",
+    "title": "v3.5.13",
+    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.5.13/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.5.13/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container im",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.13",
+    "publishedDate": "2026-12-15T18:13:16.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.5.13"
+  },
+  {
+    "id": "opentelemetry-a9d61c108b05",
+    "title": "Transform processor reaches v1",
+    "summary": "The Transform Processor is now v1. Starting with opentelemetry-collector-contrib v1.6.0, the Transform Processor is stable for traces, metrics, and logs. The release of v1 means the Transform Processor meets the Collector&rsquo;s &lsquo;stable&rsquo; stability criteria for testing, benchmarking, documentation, and telemetry. It also comes with a compatibility promise for all of 1.x. If you use the Transform Processor you have a guarantee the configuration and behavior of the processor stays back",
+    "source": "OpenTelemetry",
+    "sourceId": "opentelemetry",
+    "url": "https://opentelemetry.io/blog/2026/transform-processor-v1/",
+    "publishedDate": "2026-12-15T18:11:12.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentelemetry",
+    "releaseVersion": "v1.6.0"
+  },
+  {
+    "id": "argo-90046ede2328",
+    "title": "v3.6.7",
+    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.7/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.7/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container imag",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7",
+    "publishedDate": "2026-12-15T18:04:24.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.6.7"
+  },
+  {
+    "id": "argo-3719f299319c",
+    "title": "v3.4.19",
+    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.4.19/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.4.19/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container im",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.19",
+    "publishedDate": "2026-12-15T18:04:16.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo-cd",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.4.19"
+  },
+  {
+    "id": "argo-520b0c0f61df",
+    "title": "stable: Merge pull request #31772 from argoproj/update-version-1797354142",
+    "summary": "chore: bump version to 3.6.7 on release-3.6 branch",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/stable",
+    "publishedDate": "2026-12-15T17:12:53.000Z",
+    "domain": "gitops",
+    "topics": [
+      "argo",
+      "argocd",
+      "gitops"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "3.6.7"
+  },
+  {
+    "id": "argo-14d24acb0eb3",
+    "title": "gitops-engine/v3.6.7: Merge pull request #31772 from argoproj/update-version-1797354142",
+    "summary": "chore: bump version to 3.6.7 on release-3.6 branch",
+    "source": "Argo",
+    "sourceId": "argo",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.7",
+    "publishedDate": "2026-12-15T17:12:53.000Z",
+    "domain": "gitops",
+    "topics": [
+      "gitops",
+      "argo",
+      "argocd"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "argo",
+    "releaseVersion": "v3.6.7"
+  },
+  {
+    "id": "cncf-6682843e433f",
+    "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
+    "summary": "What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+    "publishedDate": "2026-12-15T16:27:28.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "cncf-848ab406741f",
     "title": "The platform must account for what its agents do",
     "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
@@ -15,6 +499,26 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
+  },
+  {
+    "id": "openai-b998739adf02",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "publishedDate": "2026-12-15T08:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "openai",
+    "releaseVersion": "6.1"
   },
   {
     "id": "openai-6276ecf02783",
@@ -113,6 +617,22 @@
     "releaseRelated": true,
     "releaseProject": "karpenter",
     "releaseVersion": "v1.15.3"
+  },
+  {
+    "id": "kubernetes-53d91107a6d7",
+    "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+    "summary": "What HappenedOn December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne. The only authorized avenue for reporting a vulnerability in etcd is via the Se",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+    "publishedDate": "2026-12-15T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "cncf-545532134a9b",
@@ -630,26 +1150,6 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
-  },
-  {
-    "id": "argo-520b0c0f61df",
-    "title": "stable: chore: bump version to 3.6.6 on release-3.6 branch (#31651)",
-    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/stable",
-    "publishedDate": "2026-12-09T23:08:16.000Z",
-    "domain": "gitops",
-    "topics": [
-      "argo",
-      "argocd",
-      "gitops"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "3.6.6"
   },
   {
     "id": "argo-d3cd3f135179",
@@ -1402,106 +1902,6 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "vector"
-  },
-  {
-    "id": "karpenter-cfdd4a3ab17e",
-    "title": "v1.14.3",
-    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Chores bump go to 1.26.10 and golang.org/x/net to v0.60.0 (release-v1.14.x) (#3454) #3454 (Derek Frank) cherrypicks for v1.14.3 (#3462) #3462 (Derek Frank)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.3",
-    "publishedDate": "2026-12-04T19:45:30.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.14.3"
-  },
-  {
-    "id": "karpenter-a6101ef554fa",
-    "title": "v1.14.2",
-    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Bug Fixes allow enqueue onto NodeRepair controller if label synced after create (#3366) #3366 (Ryan Mistretta) capacity buffer: watch scalableRef workloads so buffers resolve … (#3387) #3387 (Ryan Mistretta)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.2",
-    "publishedDate": "2026-12-04T19:45:29.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.14.2"
-  },
-  {
-    "id": "karpenter-397a1d36ba1d",
-    "title": "v1.14.1",
-    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Chores cherrypicks for v1.14.1 (#3238) #3238 (Ryan Mistretta)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.1",
-    "publishedDate": "2026-12-04T19:45:27.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.14.1"
-  },
-  {
-    "id": "karpenter-2abcdcd89af1",
-    "title": "v1.14.0",
-    "summary": "Old patch release. v1.14.4 is the latest patch for v1.14. Please upgrade. Features dra allocator implementation (#3082) #3082 (Jason Deal) add zone label to node/nodeclaim lifecycle metrics (#3096) #3096 (Derek Frank) Support CapacityBuffer API (#3028) #3028 (Sumukha Radhakrishna) consolidateAfter now applies to destination nodes during consolidation (#3006) #3006 (Derek Frank) dra consumable capacity + partitionable devices support (#3110) #3110 (Ryan Mistretta) add offering overrides and multi",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.0",
-    "publishedDate": "2026-12-04T19:45:25.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.14.0"
-  },
-  {
-    "id": "karpenter-883af0581484",
-    "title": "v1.14.4",
-    "summary": "Bug Fixes only treat nodes without reschedulable pods as empty (backport #3695 to v1.14.x) (#3718) #3718 (Ryan Mistretta)",
-    "source": "Karpenter",
-    "sourceId": "karpenter",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4",
-    "publishedDate": "2026-12-04T19:41:23.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "karpenter",
-      "kubernetes",
-      "autoscaling"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "karpenter",
-    "releaseVersion": "v1.14.4"
   },
   {
     "id": "kubernetes-releases-be9e554fdf1d",
@@ -7697,137 +8097,6 @@
     "releaseVersion": "v1.12.10"
   },
   {
-    "id": "gateway-api-fa6b20752e74",
-    "title": "conformance/v1.7.0",
-    "summary": "chore: Prep for v1.7.0 (#5433)",
-    "source": "Gateway API",
-    "sourceId": "gateway-api",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/conformance%2Fv1.7.0",
-    "publishedDate": "2026-10-29T16:57:38.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "gateway-api",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "gateway-api",
-    "releaseVersion": "v1.7.0"
-  },
-  {
-    "id": "vector-9c950aad21cd",
-    "title": "v0.61.0",
-    "summary": "The COSE team is happy to announce Vector 0.61.0! 🚀 Vector is a lightweight, ultra-fast tool for building observability pipelines that puts you in control of your data. Thanks to the 10 contributors who made the 24 changes in this release: 1 breaking change 3 security changes 3 new features 6 enhancements 11 bug fixes Upgrading to 0.61? Read the upgrade guide. View the full release notes · See upcoming releases on the release calendar.",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/v0.61.0",
-    "publishedDate": "2026-10-29T16:51:24.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector",
-    "releaseVersion": "v0.61.0"
-  },
-  {
-    "id": "opentofu-f84eaaaf35e3",
-    "title": "v1.13.3",
-    "summary": "1.13.3",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.3",
-    "publishedDate": "2026-10-29T16:48:30.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.3"
-  },
-  {
-    "id": "opentelemetry-6f0cb7142c5b",
-    "title": "Announcing the 2026 Governance Committee Election Results",
-    "summary": "We are delighted to announce the results of the 2026 OpenTelemetry Governance Committee Election! The OpenTelemetry project continues to bring together an exceptionally vibrant community, who are shaping the future of observability with their contributions. This year, active contributors have shown their commitment again by participating in our election process, and they&rsquo;ve done it in great numbers. 836 contributors were eligible to vote this year, and 345 of them cast their ballot. With a",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/gc-elections-results/",
-    "publishedDate": "2026-10-29T16:31:20.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "grafana-88af68a55b19",
-    "title": "Grafana 13.3 release: manage variables across dashboards, share findings with Notebooks, a UI refresh, and more",
-    "summary": "Grafana 13.3 is here, bringing more consistency and control to how you work across Grafana. Cross-dashboard variables help you manage shared dashboard controls from one place, while Notebooks let you capture and share findings from across Grafana in a single, editable document. You'll also get a first look at Grafana's biggest visual refresh since Grafana 7, along with new ways to guide and refine dashboards built with Grafana Assistant.Below are just some of the highlights from this release. Yo",
-    "source": "Grafana Labs",
-    "sourceId": "grafana",
-    "url": "https://grafana.com/blog/grafana-13-3-release-all-the-latest-features/",
-    "publishedDate": "2026-10-29T15:01:42.000Z",
-    "domain": "grafana",
-    "topics": [
-      "grafana",
-      "dashboards",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "grafana",
-    "releaseVersion": "13.3"
-  },
-  {
-    "id": "openai-d28967fce9c6",
-    "title": "How we detect frontier model misalignment",
-    "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "publishedDate": "2026-10-29T09:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "kubernetes-eaceb9188b83",
-    "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
-    "summary": "In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (TensorScale AI) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. IntroductionsFrederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo: I'm a Senior Staff Software Engi",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/",
-    "publishedDate": "2026-10-29T05:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
     "id": "opentelemetry-2fceeec47152",
     "title": "Faster, smaller checkpoints: the File Log receiver now uses protobuf",
     "summary": "If you run the File Log receiver with a storage extension, the Collector writes a checkpoint every time it polls your log files. That checkpoint is how the receiver remembers where it stopped reading, so a restart does not lose or duplicate logs. For years that checkpoint format was JSON. Starting with OpenTelemetry Collector Contrib v0.164.0, checkpoints are always written as protobuf. On our benchmarks, saving a checkpoint is almost 5 times faster, loading one is more than 5 times faster, and ",
@@ -7847,25 +8116,6 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry",
     "releaseVersion": "v0.164.0"
-  },
-  {
-    "id": "terraform-d39e8c90964e",
-    "title": "v1.17.1",
-    "summary": "1.17.1 (October 28, 2026) BUG FIXES: fmt: The original content of a file is now preserved if Terraform experiences an error writing to the original file. (#39303) Always evaluate module policies during destroy plan (#39455) stacks: report every policy result for a replaced resource instead of only one of them (#39453)",
-    "source": "Terraform",
-    "sourceId": "terraform",
-    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.1",
-    "publishedDate": "2026-10-28T18:02:22.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "terraform",
-    "releaseVersion": "v1.17.1"
   },
   {
     "id": "prometheus-d9b54a91d71f",
@@ -7925,42 +8175,6 @@
     "releaseRelated": true,
     "releaseProject": "pulumi",
     "releaseVersion": "v3.273.0"
-  },
-  {
-    "id": "openai-75e2017ed4c5",
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "publishedDate": "2026-10-28T13:15:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "openai-41c97fe8dc29",
-    "title": "Legora is building the agentic operating system for legal work",
-    "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/legora",
-    "publishedDate": "2026-10-28T09:30:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "kubernetes-releases-2a84455c8255",
@@ -8117,77 +8331,6 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry",
     "releaseVersion": "v0.164.0"
-  },
-  {
-    "id": "openai-d42fb1eb3362",
-    "title": "Retell uses OpenAI models to help power 100M monthly calls",
-    "summary": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/retell-ai",
-    "publishedDate": "2026-10-27T15:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "openai-a3a879144b29",
-    "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-    "summary": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-    "publishedDate": "2026-10-27T07:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "openai",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "kubernetes-72f530f5e4c9",
-    "title": "Announcing the Workload Conformance Working Group",
-    "summary": "We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group. The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standardCertified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads. Nothi",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
-    "publishedDate": "2026-10-27T04:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "opentelemetry-2860151fd3ac",
-    "title": "The case for OpenTelemetry maintainership",
-    "summary": "I believe OpenTelemetry&rsquo;s primary constraint isn&rsquo;t ideas, code contributions, or adoption, but maintainers. About me I&rsquo;ve been working on OpenTelemetry since early 2021. I&rsquo;m a maintainer of opentelemetry-java, opentelemetry-configuration, and opentelemetry-injector, and a member of the Technical Committee. In that time I&rsquo;ve worked at two observability companies, New Relic and now Grafana Labs, in roles with a charter to work on OpenTelemetry while also engaging in i",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/case-for-opentelemetry-maintainership/",
-    "publishedDate": "2026-10-26T17:00:03.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "opentelemetry-collector-44fe0c5d3754",
@@ -9680,128 +9823,5 @@
     "releaseRelated": true,
     "releaseProject": "opentofu",
     "releaseVersion": "v1.13.0-rc1"
-  },
-  {
-    "id": "containerd-e525061d9efa",
-    "title": "containerd 2.4.0",
-    "summary": "Welcome to the v2.4.0 release of containerd! containerd 2.4 is a regular (non-LTS) release with a shorter support window, intended for users who want to adopt new features sooner. As the release following the 2.3 LTS, it is the point in the release cycle where previously deprecated features may be removed, so this release may include breaking changes; check the notes below and clear any deprecation warnings from your current version before upgrading. Users prioritizing stability and a longer sup",
-    "source": "containerd",
-    "sourceId": "containerd",
-    "url": "https://github.com/containerd/containerd/releases/tag/v2.4.0",
-    "publishedDate": "2026-09-16T20:08:21.000Z",
-    "domain": "containers",
-    "topics": [
-      "containers",
-      "containerd",
-      "runtime"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "containerd",
-    "releaseVersion": "2.4.0"
-  },
-  {
-    "id": "holmesgpt-016b8318257c",
-    "title": "0.42.0",
-    "summary": "What's Changed Add conversation_link chat field rendered into the system prompt by @ezra-robusta in #2422 Surface MCP structuredContent and drop null optional params by @claude[bot] in #2459 Add configurable request timeout for New Relic toolset by @arikalon1 in #2457 Anonymize project slug in MCP toolset test fixture by @claude[bot] in #2463 Add GPU node diagnostics support to kubernetes-remediation MCP by @arikalon1 in #2462 Add namespaceScopedRBAC helm value for namespace-scoped Holmes instal",
-    "source": "HolmesGPT (Robusta)",
-    "sourceId": "holmesgpt",
-    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.42.0",
-    "publishedDate": "2026-09-16T19:31:54.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "holmesgpt",
-      "robusta",
-      "ai-sre"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "holmesgpt",
-    "releaseVersion": "0.42.0"
-  },
-  {
-    "id": "kubernetes-6cde82bb2202",
-    "title": "Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions",
-    "summary": "Kubernetes v1.37 brings important storage security features: emptyDir permission modes and bind mount options. They help application programmers and security professionals implement rigorous security policies, for example, prohibiting deletion of files across containers or execution of arbitrary binaries from writable volumes, directly in Kubernetes without any complicated circumvention. Linux storage and permission fundamentalsBefore diving into the new Kubernetes features, let us briefly revie",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/",
-    "publishedDate": "2026-09-16T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
-  },
-  {
-    "id": "holmesgpt-78b99f0501dc",
-    "title": "0.42.0-alpha",
-    "summary": "ROB-973: harden kubernetes-remediation file-read policy defaults in t… …he Helm chart (#2479) Chart side of [ROB-973](https://linear.app/robusta/issue/ROB-973/holmes-mcp-integrations-codex-h01-auto-approved-container-file-reads) / [ROB-1103](https://linear.app/robusta/issue/ROB-1103). Server side: robusta-dev/holmes-mcp-integrations PR \"ROB-973: harden read_file_from_container path policy\" (image `1.4.0`). ## What was wrong `mcpAddons.kubernetesRemediation.config.fileReadAllowedPaths` defaulted ",
-    "source": "HolmesGPT (Robusta)",
-    "sourceId": "holmesgpt",
-    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.42.0-alpha",
-    "publishedDate": "2026-09-16T16:57:37.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "holmesgpt",
-      "robusta",
-      "ai-sre"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "holmesgpt",
-    "releaseVersion": "0.42.0-alpha"
-  },
-  {
-    "id": "opentelemetry-collector-211ca593d3a1",
-    "title": "v1.67.0/v0.161.0",
-    "summary": "Images and binaries here: https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.161.0 End User Changelog 🛑 Breaking changes 🛑 pkg/pprofile: Remove deprecated AggregationTemporality, Duration, SetDuration (#15855) pkg/scraperhelper/controller: Remove deprecated AddScraper func (#15934) pkg/service: Remove deprecated ZapOptions (#15935) pkg/xconfmap: Remove deprecated WithForceUnmarshaler func (#15932) 💡 Enhancements 💡 pkg/pdata: avoid allocations in WriteInt64 and",
-    "source": "OpenTelemetry Collector",
-    "sourceId": "opentelemetry-collector",
-    "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.161.0",
-    "publishedDate": "2026-09-16T16:39:10.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "opentelemetry-collector",
-    "releaseVersion": "v1.67.0"
-  },
-  {
-    "id": "containerd-5bba6ec30d4d",
-    "title": "containerd API 1.12.0",
-    "summary": "Welcome to the api/v1.12.0 release of containerd! The 13th release for the containerd 1.x API aligns with the containerd 2.4 release. Highlights Image Storage Include media type in content create events (#13833) Runtime Add UpdateSandbox RPC to propagate sandbox controller updates to the shim (#14105) Allow specifying parent checkpoint directory when checkpointing with runc (#13699) Deprecations Deprecate containerd.io/runtime-allow-mounts shim annotation in favor of MountCapabilities bootstrap ",
-    "source": "containerd",
-    "sourceId": "containerd",
-    "url": "https://github.com/containerd/containerd/releases/tag/api%2Fv1.12.0",
-    "publishedDate": "2026-09-16T16:26:55.000Z",
-    "domain": "containers",
-    "topics": [
-      "containers",
-      "containerd",
-      "runtime"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "containerd",
-    "releaseVersion": "1.12.0"
   }
 ]

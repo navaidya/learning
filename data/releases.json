@@ -1,11 +1,51 @@
 [
   {
+    "project": "etcd",
+    "version": "v3.7.5",
+    "publishedDate": "2026-12-16T00:38:52.000Z",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5",
+    "sourceId": "etcd",
+    "title": "v3.7.5"
+  },
+  {
+    "project": "backstage",
+    "version": "v1.58.0",
+    "publishedDate": "2026-12-15T21:17:57.000Z",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0",
+    "sourceId": "backstage",
+    "title": "v1.58.0"
+  },
+  {
     "project": "karpenter",
-    "version": "v1.15.2",
-    "publishedDate": "2026-12-15T00:11:16.000Z",
-    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2",
+    "version": "v1.14.4",
+    "publishedDate": "2026-12-15T19:26:23.000Z",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4",
     "sourceId": "karpenter",
-    "title": "v1.15.2"
+    "title": "v1.14.4"
+  },
+  {
+    "project": "argo",
+    "version": "v3.5.13",
+    "publishedDate": "2026-12-15T18:13:16.000Z",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.13",
+    "sourceId": "argo",
+    "title": "v3.5.13"
+  },
+  {
+    "project": "opentelemetry",
+    "version": "v1.6.0",
+    "publishedDate": "2026-12-15T18:11:12.000Z",
+    "url": "https://opentelemetry.io/blog/2026/transform-processor-v1/",
+    "sourceId": "opentelemetry",
+    "title": "Transform processor reaches v1"
+  },
+  {
+    "project": "openai",
+    "version": "6.1",
+    "publishedDate": "2026-12-15T08:00:00.000Z",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "sourceId": "openai",
+    "title": "How Meesho lets AI clear low-risk pull requests"
   },
   {
     "project": "vector",
@@ -38,14 +78,6 @@
     "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
     "sourceId": "prometheus",
     "title": "3.17.0 / 2026-12-10"
-  },
-  {
-    "project": "argo",
-    "version": "v3.6.6",
-    "publishedDate": "2026-12-10T14:56:33.000Z",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
-    "sourceId": "argo",
-    "title": "v3.6.6"
   },
   {
     "project": "flux",
@@ -120,14 +152,6 @@
     "title": "Istio PQC Update"
   },
   {
-    "project": "backstage",
-    "version": "v1.58.0-next.2",
-    "publishedDate": "2026-12-08T18:04:57.000Z",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2",
-    "sourceId": "backstage",
-    "title": "v1.58.0-next.2"
-  },
-  {
     "project": "kubernetes",
     "version": "v0.21",
     "publishedDate": "2026-12-08T18:00:00.000Z",
@@ -198,30 +222,6 @@
     "url": "https://github.com/crossplane/crossplane/releases/tag/v2.5.0",
     "sourceId": "crossplane",
     "title": "v2.5.0"
-  },
-  {
-    "project": "etcd",
-    "version": "v3.7.4",
-    "publishedDate": "2026-11-19T00:06:43.000Z",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.4",
-    "sourceId": "etcd",
-    "title": "v3.7.4"
-  },
-  {
-    "project": "opentelemetry",
-    "version": "1.4",
-    "publishedDate": "2026-11-17T18:23:18.000Z",
-    "url": "https://opentelemetry.io/blog/2026/blog-policy-update/",
-    "sourceId": "opentelemetry",
-    "title": "Updates to our blog policy"
-  },
-  {
-    "project": "openai",
-    "version": "6.2",
-    "publishedDate": "2026-11-17T17:45:00.000Z",
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "sourceId": "openai",
-    "title": "Introducing GPT-6.2 Astra and Sol"
   },
   {
     "project": "kyverno",
