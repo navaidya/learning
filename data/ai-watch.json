@@ -1,12 +1,32 @@
 [
   {
+    "id": "langfuse-86915ef1977a",
+    "title": "v4.101.0",
+    "summary": "What's Changed fix(clickhouse): apply FINAL only to the table it is written on by @tomas-karnagel in #22351 fix(shared): keep top-level text beside tool calls in normalized IO by @LysanderKie in #20639 feat(ci): label Slack failures, link merged PRs, and filter manual deploy alerts by @LysanderKie in #22081 test(playground): stop the include-output menu story racing the fade-in by @LysanderKie in #22360 fix(billing): clarify the ClickHouse billing move notices and show times in UTC by @Steffen91",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0",
+    "publishedDate": "2026-12-17T22:32:18.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.101.0"
+  },
+  {
     "id": "pydantic-ai-ec5fb94d76bf",
     "title": "CLAI2 bleeding",
     "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-17T18:12:13.000Z",
+    "publishedDate": "2026-12-17T22:15:51.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
