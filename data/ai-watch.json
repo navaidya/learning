@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-17T05:31:17.000Z",
+    "publishedDate": "2026-12-17T18:12:13.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,47 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langfuse-d8c3a6440a7d",
+    "title": "v4.100.0",
+    "summary": "What's Changed Features feat(billing): switch a migrated org to ClickHouse billing at its start by @Steffen911 in #21947 feat(dashboards): colour number tiles by configured thresholds by @nkabardin in #19829 feat(topics): Allow users to create custom facets by @LysanderKie in #21923 feat(topics): catch calm dissatisfaction in Sentiment v2 and drop Mixed by @LysanderKie in #22163 feat(mcp): record tool count and response size of tools/list by @tobi12345 in #22171 feat(billing): let a trialing sub",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+    "publishedDate": "2026-12-17T13:01:26.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.100.0"
+  },
+  {
+    "id": "practical-ai-03f5a0ecba34",
+    "title": "An AI Agent Walks Into a Bank…",
+    "summary": "Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking about shoes.Specifically, how do you give an AI agent permission to spend up to $300 on a pair of shoes and exactly $0 on anything else?Aser, now NVIDIA’s Global Head of Banking and Insurance, joins Chris for a lively exploration of what he believes is the biggest transformation in banking since the industry tra",
+    "source": "Practical AI",
+    "sourceId": "practical-ai",
+    "url": "https://share.transistor.fm/s/687949d4",
+    "publishedDate": "2026-12-17T10:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "podcast",
+      "agent-development"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "pydantic-ai-1a7713375376",
@@ -7378,25 +7419,5 @@
     "releaseRelated": true,
     "releaseProject": "pydantic-ai",
     "releaseVersion": "v2.46.0"
-  },
-  {
-    "id": "falco-ddd6dae29ff6",
-    "title": "0.45.0-rc4",
-    "summary": "feat(falco): expose reload status and Unix socket control Add process identity, reload generations, and readiness observation through GET /reload for Falco Operator integration. Publish readiness after all enabled sources start and distinguish rejected validation from application. Add an opt-in Linux Unix socket listener. POST /reload queues a request and returns 202 with a generation baseline; clients poll GET /reload for the outcome. Keep POST exclusive to the Unix socket and document TCP obse",
-    "source": "Falco",
-    "sourceId": "falco",
-    "url": "https://github.com/falcosecurity/falco/releases/tag/0.45.0-rc4",
-    "publishedDate": "2026-09-18T10:09:46.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "infrastructure-security",
-      "release",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "falco",
-    "releaseVersion": "0.45.0-rc4"
   }
 ]

@@ -1,5 +1,323 @@
 [
   {
+    "id": "opentelemetry-dc8b80c81182",
+    "title": "Reliability and Security Share More Signals Than We Think",
+    "summary": "This is the second post in a series on observing the same system with OpenTelemetry. The first post, When Missing Telemetry Is the Signal, covers how to tell when you&rsquo;ve lost visibility. A queue starts growing, requests take longer, and workers use more CPU. The reliability team sees a capacity problem. The security team might see a service being flooded with unwanted work. Both teams are looking at the same behavior, and the queue length alone can&rsquo;t settle it. Demand might be legiti",
+    "source": "OpenTelemetry",
+    "sourceId": "opentelemetry",
+    "url": "https://opentelemetry.io/blog/2026/reliability-and-security-share-more-signals/",
+    "publishedDate": "2026-12-17T15:52:54.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "otel",
+      "observability"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "opentofu-217791cf496e",
+    "title": "v1.13.12",
+    "summary": "SECURITY ADVISORIES: Resolved GHSA-6v8p-grxf-g7q5 Resolved CVE-2026-88922 and CVE-2026-19585 (#4920) Resolved CVE-2026-97053 (#4960) Full Changelog: v1.13.11...v1.13.12",
+    "source": "OpenTofu",
+    "sourceId": "opentofu",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.12",
+    "publishedDate": "2026-12-17T14:19:14.000Z",
+    "domain": "terraform",
+    "topics": [
+      "opentofu",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentofu",
+    "releaseVersion": "v1.13.12"
+  },
+  {
+    "id": "opentofu-447b40a6764b",
+    "title": "v1.12.14",
+    "summary": "SECURITY ADVISORIES: Resolved GHSA-6v8p-grxf-g7q5 Resolved CVE-2026-88922 and CVE-2026-19585 (#4920) Resolved CVE-2026-97053 (#4960) Full Changelog: v1.12.13...v1.12.14",
+    "source": "OpenTofu",
+    "sourceId": "opentofu",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.14",
+    "publishedDate": "2026-12-17T14:18:57.000Z",
+    "domain": "terraform",
+    "topics": [
+      "opentofu",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentofu",
+    "releaseVersion": "v1.12.14"
+  },
+  {
+    "id": "cncf-8d87d3375daf",
+    "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+    "summary": "Key takeaways Spring Boot’s spring-boot-starter-opentelemetry and the OpenTelemetry community’s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties. Use Micrometer Observation for application operations in a Spring-managed observability setup, and use the...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+    "publishedDate": "2026-12-17T12:30:00.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cilium-f31432baa150",
+    "title": "1.20.6",
+    "summary": "Summary of Changes Minor Changes: bpf: differentiate TRACE_REASON_ENCRYPTED for signaling decrypted and encrypted traffic (Backport PR #50253, Upstream PR #49548, @smagnani96) gateway-api: Use standard Invalid reason for invalid static address status. (Backport PR #50345, Upstream PR #49555, @abraaoteixeira) http: Updated HTTP servers with timeouts and header limits. (Backport PR #50548, Upstream PR #50434, @nathanjsweet) Reduce the read permissions of /var/run/cilium to only the necessary users",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6",
+    "publishedDate": "2026-12-17T11:14:12.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "ebpf-cilium",
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.20.6"
+  },
+  {
+    "id": "cilium-78319b65a2e9",
+    "title": "1.19.12",
+    "summary": "Summary of Changes Minor Changes: clustermesh-apiserver: add http listener timeouts (Backport PR #50769, Upstream PR #50650, @brb) http: Updated HTTP servers with timeouts and header limits. (Backport PR #50554, Upstream PR #50434, @nathanjsweet) Bugfixes: datapath: Fix masquerade IP selection with route-discovered node addresses (Backport PR #50097, Upstream PR #46843, @tsotne95) envoy: drain proxy completions on cancellation and early errors (Backport PR #50729, Upstream PR #49489, @jrajahalme",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/v1.19.12",
+    "publishedDate": "2026-12-17T11:12:02.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.19.12"
+  },
+  {
+    "id": "cilium-37084aff2dfe",
+    "title": "1.18.18",
+    "summary": "Summary of Changes Bugfixes: envoy: drain proxy completions on cancellation and early errors (Backport PR #50730, Upstream PR #49489, @jrajahalme) Fix bug in identity-management-mode set to operator or both (beta) where the Operator does not allocate identities properly, which could result in Endpoints having identities whose labels were overwritten. (Backport PR #50224, Upstream PR #50160, @christarazi) Fix issue in StateDB impacting the load-balancer sub-system where during the start of the ag",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/v1.18.18",
+    "publishedDate": "2026-12-17T11:11:45.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.18.18"
+  },
+  {
+    "id": "cilium-2393ab3bbc06",
+    "title": "1.20.6",
+    "summary": "Release v1.20.6",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/1.20.6",
+    "publishedDate": "2026-12-17T10:25:34.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.20.6"
+  },
+  {
+    "id": "cilium-7044adb32893",
+    "title": "1.19.12",
+    "summary": "Release v1.19.12",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/1.19.12",
+    "publishedDate": "2026-12-17T10:07:53.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.19.12"
+  },
+  {
+    "id": "cilium-c0d4cf55ba78",
+    "title": "1.18.18",
+    "summary": "Release v1.18.18",
+    "source": "Cilium",
+    "sourceId": "cilium",
+    "url": "https://github.com/cilium/cilium/releases/tag/1.18.18",
+    "publishedDate": "2026-12-17T10:05:36.000Z",
+    "domain": "ebpf-cilium",
+    "topics": [
+      "cilium",
+      "ebpf",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cilium",
+    "releaseVersion": "1.18.18"
+  },
+  {
+    "id": "istio-2e43c4789c0d",
+    "title": "ISTIO-SECURITY-2026-011",
+    "summary": "Disclosure Details CVE(s) CVSS Impact Score 8.6 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H Affected Releases 1.32.0 to 1.32.1 1.31.0 to 1.31.5 1.30.0 to 1.30.9 CVE Istio CVEs GHSA-9437-hqf7-89h4 (CVSS score 8.6, High): istiod kept every ISTIO_VERSION value reported by an xDS client in memory, even after the client disconnected. A client could send very large, unique values on repeated connections until istiod ran out of memory. The request requires no credentials on port 15010 (or any workload",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/security/istio-security-2026-011/",
+    "publishedDate": "2026-12-17T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "8.6"
+  },
+  {
+    "id": "openai-3bf7f4bcfffb",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "publishedDate": "2026-12-17T00:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "istio-605ee18addaa",
+    "title": "Support for Istio 1.30 has ended",
+    "summary": "As previously announced, support for Istio 1.30 has now officially ended, with Istio 1.30.10 as its final release. At this point we will no longer back-port fixes for security issues and critical bugs to 1.30. We highly recommend that you upgrade to the latest version of Istio (1.32.2) if you haven&rsquo;t already.",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/support/announcing-1.30-eol-final/",
+    "publishedDate": "2026-12-17T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.30"
+  },
+  {
+    "id": "istio-d504db112902",
+    "title": "Announcing Istio 1.32.2",
+    "summary": "This release contains security fixes and bug fixes to improve robustness. This release note describes what&rsquo;s different between Istio 1.32.1 and 1.32.2. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-011. Istio CVEs GHSA-9437-hqf7-89h4 (CVSS score 8.6, High): istio",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/releases/1.32.x/announcing-1.32.2/",
+    "publishedDate": "2026-12-17T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.32.2"
+  },
+  {
+    "id": "istio-ecee668de07f",
+    "title": "Announcing Istio 1.31.6",
+    "summary": "This release contains security fixes and bug fixes to improve robustness. This release note describes what&rsquo;s different between Istio 1.31.5 and 1.31.6. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-011. Istio CVEs GHSA-9437-hqf7-89h4 (CVSS score 8.6, High): istio",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/releases/1.31.x/announcing-1.31.6/",
+    "publishedDate": "2026-12-17T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.31.6"
+  },
+  {
+    "id": "istio-9fda8f33f61e",
+    "title": "Announcing Istio 1.30.10",
+    "summary": "This release contains security fixes and bug fixes to improve robustness. This release note describes what&rsquo;s different between Istio 1.30.9 and 1.30.10. 1.30 reached end of life on December 17, 2026, and this is the final release to address ISTIO-SECURITY-2026-011. We encourage you to upgrade to a supported release. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspec",
+    "source": "Istio",
+    "sourceId": "istio",
+    "url": "https://istio.io/latest/news/releases/1.30.x/announcing-1.30.10/",
+    "publishedDate": "2026-12-17T00:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "service-mesh",
+      "istio",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "istio",
+    "releaseVersion": "1.30.10"
+  },
+  {
     "id": "grafana-66b7f1125558",
     "title": "Grafana Assistant's new built-in skills: reduce the context switching to better fit how you work",
     "summary": "Organizations use Grafana for a wide range of use cases today, which means the way you work in the platform depends on the questions you need to answer, the data sources you use, and the way your team works. As a result, what you find often shapes what you want to do next.You need an experience that adapts with you, which is why we're changing Grafana Assistant to help you make those decisions as you go, without having to choose a mode up front or explain the same context again. Earlier this yea",
@@ -7708,85 +8026,6 @@
     "releaseRelated": false
   },
   {
-    "id": "argo-8359e0bdff19",
-    "title": "gitops-engine/v3.6.0: chore: bump version to 3.6.0 on release-3.6 branch (#30754)",
-    "summary": "Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.0",
-    "publishedDate": "2026-11-03T21:24:39.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.6.0"
-  },
-  {
-    "id": "pulumi-f21ec96cb485",
-    "title": "sdk/v3.274.0",
-    "summary": "Harvest propertyDependencies from OutputValue inputs on RegisterResou…",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.274.0",
-    "publishedDate": "2026-11-03T20:30:23.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.274.0"
-  },
-  {
-    "id": "pulumi-30526e028a50",
-    "title": "pkg/v3.274.0",
-    "summary": "Harvest propertyDependencies from OutputValue inputs on RegisterResou…",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.274.0",
-    "publishedDate": "2026-11-03T20:30:23.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.274.0"
-  },
-  {
-    "id": "argo-c8379d2f6bb5",
-    "title": "v3.3.19",
-    "summary": "ImportantEND OF LIFE NOTICE This is the final release of the v3.3 release series. As of November 3rd, 2026 this version has reached end of life and will no longer receive bug fixes or security updates. Action Required: Please upgrade to a supported version (v3.4.13, v3.5.7, or v3.6.0). Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.3.19/manifests/install.yaml HA: kubectl create n",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.3.19",
-    "publishedDate": "2026-11-03T20:02:14.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo-cd",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.3.19"
-  },
-  {
     "id": "prometheus-085f7a213897",
     "title": "v0.316.0-rc.4",
     "summary": "v0.316.0-rc.4",
@@ -7827,26 +8066,6 @@
     "releaseVersion": "3.16.0-rc.4"
   },
   {
-    "id": "backstage-b6cc8453cb26",
-    "title": "v1.57.0-next.1",
-    "summary": "See docs/releases/v1.57.0-next.1-changelog.md for more information.",
-    "source": "Backstage",
-    "sourceId": "backstage",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.57.0-next.1",
-    "publishedDate": "2026-11-03T18:58:50.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "backstage",
-      "developer-portal",
-      "idp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "backstage",
-    "releaseVersion": "v1.57.0-next.1"
-  },
-  {
     "id": "prometheus-9cbc97e928d1",
     "title": "v3.16.0-rc.3",
     "summary": "v3.16.0-rc.3",
@@ -7865,23 +8084,6 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v3.16.0-rc.3"
-  },
-  {
-    "id": "grafana-71a049e2bfc1",
-    "title": "Trace linkage: connect the dots between your app traces and database queries",
-    "summary": "When an application request slows down, a trace can show a database call. Finding the database query behind it can be tedious, requiring you to switch between traces and database telemetry, as well as match timestamps or query text by hand. In Grafana Cloud, the Database Observability app already provides a window into all of your database telemetry, including query samples, performance history, and explain plan. But what if you could jump from that database call in the trace straight to its que",
-    "source": "Grafana Labs",
-    "sourceId": "grafana",
-    "url": "https://grafana.com/blog/trace-linkage-connect-the-dots-between-your-app-traces-and-database-queries/",
-    "publishedDate": "2026-11-03T15:05:03.000Z",
-    "domain": "grafana",
-    "topics": [
-      "grafana",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "cncf-bb771d725d5d",
@@ -7904,107 +8106,6 @@
     "releaseVersion": "v0.6.0"
   },
   {
-    "id": "cilium-cf51a61164c8",
-    "title": "1.21.0-pre.4",
-    "summary": "Summary of Changes Major Changes: bgp: support interface-based BGP unnumbered peering through autoDiscovery.mode: Unnumbered, discovering the peer's IPv6 link-local address on a configured interface and sending Router Advertisements for peer discovery. (#47394, @ecbaldwin) Enable BPF masquerading by default (#49411, @pchaigno) gateway-api: Add frontend client certificate validation (mTLS) support. (#48587, @arybolovlev) gateway-api: add initial support for listener TLS version options. (#49063, ",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.4",
-    "publishedDate": "2026-11-02T23:21:19.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.21.0-pre.4"
-  },
-  {
-    "id": "vector-8354038d25ef",
-    "title": "vdev-v0.3.39",
-    "summary": "feat(releasing): inline Vector upgrade guides (#26974)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.39",
-    "publishedDate": "2026-11-02T21:44:04.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
-    "id": "cilium-d3b99711f4a5",
-    "title": "1.21.0-pre.4",
-    "summary": "Release v1.21.0-pre.4",
-    "source": "Cilium",
-    "sourceId": "cilium",
-    "url": "https://github.com/cilium/cilium/releases/tag/1.21.0-pre.4",
-    "publishedDate": "2026-11-02T21:31:35.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "cilium",
-      "ebpf",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cilium",
-    "releaseVersion": "1.21.0-pre.4"
-  },
-  {
-    "id": "argo-947e9ee8338c",
-    "title": "v3.5.7",
-    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.5.7/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.5.7/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container imag",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.5.7",
-    "publishedDate": "2026-11-02T20:39:51.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo-cd",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.5.7"
-  },
-  {
-    "id": "argo-3136685d9b93",
-    "title": "v3.4.13",
-    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.4.13/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.4.13/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container im",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.4.13",
-    "publishedDate": "2026-11-02T20:20:20.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo-cd",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.4.13"
-  },
-  {
     "id": "grafana-a342800fb7d6",
     "title": "Instrumentation Hub in Grafana Cloud: start easier, stay in control",
     "summary": "It's no secret that getting started with observability can be much harder than it should be. That's why, at ObservabilityCon 2025, we introduced Instrumentation Hub: a guided, scalable way to roll out observability coverage while still keeping you in control. Today, we’re excited to announce that Instrumentation Hub is now Generally Available in Grafana Cloud.As we hinted at before, this new iteration introduces selective OpenTelemetry SDK injection, giving you deeper runtime insights for a wide",
@@ -8022,82 +8123,6 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "grafana"
-  },
-  {
-    "id": "opentelemetry-e24cd060e940",
-    "title": "Keycloak's observability journey: a guide for project maintainers",
-    "summary": "As part of an ongoing series, the Developer Experience SIG interviews organizations about their real-world OpenTelemetry deployments to share practical lessons with the broader community. This post features Keycloak, a CNCF project, and looks at the journey from the perspective of project maintainers who add native OpenTelemetry support to the software they ship. If you have ever needed an Identity and Access Management (IAM) solution, there is a good chance Keycloak was on your radar: a widely ",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/devex-keycloak/",
-    "publishedDate": "2026-11-02T15:39:10.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "backstage-5bd24bbb381b",
-    "title": "v1.56.3",
-    "summary": "Hey, I just made a Pull Request! This release adds the experimental Zensical engine for TechDocs, giving adopters a migration path ahead of Material for MkDocs shutting down on November 5th. It includes the new @backstage/plugin-techdocs-backend-module-zensical module, Zensical support in @techdocs/cli, and new alpha building blocks in @backstage/plugin-techdocs-node. Patches #36159. ✔️ Checklist A changeset describing the change and affected packages. (more info) Added or updated documentation ",
-    "source": "Backstage",
-    "sourceId": "backstage",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.56.3",
-    "publishedDate": "2026-11-02T15:10:28.000Z",
-    "domain": "platform-engineering",
-    "topics": [
-      "platform-engineering",
-      "backstage",
-      "developer-portal",
-      "idp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "backstage",
-    "releaseVersion": "v1.56.3"
-  },
-  {
-    "id": "openai-19244c7aa206",
-    "title": "Introducing the Grid Protectors Program",
-    "summary": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/grid-protectors-program",
-    "publishedDate": "2026-11-02T15:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-636ae29476a4",
-    "title": "The Linkerd Story: The people Behind The Service Mesh — A new documentary premieres at KubeCon + CloudNativeCon North America 2026",
-    "summary": "Join CNCF and Buoyant on November 9 in Salt Lake City for the premiere of a new documentary celebrating a decade of Linkerd, the evolution of service mesh technology, and the people who helped make it...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/11/02/the-linkerd-story-the-people-behind-the-service-mesh-a-new-documentary-premieres-at-kubecon-cloudnativecon-north-america-2026/",
-    "publishedDate": "2026-11-02T12:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "opentelemetry-450c1c0b5763",
@@ -9807,24 +9832,5 @@
     "releaseRelated": true,
     "releaseProject": "kubernetes",
     "releaseVersion": "v1.37"
-  },
-  {
-    "id": "opentelemetry-e7cdb0ee5b0e",
-    "title": "Dual-exporting .NET metrics with OTLP and Prometheus",
-    "summary": "Many applications export their metrics directly to Prometheus. If you&rsquo;re unfamiliar with Prometheus, in a nutshell it&rsquo;s a time-series database for storing metrics, like counters and histograms. Applications that store their metrics in Prometheus typically use a popular Prometheus client as part of the integration. Now that OpenTelemetry is a graduated CNCF project, many companies are now increasingly looking to move to OpenTelemetry to add more signals beyond metrics to their observa",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/dual-dotnet-metrics-export-with-otlp-and-prometheus/",
-    "publishedDate": "2026-09-18T12:07:36.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otlp",
-      "otel",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": true,
-    "releaseRelated": false
   }
 ]

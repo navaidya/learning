@@ -1,5 +1,29 @@
 [
   {
+    "project": "opentofu",
+    "version": "v1.13.12",
+    "publishedDate": "2026-12-17T14:19:14.000Z",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.12",
+    "sourceId": "opentofu",
+    "title": "v1.13.12"
+  },
+  {
+    "project": "cilium",
+    "version": "1.20.6",
+    "publishedDate": "2026-12-17T11:14:12.000Z",
+    "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6",
+    "sourceId": "cilium",
+    "title": "1.20.6"
+  },
+  {
+    "project": "istio",
+    "version": "8.6",
+    "publishedDate": "2026-12-17T00:00:00.000Z",
+    "url": "https://istio.io/latest/news/security/istio-security-2026-011/",
+    "sourceId": "istio",
+    "title": "ISTIO-SECURITY-2026-011"
+  },
+  {
     "project": "kubernetes-releases",
     "version": "v1.38.0",
     "publishedDate": "2026-12-16T16:26:03.000Z",
@@ -152,14 +176,6 @@
     "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more"
   },
   {
-    "project": "istio",
-    "version": "1.32",
-    "publishedDate": "2026-12-09T00:00:00.000Z",
-    "url": "https://istio.io/latest/blog/2026/pqc-update/",
-    "sourceId": "istio",
-    "title": "Istio PQC Update"
-  },
-  {
     "project": "cncf",
     "version": "3.13",
     "publishedDate": "2026-12-08T12:30:00.000Z",
@@ -182,22 +198,6 @@
     "url": "https://github.com/containerd/containerd/releases/tag/v2.4.3",
     "sourceId": "containerd",
     "title": "containerd 2.4.3"
-  },
-  {
-    "project": "cilium",
-    "version": "1.21.0-pre.5",
-    "publishedDate": "2026-12-03T02:08:04.000Z",
-    "url": "https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5",
-    "sourceId": "cilium",
-    "title": "1.21.0-pre.5"
-  },
-  {
-    "project": "opentofu",
-    "version": "v1.13.11",
-    "publishedDate": "2026-11-30T15:11:05.000Z",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
-    "sourceId": "opentofu",
-    "title": "v1.13.11"
   },
   {
     "project": "robusta",
