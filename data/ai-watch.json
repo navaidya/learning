@@ -1,12 +1,31 @@
 [
   {
+    "id": "pydantic-ai-ec5fb94d76bf",
+    "title": "CLAI2 bleeding",
+    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+    "publishedDate": "2026-12-17T05:31:17.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai"
+  },
+  {
     "id": "pydantic-ai-1a7713375376",
     "title": "v2.82.0 (2026-12-16)",
     "summary": "What's Changed 🚀 Features Store InstructionDeltaPart's authority as a source, with authority derived from it by @DouweM in #16521 Add ModelProfile.announcement_omits_quoted_content to leave \"or quoted content\" out of the announcement by @DouweM in #15432 Spell a decision-model rubric explicitly with Rubric() and UseAsRubric, and deprecate inferring one from whole numbers by @DouweM in #15975 Add a public DurableEngineSuite that checks every capability case and scenario on a durable engine, with",
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0",
-    "publishedDate": "2026-12-16T21:33:34.000Z",
+    "publishedDate": "2026-12-16T23:06:39.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -18,25 +37,6 @@
     "releaseRelated": true,
     "releaseProject": "pydantic-ai",
     "releaseVersion": "v2.82.0"
-  },
-  {
-    "id": "pydantic-ai-ec5fb94d76bf",
-    "title": "CLAI2 bleeding",
-    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-16T20:54:04.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai"
   },
   {
     "id": "cncf-video-db28d97feabd",
@@ -7398,48 +7398,5 @@
     "releaseRelated": true,
     "releaseProject": "falco",
     "releaseVersion": "0.45.0-rc4"
-  },
-  {
-    "id": "pydantic-ai-045d0b9488c8",
-    "title": "v2.45.0 (2026-09-17)",
-    "summary": "What's Changed 🚀 Features Add TypeSafeModel for TypeSafe's Jev by @adtyavrdhn in #8450 🐛 Bug Fixes Pass xhigh effort through on Bedrock when the model profile supports it by @willfrey in #8392 Allow gpt-5.6-sol, gpt-5.6-luna, and gpt-5.6-terra on Bedrock Converse by @pydanty in #7825 Resolve a DynamicToolset once per durable run instead of inside every durable unit by @DouweM in #8455 Hold one MCP server session per durable run instead of one per durable unit by @DouweM in #8463 Preserve tool ",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.45.0",
-    "publishedDate": "2026-09-18T04:31:12.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-development",
-      "release"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.45.0"
-  },
-  {
-    "id": "phoenix-c8ff5931708c",
-    "title": "arize-phoenix: v20.14.0",
-    "summary": "20.14.0 (2026-09-18) Features evals: Harbor benchmark for Phoenix MCP and CLI tools (#16192) (7f7d382) Bug Fixes cost: update built-in model token prices (#16199) (f4c3bae) pxi: link references from their owning skill (#16142) (4de212c) Documentation server: align create_graphql_router's docstring with its signature (#16269) (81c8e25) Miscellaneous Chores release arize-phoenix 20.14.0 (#16258) (829f116) release arize-phoenix-client 3.6.0 and repair the manifest (#16255) (a6834ea)",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.14.0",
-    "publishedDate": "2026-09-18T02:52:36.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "mcp",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "critical",
-    "architectureShift": true,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.14.0"
   }
 ]
