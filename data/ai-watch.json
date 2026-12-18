@@ -1,5 +1,40 @@
 [
   {
+    "id": "pydantic-ai-ec5fb94d76bf",
+    "title": "CLAI2 bleeding",
+    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+    "publishedDate": "2026-12-18T13:29:07.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "cncf-video-d14faf9b2c8a",
+    "title": "ChatLoopBackOff Episode 84: Agent Substrate with Henrik & Eitan",
+    "source": "CNCF YouTube",
+    "sourceId": "cncf-video",
+    "url": "https://www.youtube.com/watch?v=N9VQQKYLa0Q",
+    "publishedDate": "2026-12-18T06:06:25.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "video",
+      "infrastructure"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "phoenix-9ca112ebdba8",
     "title": "arize-phoenix-client: v5.1.0",
     "summary": "5.1.0 (2026-12-17) Features api: define webhook event schemas in OpenAPI (#18778) (7b780dd) api: expose opt-in project costs on existing REST routes (#18441) (3074529) Bug Fixes client: insert mustache prompt variable values verbatim (#17748) (c62c9b0) evals,client: restrict f-string template fields to data (#18910) (dfc1593)",
@@ -38,25 +73,6 @@
     "releaseRelated": true,
     "releaseProject": "phoenix",
     "releaseVersion": "v5.1.1"
-  },
-  {
-    "id": "pydantic-ai-ec5fb94d76bf",
-    "title": "CLAI2 bleeding",
-    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-17T22:53:43.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai"
   },
   {
     "id": "langfuse-86915ef1977a",
@@ -330,22 +346,6 @@
     "releaseRelated": true,
     "releaseProject": "langgraph",
     "releaseVersion": "4.4.0"
-  },
-  {
-    "id": "cncf-video-d14faf9b2c8a",
-    "title": "ChatLoopBackOff Episode 84: Agent Substrate with Henrik & Eitan",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=N9VQQKYLa0Q",
-    "publishedDate": "2026-12-14T16:58:15.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "phoenix-05f41837356a",
