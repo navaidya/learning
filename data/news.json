@@ -1,5 +1,23 @@
 [
   {
+    "id": "kubernetes-691ed60d01a6",
+    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+    "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler, one release at a time. In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang ",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+    "publishedDate": "2026-12-17T18:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v1.38"
+  },
+  {
     "id": "opentelemetry-dc8b80c81182",
     "title": "Reliability and Security Share More Signals Than We Think",
     "summary": "This is the second post in a series on observing the same system with OpenTelemetry. The first post, When Missing Telemetry Is the Signal, covers how to tell when you&rsquo;ve lost visibility. A queue starts growing, requests take longer, and workers use more CPU. The reliability team sees a capacity problem. The security team might see a service being flooded with unwanted work. Both teams are looking at the same behavior, and the queue length alone can&rsquo;t settle it. Demand might be legiti",
@@ -8004,26 +8022,6 @@
     "releaseRelated": true,
     "releaseProject": "argo",
     "releaseVersion": "v3.6.0"
-  },
-  {
-    "id": "grafana-3fdf39866779",
-    "title": "Bridging Alloy and OpenTelemetry: the OTel engine is now in Public Preview",
-    "summary": "Many Grafana Cloud customers love what Alloy offers them, but we're also seeing a growing base of users who feel the same way about the OpenTelemetry Collector. We want to make it easy for customers to make the decision that makes the most sense, regardless of their preference.When we introduced the OpenTelemetry engine for Grafana Alloy, we set out to give teams a way to run native OTLP pipelines without giving up the power and flexibility Alloy is known for. Since then we've kept building: iro",
-    "source": "Grafana Labs",
-    "sourceId": "grafana",
-    "url": "https://grafana.com/blog/bridging-alloy-and-opentelemetry-the-otel-engine-is-now-in-public-preview/",
-    "publishedDate": "2026-11-03T21:32:18.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otlp",
-      "collector",
-      "grafana",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "prometheus-085f7a213897",

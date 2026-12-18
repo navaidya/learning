@@ -1,5 +1,13 @@
 [
   {
+    "project": "kubernetes",
+    "version": "v1.38",
+    "publishedDate": "2026-12-17T18:30:00.000Z",
+    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+    "sourceId": "kubernetes",
+    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta"
+  },
+  {
     "project": "opentofu",
     "version": "v1.13.12",
     "publishedDate": "2026-12-17T14:19:14.000Z",
@@ -62,14 +70,6 @@
     "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5",
     "sourceId": "etcd",
     "title": "v3.7.5"
-  },
-  {
-    "project": "kubernetes",
-    "version": "v1.38",
-    "publishedDate": "2026-12-16T00:00:00.000Z",
-    "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-    "sourceId": "kubernetes",
-    "title": "Kubernetes v1.38: The Lotus of the Heart"
   },
   {
     "project": "backstage",
