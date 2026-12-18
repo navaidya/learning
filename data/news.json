@@ -1,5 +1,140 @@
 [
   {
+    "id": "gateway-api-3052163538d4",
+    "title": "v1.7.1",
+    "summary": "What's Changed [release-1.7] fix: typo in BackendTLSPolicy conformance test by @k8s-infra-cherrypick-robot in #5477 fix: backport ExternalAuth security fixes to release-1.7 by @ericdbishop in #5560 Full Changelog: v1.7.0...v1.7.1",
+    "source": "Gateway API",
+    "sourceId": "gateway-api",
+    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.1",
+    "publishedDate": "2026-12-18T19:49:23.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "gateway-api",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "gateway-api",
+    "releaseVersion": "v1.7.1"
+  },
+  {
+    "id": "gateway-api-e981cf51ddc2",
+    "title": "conformance/v1.7.1",
+    "summary": "Merge pull request #5560 from ericdbishop/cherry-pick-external-auth-r…",
+    "source": "Gateway API",
+    "sourceId": "gateway-api",
+    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/conformance%2Fv1.7.1",
+    "publishedDate": "2026-12-18T19:37:48.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "gateway-api",
+      "networking"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "gateway-api",
+    "releaseVersion": "v1.7.1"
+  },
+  {
+    "id": "grafana-93a7b0530aed",
+    "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
+    "summary": "In 2026, engineers started shipping code written by agents. In 2027, we’ll see the real-world implications of agent-driven development: more code means more services, more telemetry, and more AI in the loop. The teams that win will be the ones that can see what their agents did, what it cost, and, most importantly, why.We checked our read against the data: the 2026 Observability Survey (1,363 practitioners, 76 countries), our executive survey with ETR (300 IT and engineering leaders), outside an",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
+    "publishedDate": "2026-12-18T16:57:43.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "kyverno-195faec5b683",
+    "title": "v1.19.3-rc.1",
+    "summary": "Release candidate for testing, not a stable release. Both Helm charts use 3.9.3-rc.1. Known test failures: The non-required Tests workflow failed on this commit. Failures included conformance tests (including block-ephemeral-containers), K6 tests and cluster setup errors. Some also failed before the latest backports; not all causes have been established. Unit tests passed on retry after a cache timing assertion failed. Features feat(charts): select the Pod Security Admission version for policies",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.3-rc.1",
+    "publishedDate": "2026-12-18T16:03:38.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno",
+    "releaseVersion": "v1.19.3-rc.1"
+  },
+  {
+    "id": "kyverno-cbad5c91dbf2",
+    "title": "v1.20.1-rc.1",
+    "summary": "All mandatory release validation and remote verification completed for 19175cd01dfb50d146e74db02c090d2ab3346790. Charts: {\"kyverno\": \"3.10.1-rc.1\", \"kyverno-policies\": \"3.10.1-rc.1\"}. Full matrix and diagnostics: https://github.com/kyverno/kyverno/actions/runs/50313328098.",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.1-rc.1",
+    "publishedDate": "2026-12-18T15:45:59.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno",
+    "releaseVersion": "v1.20.1-rc.1"
+  },
+  {
+    "id": "kyverno-a7f5cc3cac49",
+    "title": "kyverno-policies-chart-3.9.3-rc.1",
+    "summary": "kyverno-policies-chart-3.9.3-rc.1",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/kyverno-policies-chart-3.9.3-rc.1",
+    "publishedDate": "2026-12-18T15:08:53.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno"
+  },
+  {
+    "id": "kyverno-c29c888d8657",
+    "title": "kyverno-chart-3.9.3-rc.1",
+    "summary": "kyverno-chart-3.9.3-rc.1",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/kyverno-chart-3.9.3-rc.1",
+    "publishedDate": "2026-12-18T15:08:53.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno"
+  },
+  {
     "id": "cncf-152c8939b1f2",
     "title": "Istio PQC Update",
     "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...",
@@ -17,6 +152,43 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
+  },
+  {
+    "id": "openai-7937d54a3be5",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "publishedDate": "2026-12-18T11:30:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "openai-3aeade938fba",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "publishedDate": "2026-12-18T08:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "openai",
+      "ai-agent",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "openai"
   },
   {
     "id": "kubernetes-691ed60d01a6",
@@ -7801,44 +7973,6 @@
     "releaseProject": "vector"
   },
   {
-    "id": "robusta-1681514ef625",
-    "title": "0.54.0",
-    "summary": "What's Changed ROB-1648 Trigger Triggered Workflows from any trigger, and on Deployment rollouts by @Sheeproid in #2204 ROB-1654 Name the rollout revision in trigger_workflow_event's payload by @Sheeproid in #2205 Remove the helm golden render tests by @arikalon1 in #2206 feat(helm): support dnsConfig on the forwarder deployment by @DrFaust92 in #2124 ROB-1707 Holmes Chat API docs: match start_tool_calling and token_count payloads by @naomi-robusta in #2209 Never block or drop Slack messages on ",
-    "source": "Robusta",
-    "sourceId": "robusta",
-    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.54.0",
-    "publishedDate": "2026-11-04T15:26:09.000Z",
-    "domain": "aiops",
-    "topics": [
-      "robusta",
-      "ai-sre"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "robusta",
-    "releaseVersion": "0.54.0"
-  },
-  {
-    "id": "vector-39a54720ed0b",
-    "title": "vdev-v0.3.40",
-    "summary": "chore(website): generate missing release descriptions (#27035)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.40",
-    "publishedDate": "2026-11-04T14:52:27.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
     "id": "holmesgpt-02c13cf50c49",
     "title": "0.46.0",
     "summary": "What's Changed ROB-1624 Notify Slack when a release workflow fails by @Avi-Robusta in #2606 Add allowed_tools to MCP servers to load only some of a server's tools by @elidrissi-amine in #2598 feat(alert): add webhook destination by @mrchocha in #2612 ROB-616: Migrate AWS MCP to the hosted AWS MCP Server by @Avi-Robusta in #2529 Add notify input to eval-benchmarks workflow for quiet manual runs by @moshemorad in #2627 ROB-1490 Cleanup repeated Holmes server logs by @moshemorad in #2608 ROB-1544 S",
@@ -7861,125 +7995,6 @@
     "releaseVersion": "0.46.0"
   },
   {
-    "id": "argo-c342aaa3161f",
-    "title": "v3.6.1",
-    "summary": "Quick Start Non-HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.1/manifests/install.yaml HA: kubectl create namespace argocd kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.1/manifests/ha/install.yaml Release Signatures and Provenance All Argo CD container images are signed by cosign. A Provenance is generated for container imag",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.1",
-    "publishedDate": "2026-11-04T14:23:53.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo-cd",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.6.1"
-  },
-  {
-    "id": "argo-c45fde317da6",
-    "title": "gitops-engine/v3.6.1",
-    "summary": "fix(ui): keep the sidebar layout in sync after toggling it (cherry-pi…",
-    "source": "Argo",
-    "sourceId": "argo",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.1",
-    "publishedDate": "2026-11-04T13:21:06.000Z",
-    "domain": "gitops",
-    "topics": [
-      "gitops",
-      "argo",
-      "argocd"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "argo",
-    "releaseVersion": "v3.6.1"
-  },
-  {
-    "id": "pulumi-0d687a171d99",
-    "title": "v3.274.0",
-    "summary": "3.274.0 (2026-11-03) Features [cli/policy] Add pulumi policy get to show a policy pack's policies #25297 [cli/policy] Add --output json to pulumi policy publish, enable, disable, rm and validate-config, and print the updated policy group after enable and disable #25347 [cli/policy] Add --stack-rule and --account-rule to pulumi policy group new and edit, and show match rules in policy group console output #25345 [cli/policy] Add pulumi stack policy ls to list the policy groups and policy packs th",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.274.0",
-    "publishedDate": "2026-11-04T12:04:08.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.274.0"
-  },
-  {
-    "id": "cncf-1fe1924b02fc",
-    "title": "OpenShell on Kubernetes: A guide for platform engineers",
-    "summary": "What OpenShell is AI agents do more than call APIs. They run shells, install packages, read files, and open network connections. Often they act on text they pulled from the internet a minute earlier. So every...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/11/04/openshell-on-kubernetes-a-guide-for-platform-engineers/",
-    "publishedDate": "2026-11-04T12:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "oci-oke-653af3d9cd91",
-    "title": "v9.12.0",
-    "summary": "9.12.0 (November 4, 2026) Added Support for OCIR: Enabling Pull-through cache, multi-region and top-level repository capabilities and Global Endpoint for US Multi region Support for listingId in SELF usage submission APIs Bug Fix Data Science artifact signature lifecycle handling and model deployment update support Restore systemTags support to container engine resources Prevent sending node_pool_cycling_details in update request if there are no changes Fix database import panic on nil Data Guar",
-    "source": "OCI / OKE",
-    "sourceId": "oci-oke",
-    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.12.0",
-    "publishedDate": "2026-11-04T10:40:46.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "oci",
-      "oke",
-      "oracle"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "oci-oke",
-    "releaseVersion": "v9.12.0"
-  },
-  {
-    "id": "robusta-d9127df60a62",
-    "title": "0.54.0-alpha.1",
-    "summary": "What's Changed feat(helm): support dnsConfig on the forwarder deployment by @DrFaust92 in #2124 ROB-1707 Holmes Chat API docs: match start_tool_calling and token_count payloads by @naomi-robusta in #2209 Never block or drop Slack messages on the Holmes slackbot check by @Avi-Robusta in #2210 ROB-1738 Fix Pillow, filelock, h2, virtualenv, certifi, black CVEs by @moshemorad in #2212 ROB-1291 Prometheus tenant from the namespace label (option B: UI + alert graphs) by @RoiGlinik in #2215 ROB-1743 Do",
-    "source": "Robusta",
-    "sourceId": "robusta",
-    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.54.0-alpha.1",
-    "publishedDate": "2026-11-04T10:22:01.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "robusta",
-      "ai-sre"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "robusta",
-    "releaseVersion": "0.54.0-alpha.1"
-  },
-  {
     "id": "holmesgpt-cb3316270a1c",
     "title": "0.46.0-alpha",
     "summary": "What's Changed ROB-1624 Notify Slack when a release workflow fails by @Avi-Robusta in #2606 Add allowed_tools to MCP servers to load only some of a server's tools by @elidrissi-amine in #2598 feat(alert): add webhook destination by @mrchocha in #2612 ROB-616: Migrate AWS MCP to the hosted AWS MCP Server by @Avi-Robusta in #2529 Add notify input to eval-benchmarks workflow for quiet manual runs by @moshemorad in #2627 ROB-1490 Cleanup repeated Holmes server logs by @moshemorad in #2608 ROB-1544 S",
@@ -8000,26 +8015,6 @@
     "releaseRelated": true,
     "releaseProject": "holmesgpt",
     "releaseVersion": "0.46.0-alpha"
-  },
-  {
-    "id": "openai-0a437d67f2ef",
-    "title": "Introducing Images 2.6",
-    "summary": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/introducing-images-2-6",
-    "publishedDate": "2026-11-04T00:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "openai",
-    "releaseVersion": "2.6"
   },
   {
     "id": "prometheus-085f7a213897",

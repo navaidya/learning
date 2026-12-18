@@ -1,5 +1,21 @@
 [
   {
+    "project": "gateway-api",
+    "version": "v1.7.1",
+    "publishedDate": "2026-12-18T19:49:23.000Z",
+    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.1",
+    "sourceId": "gateway-api",
+    "title": "v1.7.1"
+  },
+  {
+    "project": "kyverno",
+    "version": "v1.19.3-rc.1",
+    "publishedDate": "2026-12-18T16:03:38.000Z",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.3-rc.1",
+    "sourceId": "kyverno",
+    "title": "v1.19.3-rc.1"
+  },
+  {
     "project": "kubernetes",
     "version": "v1.38",
     "publishedDate": "2026-12-17T18:30:00.000Z",
@@ -222,13 +238,5 @@
     "url": "https://github.com/crossplane/crossplane/releases/tag/v2.5.0",
     "sourceId": "crossplane",
     "title": "v2.5.0"
-  },
-  {
-    "project": "kyverno",
-    "version": "v1.20.0",
-    "publishedDate": "2026-11-12T09:42:36.000Z",
-    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0",
-    "sourceId": "kyverno",
-    "title": "v1.20.0"
   }
 ]
