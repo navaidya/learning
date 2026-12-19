@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-19T06:18:00.780Z",
+  "collectedAt": "2026-12-19T13:16:27.596Z",
   "sourceIds": [
     "langgraph",
     "pydantic-ai",
@@ -9,10 +9,9 @@
     "owasp-genai",
     "nvidia-security",
     "practical-ai",
+    "cncf-video",
     "otel-ai"
   ],
-  "failedSourceIds": [
-    "cncf-video"
-  ],
+  "failedSourceIds": [],
   "itemCount": 386
 }

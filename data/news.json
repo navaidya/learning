@@ -1,5 +1,25 @@
 [
   {
+    "id": "holmesgpt-8aba9052eada",
+    "title": "0.50.0",
+    "summary": "What's Changed ROB-1849 Honour per-instance and explicit expose_remotely by @naomi-robusta in #2752 ROB-1944 Fix Vanta CVEs in the holmes image (Go 1.26.11, go-jose, dnspython, oauthlib, pyasn1, soupsieve) by @moshemorad in #2784 Add an ingress NetworkPolicy for the Holmes pod by @RoiGlinik in #2782 ROB-1926 Lock Holmes's ServiceAccount to read-only RBAC with Helm tests by @RoiGlinik in #2780 ROB-2430 Keep a working Supabase api key when reconnecting by @naomi-robusta in #2815 ROB-2430 Keep the ",
+    "source": "HolmesGPT (Robusta)",
+    "sourceId": "holmesgpt",
+    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0",
+    "publishedDate": "2026-12-19T12:15:34.000Z",
+    "domain": "aiops",
+    "topics": [
+      "holmesgpt",
+      "robusta",
+      "ai-sre"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "holmesgpt",
+    "releaseVersion": "0.50.0"
+  },
+  {
     "id": "gateway-api-3052163538d4",
     "title": "v1.7.1",
     "summary": "What's Changed [release-1.7] fix: typo in BackendTLSPolicy conformance test by @k8s-infra-cherrypick-robot in #5477 fix: backport ExternalAuth security fixes to release-1.7 by @ericdbishop in #5560 Full Changelog: v1.7.0...v1.7.1",
@@ -7951,25 +7971,6 @@
     "releaseRelated": true,
     "releaseProject": "opentofu",
     "releaseVersion": "v1.13.7"
-  },
-  {
-    "id": "opentofu-0316aeb990e2",
-    "title": "v1.13.6",
-    "summary": "1.13.6",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.6",
-    "publishedDate": "2026-11-04T20:26:24.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.6"
   },
   {
     "id": "holmesgpt-02c13cf50c49",

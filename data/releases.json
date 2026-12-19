@@ -1,5 +1,13 @@
 [
   {
+    "project": "holmesgpt",
+    "version": "0.50.0",
+    "publishedDate": "2026-12-19T12:15:34.000Z",
+    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0",
+    "sourceId": "holmesgpt",
+    "title": "0.50.0"
+  },
+  {
     "project": "gateway-api",
     "version": "v1.7.1",
     "publishedDate": "2026-12-18T19:49:23.000Z",
@@ -222,14 +230,6 @@
     "url": "https://github.com/robusta-dev/robusta/releases/tag/0.56.0",
     "sourceId": "robusta",
     "title": "0.56.0"
-  },
-  {
-    "project": "holmesgpt",
-    "version": "0.49.0",
-    "publishedDate": "2026-11-30T07:54:53.000Z",
-    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.49.0",
-    "sourceId": "holmesgpt",
-    "title": "0.49.0"
   },
   {
     "project": "crossplane",
