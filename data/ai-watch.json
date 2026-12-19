@@ -1,5 +1,26 @@
 [
   {
+    "id": "pydantic-ai-152400d9fe65",
+    "title": "v2.83.0 (2026-12-19)",
+    "summary": "What's Changed 🚀 Features Record Guardrails spans through the shared telemetry helpers and name the deciding guard by @adtyavrdhn in #14249 Name Pax as the coding agent in the version check's User-Agent by @DouweM in #18307 Append ManagedPrompt changes via InstructionPart(on_change='append') and document the literal form by @DouweM in #16581 Warn when CodeMode's max_duration_seconds is ignored under a durable engine that replays orchestrator code by @DouweM in #15524 Send mid-conversation syste",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0",
+    "publishedDate": "2026-12-19T13:25:09.000Z",
+    "domain": "tracing",
+    "topics": [
+      "tracing",
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai",
+    "releaseVersion": "v2.83.0"
+  },
+  {
     "id": "pydantic-ai-ec5fb94d76bf",
     "title": "CLAI2 bleeding",
     "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
