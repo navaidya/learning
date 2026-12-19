@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-18T22:43:01.000Z",
+    "publishedDate": "2026-12-19T05:09:34.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,47 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "phoenix-486af272ee29",
+    "title": "arize-phoenix: v23.2.0",
+    "summary": "23.2.0 (2026-12-18) Features add Reo.dev analytics to the web interface (#18944) (84ff53c) Bug Fixes cost: update built-in model token prices (#18886) (10a9794) deps: update arize-phoenix-evals to 5.1.1 (#18921) (2fa52c3) server: encode the experiment name in the JSON and CSV download filename (#18925) (bdb2c61) Documentation move README badges and star-history cards into the header (#18963) (7eae566) polish README images, badges, and language bar (#18962) (14bd071)",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0",
+    "publishedDate": "2026-12-19T00:26:40.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v23.2.0"
+  },
+  {
+    "id": "phoenix-49dbd0baf9b3",
+    "title": "arize-phoenix-otel: v0.17.4",
+    "summary": "0.17.4 (2026-12-18) Bug Fixes otel: forward batch configuration options in BatchSpanProcessor (#18520) (fe85fae) otel: keep IPv6 brackets in the inferred gRPC collector endpoint (#17820) (a676b54) otel: normalize scheme-less collector endpoint from environment (#18546) (f545e42) phoenix-otel: treat empty process env values as unset (#17429) (86b9b5d) Documentation remove roadmap links from READMEs (#18685) (ab46816) remove Slack community links from READMEs (#18109) (02ed180)",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.4",
+    "publishedDate": "2026-12-18T23:12:50.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "agent-observability",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v0.17.4"
   },
   {
     "id": "phoenix-39a7d2896b15",

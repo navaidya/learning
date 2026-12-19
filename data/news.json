@@ -40,6 +40,24 @@
     "releaseVersion": "v1.7.1"
   },
   {
+    "id": "kubernetes-35c541611563",
+    "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+    "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap, secret, downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problemMany popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys. The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround inv",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+    "publishedDate": "2026-12-18T18:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v1.38"
+  },
+  {
     "id": "grafana-93a7b0530aed",
     "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
     "summary": "In 2026, engineers started shipping code written by agents. In 2027, we’ll see the real-world implications of agent-driven development: more code means more services, more telemetry, and more AI in the loop. The teams that win will be the ones that can see what their agents did, what it cost, and, most importantly, why.We checked our read against the data: the 2026 Observability Survey (1,363 practitioners, 76 countries), our executive survey with ETR (300 IT and engineering leaders), outside an",
@@ -7952,25 +7970,6 @@
     "releaseRelated": true,
     "releaseProject": "opentofu",
     "releaseVersion": "v1.13.6"
-  },
-  {
-    "id": "vector-ad59feda89c1",
-    "title": "vdev-v0.3.41",
-    "summary": "feat(releasing): inline VRL upgrade guides (#27033)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.41",
-    "publishedDate": "2026-11-04T17:06:04.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
   },
   {
     "id": "holmesgpt-02c13cf50c49",

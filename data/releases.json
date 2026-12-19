@@ -8,20 +8,20 @@
     "title": "v1.7.1"
   },
   {
+    "project": "kubernetes",
+    "version": "v1.38",
+    "publishedDate": "2026-12-18T18:30:00.000Z",
+    "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+    "sourceId": "kubernetes",
+    "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files"
+  },
+  {
     "project": "kyverno",
     "version": "v1.19.3-rc.1",
     "publishedDate": "2026-12-18T16:03:38.000Z",
     "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.3-rc.1",
     "sourceId": "kyverno",
     "title": "v1.19.3-rc.1"
-  },
-  {
-    "project": "kubernetes",
-    "version": "v1.38",
-    "publishedDate": "2026-12-17T18:30:00.000Z",
-    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-    "sourceId": "kubernetes",
-    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta"
   },
   {
     "project": "opentofu",
