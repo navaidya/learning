@@ -1,5 +1,62 @@
 [
   {
+    "id": "robusta-389928338d2f",
+    "title": "0.57.0",
+    "summary": "What's Changed ROB-1944 Rebuild kubectl with Go 1.26.11 for runner image CVEs by @moshemorad in #2232 Update Supabase request retry and sign-in handling by @Sheeproid in #2238 Remove webhook_override from the MS Teams sink by @aantn in #2268 Remove the trigger_workflow_event action by @aantn in #2267 Remove unused debugger pod helpers by @aantn in #2270 Bump Werkzeug to 3.1.9 and multidict to 6.9.1 (CVE-2026-102598, CVE-2026-104874) by @moshemorad in #2266 Update openssl in the runner image (CVE",
+    "source": "Robusta",
+    "sourceId": "robusta",
+    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.57.0",
+    "publishedDate": "2026-12-20T20:01:08.000Z",
+    "domain": "aiops",
+    "topics": [
+      "robusta",
+      "ai-sre"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "robusta",
+    "releaseVersion": "0.57.0"
+  },
+  {
+    "id": "robusta-d696bfc3d21e",
+    "title": "0.57.0-alpha",
+    "summary": "Update holmes to 0.50.0 (#2279) Signed-off-by: Arik Alon <alon.arik@gmail.com>",
+    "source": "Robusta",
+    "sourceId": "robusta",
+    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.57.0-alpha",
+    "publishedDate": "2026-12-20T19:27:08.000Z",
+    "domain": "aiops",
+    "topics": [
+      "robusta",
+      "ai-sre"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "robusta",
+    "releaseVersion": "0.57.0-alpha"
+  },
+  {
+    "id": "pulumi-a278a535a61e",
+    "title": "v3.282.0",
+    "summary": "3.282.0 (2026-12-18) Features [auto] Add logout to the generated automation APIs for NodeJS, Python and Go #25037 [auto] Return JSON by default from most generated automation API commands that support it #25661 [auto] Add plugin commands to the generated automation APIs #26143 [auto] Add policy commands to the generated automation APIs #26144 [auto] Add package commands to the generated automation APIs #26145 [auto] Add stack commands to the generated automation APIs #26146 Bug Fixes [cli/state]",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.282.0",
+    "publishedDate": "2026-12-20T15:23:55.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.282.0"
+  },
+  {
     "id": "holmesgpt-8aba9052eada",
     "title": "0.50.0",
     "summary": "What's Changed ROB-1849 Honour per-instance and explicit expose_remotely by @naomi-robusta in #2752 ROB-1944 Fix Vanta CVEs in the holmes image (Go 1.26.11, go-jose, dnspython, oauthlib, pyasn1, soupsieve) by @moshemorad in #2784 Add an ingress NetworkPolicy for the Holmes pod by @RoiGlinik in #2782 ROB-1926 Lock Holmes's ServiceAccount to read-only RBAC with Helm tests by @RoiGlinik in #2780 ROB-2430 Keep a working Supabase api key when reconnecting by @naomi-robusta in #2815 ROB-2430 Keep the ",
@@ -93,6 +150,44 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
+  },
+  {
+    "id": "pulumi-417e9a7665d2",
+    "title": "sdk/v3.282.0: Send cmd= and agent= User-Agent tokens from pulumi env commands (#26214)",
+    "summary": "pulumi env commands sent pulumi-cli/1 (<version>; <os>) without the cmd= and agent= tokens that other commands send. env.go copied client.UserAgent() when the command tree was built, before the root PersistentPreRunE sets those tokens. The ESC CLI now calls client.UserAgent() when it creates its client, and the esc-cli/1 default and cli.Options.UserAgent are removed; env.go was the only user of that option. --- PASS: TestEnvCommandSendsAgentInUserAgent (0.01s) ok github.com/pulumi/pulumi/pkg/v3/",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.282.0",
+    "publishedDate": "2026-12-18T16:52:36.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.282.0"
+  },
+  {
+    "id": "pulumi-873c531c2dff",
+    "title": "pkg/v3.282.0: Send cmd= and agent= User-Agent tokens from pulumi env commands (#26214)",
+    "summary": "pulumi env commands sent pulumi-cli/1 (<version>; <os>) without the cmd= and agent= tokens that other commands send. env.go copied client.UserAgent() when the command tree was built, before the root PersistentPreRunE sets those tokens. The ESC CLI now calls client.UserAgent() when it creates its client, and the esc-cli/1 default and cli.Options.UserAgent are removed; env.go was the only user of that option. --- PASS: TestEnvCommandSendsAgentInUserAgent (0.01s) ok github.com/pulumi/pulumi/pkg/v3/",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.282.0",
+    "publishedDate": "2026-12-18T16:52:36.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.282.0"
   },
   {
     "id": "kyverno-195faec5b683",
@@ -7897,82 +7992,6 @@
     "releaseRelated": false
   },
   {
-    "id": "oci-oke-e938bae015e4",
-    "title": "v9.12.1",
-    "summary": "9.12.0 (November 4, 2026) Added Support for OCIR: Enabling Pull-through cache, multi-region and top-level repository capabilities and Global Endpoint for US Multi region Support for listingId in SELF usage submission APIs Bug Fix Data Science artifact signature lifecycle handling and model deployment update support Restore systemTags support to container engine resources Prevent sending node_pool_cycling_details in update request if there are no changes Fix database import panic on nil Data Guar",
-    "source": "OCI / OKE",
-    "sourceId": "oci-oke",
-    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.12.1",
-    "publishedDate": "2026-11-05T07:44:03.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "oci",
-      "oke",
-      "oracle"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "oci-oke",
-    "releaseVersion": "v9.12.1"
-  },
-  {
-    "id": "openai-f93567576105",
-    "title": "Setting a new standard for responsible AI infrastructure",
-    "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-    "publishedDate": "2026-11-05T02:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "openai",
-      "ai-agent",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "opentofu-ae0094b17c3a",
-    "title": "v1.13.8",
-    "summary": "BUG FIXES: The -v short option now again works as an alias for the version command and --version option, fixing an unintended regression in v1.13.0. (#4769) Fixed panic when provided invalid state encryption configuration. (#4783) Full Changelog: v1.13.2...v1.13.8",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.8",
-    "publishedDate": "2026-11-04T21:45:55.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.8"
-  },
-  {
-    "id": "opentofu-6c87eb3cc4e6",
-    "title": "v1.13.7",
-    "summary": "1.13.7",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.7",
-    "publishedDate": "2026-11-04T21:06:18.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.7"
-  },
-  {
     "id": "holmesgpt-02c13cf50c49",
     "title": "0.46.0",
     "summary": "What's Changed ROB-1624 Notify Slack when a release workflow fails by @Avi-Robusta in #2606 Add allowed_tools to MCP servers to load only some of a server's tools by @elidrissi-amine in #2598 feat(alert): add webhook destination by @mrchocha in #2612 ROB-616: Migrate AWS MCP to the hosted AWS MCP Server by @Avi-Robusta in #2529 Add notify input to eval-benchmarks workflow for quiet manual runs by @moshemorad in #2627 ROB-1490 Cleanup repeated Holmes server logs by @moshemorad in #2608 ROB-1544 S",
@@ -9805,23 +9824,5 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v0.315.0-rc.1"
-  },
-  {
-    "id": "kubernetes-a668dc129d9d",
-    "title": "Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta)",
-    "summary": "Kubernetes v1.37 promotes the PersistentVolumeClaimUnusedSinceTime feature gate to Beta (enabled by default). With this feature, the PersistentVolumeClaim (PVC) protection controller adds an Unused condition to each PVC, telling you whether any running pod currently references it — no custom tooling or cross-referencing required. For the API definition of PVC conditions, see the PersistentVolumeClaim API reference. Read on to learn how the Unused condition works and how to use it. Why track PVC ",
-    "source": "Kubernetes",
-    "sourceId": "kubernetes",
-    "url": "https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/",
-    "publishedDate": "2026-09-21T18:30:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes",
-    "releaseVersion": "v1.37"
   }
 ]
