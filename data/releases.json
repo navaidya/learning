@@ -1,5 +1,21 @@
 [
   {
+    "project": "kubernetes",
+    "version": "v1.38",
+    "publishedDate": "2026-12-21T18:30:00.000Z",
+    "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+    "sourceId": "kubernetes",
+    "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable"
+  },
+  {
+    "project": "loki",
+    "version": "v3.6.24",
+    "publishedDate": "2026-12-21T15:37:34.000Z",
+    "url": "https://github.com/grafana/loki/releases/tag/v3.6.24",
+    "sourceId": "loki",
+    "title": "v3.6.24"
+  },
+  {
     "project": "robusta",
     "version": "0.57.0",
     "publishedDate": "2026-12-20T20:01:08.000Z",
@@ -30,14 +46,6 @@
     "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.1",
     "sourceId": "gateway-api",
     "title": "v1.7.1"
-  },
-  {
-    "project": "kubernetes",
-    "version": "v1.38",
-    "publishedDate": "2026-12-18T18:30:00.000Z",
-    "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-    "sourceId": "kubernetes",
-    "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files"
   },
   {
     "project": "kyverno",
@@ -142,14 +150,6 @@
     "url": "https://github.com/vectordotdev/vector/releases/tag/v0.64.0",
     "sourceId": "vector",
     "title": "v0.64.0"
-  },
-  {
-    "project": "loki",
-    "version": "v4.0.0-rc.7",
-    "publishedDate": "2026-12-14T15:24:18.000Z",
-    "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7",
-    "sourceId": "loki",
-    "title": "v4.0.0-rc.7"
   },
   {
     "project": "hashicorp",
