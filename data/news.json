@@ -1,5 +1,22 @@
 [
   {
+    "id": "cncf-113324290309",
+    "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+    "summary": "The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/",
+    "publishedDate": "2026-12-21T22:26:26.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "kubernetes-3d627eddd24a",
     "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
     "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy. On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true. Unfortunately, sometimes this means not being able to introduce breaking changes, even ",
@@ -7990,25 +8007,6 @@
     "releaseRelated": true,
     "releaseProject": "loki",
     "releaseVersion": "v4.0.0-rc.1"
-  },
-  {
-    "id": "pulumi-363ff5014621",
-    "title": "sdk/v3.274.1: Remove temporary v3.274.0 release recovery workflow (#25551)",
-    "summary": "This was added in #25547 to fix the release. 3.274.0 SDKs are released and the changelog PR was created #25550",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.274.1",
-    "publishedDate": "2026-11-05T12:45:06.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.274.1"
   },
   {
     "id": "openai-53c56afbaf05",
