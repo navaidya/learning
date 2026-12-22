@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-22T07:27:54.000Z",
+    "publishedDate": "2026-12-22T19:52:11.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,88 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langgraph-ef55180e2a85",
+    "title": "langgraph==1.3.6",
+    "summary": "Changes since 1.3.5 release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) feat(langgraph): let TranscriptChannel give each entry its search text (#10282) fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel (#10221)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+    "publishedDate": "2026-12-22T18:54:43.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "1.3.6"
+  },
+  {
+    "id": "langgraph-5d25ba03fb42",
+    "title": "langgraph-checkpoint==4.4.2",
+    "summary": "Changes since checkpoint==4.4.1 release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) feat(langgraph): let TranscriptChannel give each entry its search text (#10282)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
+    "publishedDate": "2026-12-22T18:40:04.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "4.4.2"
+  },
+  {
+    "id": "langfuse-c32d3b9c568c",
+    "title": "v4.103.0",
+    "summary": "What's Changed feat(blob-export): export organization audit logs to blob storage by @tomas-karnagel in #22565 feat(evals): add session starter, contract and completions to code evaluators by @marliessophie in #22709 feat(in-app-agent): make the docs MCP server URL configurable by @tobi12345 in #22808 feat(blob-export): add the org audit log export UI and public API by @tomas-karnagel in #22586 fix(ai-gateway): match plain words in MCP access policies on tool names only by @wochinge in #22804 ref",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.103.0",
+    "publishedDate": "2026-12-22T14:15:22.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.103.0"
+  },
+  {
+    "id": "langfuse-3145d1fb7526",
+    "title": "v4.102.0",
+    "summary": "What's Changed chore(deps): bump the rust-dependencies group across 1 directory with 9 updates by @dependabot[bot] in #22465 fix(web): show API key expiry errors inline and gate forbidden label/member actions (LFE-17647) by @nkabardin in #22455 test(web): anchor topics result windows to now by @nkabardin in #22484 test(worker): drop redundant scheduled-retry rethrow test by @nkabardin in #22458 feat(evals): add Session scope to the rule dialog by @marliessophie in #22358 feat(ai-gateway): add MC",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.102.0",
+    "publishedDate": "2026-12-22T12:38:59.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.102.0"
   },
   {
     "id": "pydantic-ai-152400d9fe65",
@@ -7037,105 +7119,5 @@
     "releaseRelated": true,
     "releaseProject": "langgraph",
     "releaseVersion": "0.4.32"
-  },
-  {
-    "id": "nvidia-security-6b35eb7287f3",
-    "title": "Manage Kubernetes Node Fleets with NodeWright",
-    "summary": "Kubernetes manages what runs on your nodes. Managing the nodes themselves is the challenge: kernel settings, system packages, storage layouts, security agents,...",
-    "source": "NVIDIA Technical Blog",
-    "sourceId": "nvidia-security",
-    "url": "https://developer.nvidia.com/blog/manage-kubernetes-node-fleets-with-nodewright/",
-    "publishedDate": "2026-09-23T18:25:49.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "infrastructure-security",
-      "news",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "langgraph-d9bffe65cf63",
-    "title": "langgraph-cli==0.4.32",
-    "summary": "Changes since cli==0.4.31 feat(cli): place self-hosted deployments on a listener (#9056) feat(cli): clarify agent flags and support env defaults (#9063) feat(cli): Update langgraph deploy command to use agent_id and environment args (#9055) feat(cli): add --image-uri flag for self-hosted deployments (#8482) fix(cli): remediate AnyIO vulnerabilities in example lockfiles (#9022) chore(deps): bump anyio from 4.13.0 to 4.14.2 in /libs/cli (#8998) chore(deps): fix vulnerable dev dependencies (#8449) ",
-    "source": "LangGraph",
-    "sourceId": "langgraph",
-    "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.32",
-    "publishedDate": "2026-09-23T18:02:46.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langgraph",
-    "releaseVersion": "0.4.32"
-  },
-  {
-    "id": "phoenix-31428de769aa",
-    "title": "arize-phoenix: v20.16.0",
-    "summary": "20.16.0 (2026-09-23) Features add gpt-6-sol, gpt-6-luna, and claude-opus-5-5 to the cost tables and the playground (#16391) (59d09f4) js: add dataset split write helpers (#15740) (aab229f) js: add secrets management helper (#15747) (c282563) spans: sort the span list endpoint by start_time (#16380) (03f62e1) Bug Fixes agents: close out the PXI turn trace when a server tool raises (#16338) (3a3d57b) cost: update built-in model token prices (7f857b4) deps: update arize-phoenix-evals to 3.9.0 (#163",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.16.0",
-    "publishedDate": "2026-09-23T15:41:54.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tracing",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.16.0"
-  },
-  {
-    "id": "langfuse-aaa058d83ec5",
-    "title": "v3.225.10",
-    "summary": "What's Changed fix(scim): scope Users/{id} reads and mutations to the caller's org (v3 backport of #17828) by @Steffen911 in #17830 Full Changelog: v3.225.9...v3.225.10",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v3.225.10",
-    "publishedDate": "2026-09-23T13:15:08.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v3.225.10"
-  },
-  {
-    "id": "langfuse-22a8473d66a0",
-    "title": "v4.43.0",
-    "summary": "What's Changed Features feat(members): filter project and organization members by role by @hassiebp in #17810 feat(scores): Allow creating scores from annotation sidebar by @bezbac in #17815 feat(feature-flags): introduce internal view mode and related components by @marliessophie in #17816 feat(evals): route TypeSafe decision-model connections through OpenRouter or Vercel AI Gateway by @hassiebp in #17798 Fixes fix(scim): scope Users/{id} reads and mutations to the caller's org by @Steffen911 i",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.43.0",
-    "publishedDate": "2026-09-23T13:06:20.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.43.0"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "project": "opentofu",
+    "version": "v1.13.13",
+    "publishedDate": "2026-12-22T15:08:45.000Z",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
+    "sourceId": "opentofu",
+    "title": "v1.13.13"
+  },
+  {
+    "project": "backstage",
+    "version": "v1.59.0-next.0",
+    "publishedDate": "2026-12-22T14:01:50.000Z",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.59.0-next.0",
+    "sourceId": "backstage",
+    "title": "v1.59.0-next.0"
+  },
+  {
+    "project": "oci-oke",
+    "version": "v10.1.0",
+    "publishedDate": "2026-12-22T12:00:27.000Z",
+    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v10.1.0",
+    "sourceId": "oci-oke",
+    "title": "v10.1.0"
+  },
+  {
     "project": "kubernetes",
     "version": "v1.38",
     "publishedDate": "2026-12-21T18:30:00.000Z",
@@ -56,14 +80,6 @@
     "title": "v1.19.3-rc.1"
   },
   {
-    "project": "opentofu",
-    "version": "v1.13.12",
-    "publishedDate": "2026-12-17T14:19:14.000Z",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.12",
-    "sourceId": "opentofu",
-    "title": "v1.13.12"
-  },
-  {
     "project": "cilium",
     "version": "1.20.6",
     "publishedDate": "2026-12-17T11:14:12.000Z",
@@ -88,14 +104,6 @@
     "title": "v1.38.0"
   },
   {
-    "project": "oci-oke",
-    "version": "v10.0.0",
-    "publishedDate": "2026-12-16T16:16:52.000Z",
-    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v10.0.0",
-    "sourceId": "oci-oke",
-    "title": "v10.0.0"
-  },
-  {
     "project": "argo",
     "version": "v3.7.0-rc1",
     "publishedDate": "2026-12-16T16:15:29.000Z",
@@ -110,14 +118,6 @@
     "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5",
     "sourceId": "etcd",
     "title": "v3.7.5"
-  },
-  {
-    "project": "backstage",
-    "version": "v1.58.0",
-    "publishedDate": "2026-12-15T21:17:57.000Z",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.0",
-    "sourceId": "backstage",
-    "title": "v1.58.0"
   },
   {
     "project": "karpenter",
