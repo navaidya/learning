@@ -1,5 +1,81 @@
 [
   {
+    "id": "cncf-9a8cb70de58d",
+    "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+    "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+    "publishedDate": "2026-12-23T15:11:51.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-6102397dfaf9",
+    "title": "Remediating CVEs across the stack",
+    "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+    "publishedDate": "2026-12-23T12:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "cncf"
+  },
+  {
+    "id": "kyverno-90d6ddf9cfc4",
+    "title": "v1.19.3-rc.2",
+    "summary": "No content.",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.3-rc.2",
+    "publishedDate": "2026-12-23T07:41:48.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno",
+    "releaseVersion": "v1.19.3-rc.2"
+  },
+  {
+    "id": "kyverno-19aed45f24b0",
+    "title": "v1.20.1-rc.2",
+    "summary": "All mandatory release validation and remote verification completed for 303c599ed4fde9a7984337828547ab3a1a9418c8. Charts: {\"kyverno\": \"3.10.1-rc.2\", \"kyverno-policies\": \"3.10.1-rc.2\"}. Full matrix and diagnostics: https://github.com/kyverno/kyverno/actions/runs/51263548182.",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.1-rc.2",
+    "publishedDate": "2026-12-23T07:27:13.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno",
+    "releaseVersion": "v1.20.1-rc.2"
+  },
+  {
     "id": "kyverno-98cbd3e66afd",
     "title": "kyverno-policies-chart-3.9.3-rc.2",
     "summary": "kyverno-policies-chart-3.9.3-rc.2",
@@ -36,46 +112,6 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "kyverno"
-  },
-  {
-    "id": "kyverno-90d6ddf9cfc4",
-    "title": "v1.19.3-rc.2",
-    "summary": "v1.19.3-rc.2",
-    "source": "Kyverno",
-    "sourceId": "kyverno",
-    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.3-rc.2",
-    "publishedDate": "2026-12-23T06:40:04.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kyverno",
-      "kubernetes",
-      "policy"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kyverno",
-    "releaseVersion": "v1.19.3-rc.2"
-  },
-  {
-    "id": "kyverno-19aed45f24b0",
-    "title": "v1.20.1-rc.2",
-    "summary": "v1.20.1-rc.2",
-    "source": "Kyverno",
-    "sourceId": "kyverno",
-    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.1-rc.2",
-    "publishedDate": "2026-12-23T06:12:50.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kyverno",
-      "kubernetes",
-      "policy"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kyverno",
-    "releaseVersion": "v1.20.1-rc.2"
   },
   {
     "id": "pulumi-57302bd757db",
@@ -7944,43 +7980,6 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
-  },
-  {
-    "id": "cncf-1b5e88f32273",
-    "title": "Faster LLM inference startup: What you need to know",
-    "summary": "Adding an inference replica creates capacity only after the new instance can serve requests. Between starting a process and generating a response, an LLM server may need to load weights, initialize GPU resources, compile kernels, capture...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/11/06/faster-llm-inference-startup-what-you-need-to-know/",
-    "publishedDate": "2026-11-06T12:00:00.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "hashicorp-cf8832590f8d",
-    "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
-    "summary": "Consul 2.1.0 helps organizations simplify application access, strengthen networking resilience and security, modernize the underlying connectivity stack, and extend trusted connectivity to emerging AI workloads.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica",
-    "publishedDate": "2026-11-06T08:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp",
-    "releaseVersion": "2.1.0"
   },
   {
     "id": "kubernetes-releases-317fc5b7e9b5",
