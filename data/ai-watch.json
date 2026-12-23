@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-22T19:52:11.000Z",
+    "publishedDate": "2026-12-23T06:34:03.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "pydantic-ai-04fc75a91c6a",
+    "title": "v2.84.0 (2026-12-22)",
+    "summary": "What's Changed 🚀 Features Record tools that leave a run in ToolAvailabilityDeltaPart.tools_removed, tell every model, refuse calls to them, and keep an unloaded capability's tool withdrawn after a compaction by @DouweM in #16804 Let a capability part kind keep its latest part across any compaction with compaction_survival=CompactionSurvival(keep_latest_by=...) by @DouweM in #18146 Record state before the user's prompt by default, with placement='append' as the option by @DouweM in #18692 Lower ",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+    "publishedDate": "2026-12-22T23:46:34.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai",
+    "releaseVersion": "v2.84.0"
   },
   {
     "id": "langgraph-ef55180e2a85",
@@ -7079,45 +7099,5 @@
     "importance": "high",
     "architectureShift": true,
     "releaseRelated": false
-  },
-  {
-    "id": "pydantic-ai-cd8f2ac901fe",
-    "title": "v2.49.0 (2026-09-23)",
-    "summary": "What's Changed 🚀 Features Add GitHubCopilotOAuthFlow for device authorization by @Kludex in #8618 Add BoolCriteria to say what a bool field's yes and no mean, and let a True/False Enum do the same by @DouweM in #8586 Use what the user wrote about None as the \"none of these\" option in TypeSafeModel by @DouweM in #8684 Offer whole numbers that are not a rubric as a Choice in TypeSafeModel by @DouweM in #8686 Add RealtimeSession.wait_for_reply() by @DouweM in #8514 🐛 Bug Fixes Keep all streamed O",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.49.0",
-    "publishedDate": "2026-09-24T03:09:53.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.49.0"
-  },
-  {
-    "id": "langgraph-519e803b3228",
-    "title": "langgraph-cli==0.4.32.dev0",
-    "summary": "Changes since cli==0.4.32",
-    "source": "LangGraph",
-    "sourceId": "langgraph",
-    "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.32.dev0",
-    "publishedDate": "2026-09-23T23:26:51.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langgraph",
-    "releaseVersion": "0.4.32"
   }
 ]

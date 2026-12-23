@@ -1,5 +1,219 @@
 [
   {
+    "id": "kyverno-98cbd3e66afd",
+    "title": "kyverno-policies-chart-3.9.3-rc.2",
+    "summary": "kyverno-policies-chart-3.9.3-rc.2",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/kyverno-policies-chart-3.9.3-rc.2",
+    "publishedDate": "2026-12-23T06:47:33.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno"
+  },
+  {
+    "id": "kyverno-2a98120428dc",
+    "title": "kyverno-chart-3.9.3-rc.2",
+    "summary": "kyverno-chart-3.9.3-rc.2",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/kyverno-chart-3.9.3-rc.2",
+    "publishedDate": "2026-12-23T06:47:33.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno"
+  },
+  {
+    "id": "kyverno-90d6ddf9cfc4",
+    "title": "v1.19.3-rc.2",
+    "summary": "v1.19.3-rc.2",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.19.3-rc.2",
+    "publishedDate": "2026-12-23T06:40:04.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno",
+    "releaseVersion": "v1.19.3-rc.2"
+  },
+  {
+    "id": "kyverno-19aed45f24b0",
+    "title": "v1.20.1-rc.2",
+    "summary": "v1.20.1-rc.2",
+    "source": "Kyverno",
+    "sourceId": "kyverno",
+    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.1-rc.2",
+    "publishedDate": "2026-12-23T06:12:50.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kyverno",
+      "kubernetes",
+      "policy"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kyverno",
+    "releaseVersion": "v1.20.1-rc.2"
+  },
+  {
+    "id": "pulumi-57302bd757db",
+    "title": "v3.283.0",
+    "summary": "3.283.0 (2026-12-22) Features [cli] Report CLI and descendant working-set metrics through OpenTelemetry and Go execution traces #26196 [cli] Embed provider checksums in SDKs with the experimental pulumi package gen-sdk --plugin-checksums flag #26218 Bug Fixes [cli/display] Include policy violations in the --json output of pulumi preview and pulumi up #26286 [programgen] Fix a panic in the PCL binder when the discriminator of a union input is not a string #26130 [backend/service] Show the account",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.283.0",
+    "publishedDate": "2026-12-23T03:22:51.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.283.0"
+  },
+  {
+    "id": "containerd-d9e03201a25e",
+    "title": "containerd 2.0.15",
+    "summary": "Welcome to the v2.0.15 release of containerd! The fifteenth patch release for containerd 2.0 contains various fixes and updates including security patches. Security Updates containerd CVE-2026-53490 CVE-2026-156993 CVE-2026-156994 Highlights Container Runtime Interface (CRI) Fix data race across concurrent image pulls and reuse HTTP connections when using deprecated registry.mirrors configuration (#14819) Fix bug where configured pod_annotations and sandbox annotations were not passed to the san",
+    "source": "containerd",
+    "sourceId": "containerd",
+    "url": "https://github.com/containerd/containerd/releases/tag/v2.0.15",
+    "publishedDate": "2026-12-22T21:48:08.000Z",
+    "domain": "containers",
+    "topics": [
+      "containers",
+      "containerd",
+      "runtime"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "containerd",
+    "releaseVersion": "2.0.15"
+  },
+  {
+    "id": "containerd-dccc8a36854f",
+    "title": "containerd 2.3.9",
+    "summary": "Welcome to the v2.3.9 release of containerd! The ninth patch release for containerd 2.3 contains various fixes and updates including security patches. Security Updates containerd CVE-2026-53490 CVE-2026-156993 CVE-2026-156994 Highlights Container Runtime Interface (CRI) Fix data race across concurrent image pulls and reuse HTTP connections when using deprecated registry.mirrors configuration (#14818) Fix bug where configured pod_annotations and sandbox annotations were not passed to the sandbox ",
+    "source": "containerd",
+    "sourceId": "containerd",
+    "url": "https://github.com/containerd/containerd/releases/tag/v2.3.9",
+    "publishedDate": "2026-12-22T21:46:03.000Z",
+    "domain": "containers",
+    "topics": [
+      "containers",
+      "containerd",
+      "runtime"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "containerd",
+    "releaseVersion": "2.3.9"
+  },
+  {
+    "id": "containerd-c1effaa62e79",
+    "title": "containerd 2.4.4",
+    "summary": "Welcome to the v2.4.4 release of containerd! The fourth patch release for containerd 2.4 contains various fixes and updates including security patches. Security Updates containerd CVE-2026-53490 CVE-2026-156993 CVE-2026-156994 Highlights Container Runtime Interface (CRI) Fix data race across concurrent image pulls and reuse HTTP connections when using deprecated registry.mirrors configuration (#14808) Fix bug where configured pod_annotations and sandbox annotations were not passed to the sandbox",
+    "source": "containerd",
+    "sourceId": "containerd",
+    "url": "https://github.com/containerd/containerd/releases/tag/v2.4.4",
+    "publishedDate": "2026-12-22T21:31:15.000Z",
+    "domain": "containers",
+    "topics": [
+      "containers",
+      "containerd",
+      "runtime"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "containerd",
+    "releaseVersion": "2.4.4"
+  },
+  {
+    "id": "kubernetes-f3c00860c53b",
+    "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+    "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but n",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+    "publishedDate": "2026-12-22T18:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v1.38"
+  },
+  {
+    "id": "pulumi-6f3da8118bc2",
+    "title": "sdk/v3.283.0",
+    "summary": "Include policy violations in preview --json and up --json output …",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.283.0",
+    "publishedDate": "2026-12-22T17:30:30.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.283.0"
+  },
+  {
+    "id": "pulumi-99d7c0bbbcb3",
+    "title": "pkg/v3.283.0",
+    "summary": "Include policy violations in preview --json and up --json output …",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.283.0",
+    "publishedDate": "2026-12-22T17:30:30.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.283.0"
+  },
+  {
     "id": "opentofu-32ddaadb5820",
     "title": "v1.13.13",
     "summary": "SECURITY ADVISORIES: Resolved GHSA-3mc8-9hxh-qf8w Full Changelog: v1.13.12...v1.13.13",
@@ -7809,201 +8023,6 @@
     "releaseVersion": "8.2"
   },
   {
-    "id": "openai-cfd4354afa14",
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "publishedDate": "2026-11-06T00:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "openai",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "istio-c0092936a336",
-    "title": "Announcing Istio 1.31.4",
-    "summary": "This release contains security fixes. This release note describes what&rsquo;s different between Istio 1.31.3 and 1.31.4. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-009. Istio CVEs GHSA-rr2c-p22p-6r9r (CVSS score 8.2, High): In ambient mode, an operator-precedence e",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/news/releases/1.31.x/announcing-1.31.4/",
-    "publishedDate": "2026-11-06T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "istio",
-    "releaseVersion": "1.31.4"
-  },
-  {
-    "id": "istio-cd88e9582f98",
-    "title": "Announcing Istio 1.30.8",
-    "summary": "This release contains security fixes. This release note describes what&rsquo;s different between Istio 1.30.7 and 1.30.8. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-009. Istio CVEs GHSA-rr2c-p22p-6r9r (CVSS score 8.2, High): In ambient mode, an operator-precedence e",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/news/releases/1.30.x/announcing-1.30.8/",
-    "publishedDate": "2026-11-06T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "istio",
-    "releaseVersion": "1.30.8"
-  },
-  {
-    "id": "kyverno-dec3424a8259",
-    "title": "v1.20.0-rc.2",
-    "summary": "v1.20.0-rc.2",
-    "source": "Kyverno",
-    "sourceId": "kyverno",
-    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.2",
-    "publishedDate": "2026-11-05T23:13:53.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kyverno",
-      "kubernetes",
-      "policy"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kyverno",
-    "releaseVersion": "v1.20.0-rc.2"
-  },
-  {
-    "id": "vector-9f417f71ba30",
-    "title": "vdev-v0.3.42",
-    "summary": "fix(vdev): accept deprecations in changelog checks (#27061)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.42",
-    "publishedDate": "2026-11-05T20:18:26.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
-    "id": "grafana-e6ea88d4fe05",
-    "title": "What’s new with Grafana variables: less clutter, easier reuse across dashboards, and more",
-    "summary": "Template variables are one of the most used features in Grafana, providing users with a dropdown to turn one dashboard into hundreds: pick a different cluster, region, or service, and every panel updates.For most of Grafana's history, variables had a single home at the top of the dashboard. Each dashboard had one flat list of variables, and that list was shared by every panel on it. But as dashboards grew in size and number, those controls became harder to organize and maintain. The top of a das",
-    "source": "Grafana Labs",
-    "sourceId": "grafana",
-    "url": "https://grafana.com/blog/whats-new-with-grafana-variables-less-clutter-easier-reuse-across-dashboards-and-more/",
-    "publishedDate": "2026-11-05T19:25:32.000Z",
-    "domain": "grafana",
-    "topics": [
-      "grafana",
-      "dashboards",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "opentofu-b1d97de9805f",
-    "title": "v1.13.9",
-    "summary": "BUG FIXES: Fix local backend state persistence bug when the first apply crashes. (#4811) Full Changelog: v1.13.8...v1.13.9",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.9",
-    "publishedDate": "2026-11-05T19:09:38.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.9"
-  },
-  {
-    "id": "opentofu-a9fd002cbcb3",
-    "title": "v1.12.12",
-    "summary": "BUG FIXES: Fix local backend state persistence bug when the first apply crashes. (#4811) Full Changelog: v1.12.11...v1.12.12",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.12",
-    "publishedDate": "2026-11-05T19:09:15.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.12.12"
-  },
-  {
-    "id": "pulumi-027cba37ac54",
-    "title": "v3.274.1",
-    "summary": "3.274.1 (2026-11-05) Features [cli/policy] Add experimental pulumi policy exception new, list, get and remove commands to manage policy exceptions in Pulumi Cloud, hidden behind PULUMI_EXPERIMENTAL #25417 [auto] Add org member commands to the generated automation APIs for NodeJS, Python and Go #25064 [auto] Add org role commands to the generated automation APIs for NodeJS, Python and Go #25067 Bug Fixes [cli/package] Support publishing npm packages with trusted publishing credentials #24974 [cli",
-    "source": "Pulumi",
-    "sourceId": "pulumi",
-    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.274.1",
-    "publishedDate": "2026-11-05T16:58:45.000Z",
-    "domain": "terraform",
-    "topics": [
-      "pulumi",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pulumi",
-    "releaseVersion": "v3.274.1"
-  },
-  {
-    "id": "kyverno-ee729613aa1c",
-    "title": "v1.20.0-rc.1",
-    "summary": "All mandatory release validation and remote verification completed for 24e23f9328749fba9f9b249ce8b10c732517d9c8. Charts: {\"kyverno\": \"3.10.0-rc.1\", \"kyverno-policies\": \"3.10.0-rc.1\"}. Full matrix and diagnostics: https://github.com/kyverno/kyverno/actions/runs/41530175668. What's Changed feat: remove kyverno-json from test api by @eddycharly in #16929 feat: remove json scan command by @eddycharly in #16943 fix(policy): preserve validation warnings for generate rules in validateAction by @vishalm",
-    "source": "Kyverno",
-    "sourceId": "kyverno",
-    "url": "https://github.com/kyverno/kyverno/releases/tag/v1.20.0-rc.1",
-    "publishedDate": "2026-11-05T16:36:16.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kyverno",
-      "kubernetes",
-      "policy"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kyverno",
-    "releaseVersion": "v1.20.0-rc.1"
-  },
-  {
     "id": "prometheus-8c3090ca16e8",
     "title": "3.16.0 / 2026-11-04",
     "summary": "[CHANGE] API: The experimental search endpoints now clamp batch_size to 1000. #19731 [CHANGE] Configuration: Default --web.external-url to https when --web.config.file enables TLS. #19241 [CHANGE] PromQL: Subquery samples are now included in the query TotalSamples and TotalSamplesPerStep statistics, and SamplesRead now counts reads from subqueries with an @ modifier in range queries. #19165 [CHANGE] Remote write: Stop exposing the deprecated prometheus_remote_storage_metadata_total, prometheus_r",
@@ -9798,24 +9817,5 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "v0.315.0"
-  },
-  {
-    "id": "kubernetes-releases-1bc3a2b4b103",
-    "title": "v1.34.12",
-    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
-    "source": "Kubernetes Releases",
-    "sourceId": "kubernetes-releases",
-    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.34.12",
-    "publishedDate": "2026-09-23T19:58:45.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "release"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes-releases",
-    "releaseVersion": "v1.34.12"
   }
 ]
