@@ -7982,6 +7982,45 @@
     "releaseVersion": "v0.165.0"
   },
   {
+    "id": "opentelemetry-d21a334cc2e7",
+    "title": "Only include resource detectors you need by building your own Collector",
+    "summary": "There are many reasons for building your own OpenTelemetry Collector distribution. The existing distributions are designed to be broadly useful, which means they include many more components than what an individual deployment uses. Building your own gives you the ability to select only the components you care about, add your own custom components, and control exactly what ends up in the binary you run in production. One of the reasons I prefer to build my own distribution is to limit the size of",
+    "source": "OpenTelemetry",
+    "sourceId": "opentelemetry",
+    "url": "https://opentelemetry.io/blog/2026/collector-with-less-dependencies/",
+    "publishedDate": "2026-11-06T14:49:46.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "collector",
+      "otel",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "hashicorp-cf8832590f8d",
+    "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
+    "summary": "Consul 2.1.0 helps organizations simplify application access, strengthen networking resilience and security, modernize the underlying connectivity stack, and extend trusted connectivity to emerging AI workloads.",
+    "source": "HashiCorp",
+    "sourceId": "hashicorp",
+    "url": "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica",
+    "publishedDate": "2026-11-06T08:00:00.000Z",
+    "domain": "terraform",
+    "topics": [
+      "terraform",
+      "vault",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "hashicorp",
+    "releaseVersion": "2.1.0"
+  },
+  {
     "id": "kubernetes-releases-317fc5b7e9b5",
     "title": "v1.38.0-beta.0",
     "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
@@ -8020,6 +8059,25 @@
     "releaseRelated": true,
     "releaseProject": "istio",
     "releaseVersion": "8.2"
+  },
+  {
+    "id": "openai-cfd4354afa14",
+    "title": "Measuring how AI agents handle everyday wet-lab science",
+    "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+    "publishedDate": "2026-11-06T00:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "openai",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "prometheus-8c3090ca16e8",
@@ -9759,62 +9817,5 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry-collector",
     "releaseVersion": "v0.162.0"
-  },
-  {
-    "id": "cncf-8e96ccb87cd8",
-    "title": "Security Slam 2026 – Fall edition",
-    "summary": "Security Slam 2026 – Fall Edition is a 30-day virtual event from October 5 through November 6, 2026. What Is the Security Slam? The Open Source Security Foundation (OpenSSF) is partnering with the Cloud Native Computing...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/09/25/security-slam-2026-fall-edition/",
-    "publishedDate": "2026-09-25T11:00:00.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "prometheus-3a8dbb72ffa9",
-    "title": "3.15.0 / 2026-09-24",
-    "summary": "[CHANGE] PromQL: A range query whose end was not aligned to step caused subqueries inside it to evaluate past the parent's last actual step, inflating peakSamples in the query stats and against the query.max-samples limit, and wasting storage I/O reading samples that were never used in the result. Add tests to prevent regression of the fix made in #18081. #18598 [CHANGE] PromQL: Do not register a start timestamp reset if the start timestamp hasn't changed between subsequent samples. #19454 [CHAN",
-    "source": "Prometheus",
-    "sourceId": "prometheus",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.15.0",
-    "publishedDate": "2026-09-25T08:56:22.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "promql",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "prometheus",
-    "releaseVersion": "3.15.0"
-  },
-  {
-    "id": "prometheus-caa1f96b24e1",
-    "title": "v0.315.0",
-    "summary": "v0.315.0",
-    "source": "Prometheus",
-    "sourceId": "prometheus",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.315.0",
-    "publishedDate": "2026-09-25T08:03:25.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "promql",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "prometheus",
-    "releaseVersion": "v0.315.0"
   }
 ]
