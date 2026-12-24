@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-23T19:11:31.000Z",
+    "publishedDate": "2026-12-24T05:23:59.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "phoenix-b2066de7cc3e",
+    "title": "arize-phoenix: v23.3.0",
+    "summary": "23.3.0 (2026-12-23) Features evaluators: add an Evaluations tab to project evaluator details (#18707) (265213d) evaluators: guard, gate and describe inputs on dataset evaluator forms (#18694) (b4facfd) evaluators: let PXI edit dataset decision and built-in evaluators (#18696) (7ffed4d) evaluators: list a project evaluator's evaluations in GraphQL (#18801) (3589cc8) settings: usage & retention settings (#18969) (55595b7) Bug Fixes client: render Mustache prompts with Mustache libraries to match t",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0",
+    "publishedDate": "2026-12-23T21:40:01.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v23.3.0"
   },
   {
     "id": "langfuse-067adfbfc20c",
@@ -6865,123 +6885,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.45.3"
-  },
-  {
-    "id": "pydantic-ai-1ba07ada2520",
-    "title": "v2.50.0 (2026-09-24)",
-    "summary": "What's Changed ⚠️ Compatibility Notes Ask a DecisionModel which route to take by name, with one label per route by @DouweM in #8733 Make ModelSelectionContext.messages end with the request being routed, and add ModelSelectionContext.prompt by @DouweM in #8737 Replace the decision model's tool-call lean with an opt-in decision_route_threshold by @DouweM in #8739 🚀 Features Expose OpenAI service_tier in provider details by @pydanty in #7945 Add DecisionModel, a base for Decisions-protocol models,",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.50.0",
-    "publishedDate": "2026-09-25T04:47:15.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.50.0"
-  },
-  {
-    "id": "cncf-video-93537f6f8deb",
-    "title": "What AI Agents Need From Open Infrastructure - Yaya Xia, Ant Group",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=ruayWfZvcxw",
-    "publishedDate": "2026-09-24T20:17:31.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-ac216961af2d",
-    "title": "KernelAgent: Hardware-Guided GPU Kernel Optimization via... Kaiming Cheng, Jack Khuu & Laura Wang",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=vacxLz4jVMQ",
-    "publishedDate": "2026-09-24T20:17:31.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-11584c905201",
-    "title": "PD Disaggregation VLLM Deployment on Alternative AI Accelerators Using Llm-d - 纪飞 王 & Mengxuan Li",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=R5oTsEuat8U",
-    "publishedDate": "2026-09-24T20:17:27.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-0b4eadb07df4",
-    "title": "Beyond Model Sharding: Atomic Scheduling and Disaggregated LLM Serving... Kay Yan & Chen Zicong",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=RmqLX0-tf8M",
-    "publishedDate": "2026-09-24T20:17:27.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-edff64b1b845",
-    "title": "Building an Agent Runtime With Open Infrastructure - Yaya Xia & Xu Wang, Ant Group",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=_OqDVRdhOdE",
-    "publishedDate": "2026-09-24T20:17:27.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-57ff06398e8e",
-    "title": "From Containers To Agents: The Next Cloud Native - Di Xu, Xiaohongshu",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=c9tZ_z2II1E",
-    "publishedDate": "2026-09-24T20:17:27.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   }
 ]

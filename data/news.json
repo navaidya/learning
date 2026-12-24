@@ -1,5 +1,64 @@
 [
   {
+    "id": "karpenter-02bc0d0df66e",
+    "title": "v1.16.0",
+    "summary": "Features vpa: thread prediction store through disruption path (#3235) #3235 (Jigisha Patil) expose client-go rate limiter latency as client_go_rate_limiter_duration_seconds (#3386) #3386 (Derek Frank) capacity type classes and NodeClaimPriceProvider (#3457) #3457 (Drew Sirenko) add Offering.Incompatible for incompatible offerings (#3558) #3558 (Ryan Mistretta) add nodepool drift backoff implementation (#3178) #3178 (Cameron McAvoy) default budget reasons to exclude Unhealthy so reasonless budget",
+    "source": "Karpenter",
+    "sourceId": "karpenter",
+    "url": "https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.16.0",
+    "publishedDate": "2026-12-24T06:54:53.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "karpenter",
+      "kubernetes",
+      "autoscaling"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "karpenter",
+    "releaseVersion": "v1.16.0"
+  },
+  {
+    "id": "loki-9592e29c71c9",
+    "title": "helm-loki-7.8.0: chore: Release loki helm chart 7.8.0 (#27307)",
+    "summary": "Co-authored-by: Julie Stickler julie.stickler@grafana.com",
+    "source": "Grafana Loki",
+    "sourceId": "loki",
+    "url": "https://github.com/grafana/loki/releases/tag/helm-loki-7.8.0",
+    "publishedDate": "2026-12-23T23:01:24.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "loki",
+      "logging",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "loki",
+    "releaseVersion": "7.8.0"
+  },
+  {
+    "id": "kubernetes-422d291ba0d5",
+    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+    "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse. The problem: one limit fits allKubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster administrators can set a per-",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+    "publishedDate": "2026-12-23T18:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v1.38"
+  },
+  {
     "id": "cncf-9a8cb70de58d",
     "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
     "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
@@ -132,6 +191,25 @@
     "releaseRelated": true,
     "releaseProject": "pulumi",
     "releaseVersion": "v3.283.0"
+  },
+  {
+    "id": "openai-11af01232ac1",
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "source": "OpenAI Developer Updates",
+    "sourceId": "openai",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "publishedDate": "2026-12-23T00:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "ai-agent",
+      "openai",
+      "mcp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
   },
   {
     "id": "containerd-d9e03201a25e",
@@ -7902,84 +7980,6 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry-collector",
     "releaseVersion": "v0.165.0"
-  },
-  {
-    "id": "vector-4f4a517158e2",
-    "title": "vdev-v0.3.43",
-    "summary": "refactor: remove emit! and register! macros (#27085)",
-    "source": "Vector",
-    "sourceId": "vector",
-    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.43",
-    "publishedDate": "2026-11-06T20:31:09.000Z",
-    "domain": "logging",
-    "topics": [
-      "vector",
-      "logging",
-      "pipelines"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "vector"
-  },
-  {
-    "id": "grafana-17a0037d718f",
-    "title": "Any agent anywhere: How to use Grafana Cloud with Claude, Cursor, and any other AI agent",
-    "summary": "AI agents are becoming part of everyday engineering workflows, helping teams write code, troubleshoot issues, and automate tasks. But to be truly useful in production, these agents need access to more than code. They also need observability data and context to understand what's happening across your systems, investigate problems, and help you take action.At Grafana Labs, we believe that context should be available wherever you work. That’s one of the core ideas behind Grafana Cloud as the open a",
-    "source": "Grafana Labs",
-    "sourceId": "grafana",
-    "url": "https://grafana.com/blog/any-agent-anywhere-how-to-use-grafana-cloud-with-claude-cursor-and-any-other-ai-agent/",
-    "publishedDate": "2026-11-06T18:37:07.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "grafana",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "loki-411315522d4a",
-    "title": "v3.6.20",
-    "summary": "3.6.20 (2026-11-06) Bug Fixes deps: Update go4.org/netipx digest to 3075585 (release-3.6.x) (#26156) (5124776) deps: Update google.golang.org/genproto/googleapis/rpc digest to 2ffab32 (release-3.6.x) (#26157) (88e351e) deps: Update k8s.io/utils digest to ca04ba5 (release-3.6.x) (#26161) (8d2391d) security/HIGH/: Update module github.com/go-jose/go-jose/v4 to v4.1.6 [SECURITY] (release-3.6.x) (#25829) (d1915f4) security/HIGH/: Update module github.com/go-openapi/swag/jsonutils to v0.29.2 [SECURIT",
-    "source": "Grafana Loki",
-    "sourceId": "loki",
-    "url": "https://github.com/grafana/loki/releases/tag/v3.6.20",
-    "publishedDate": "2026-11-06T16:11:18.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "loki",
-      "logging",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "loki",
-    "releaseVersion": "v3.6.20"
-  },
-  {
-    "id": "opentelemetry-d21a334cc2e7",
-    "title": "Only include resource detectors you need by building your own Collector",
-    "summary": "There are many reasons for building your own OpenTelemetry Collector distribution. The existing distributions are designed to be broadly useful, which means they include many more components than what an individual deployment uses. Building your own gives you the ability to select only the components you care about, add your own custom components, and control exactly what ends up in the binary you run in production. One of the reasons I prefer to build my own distribution is to limit the size of",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/collector-with-less-dependencies/",
-    "publishedDate": "2026-11-06T14:49:46.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "kubernetes-releases-317fc5b7e9b5",
