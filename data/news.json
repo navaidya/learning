@@ -1,5 +1,22 @@
 [
   {
+    "id": "cncf-912d28cc3975",
+    "title": "How to build your own DBaaS",
+    "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+    "publishedDate": "2026-12-24T20:24:41.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "karpenter-02bc0d0df66e",
     "title": "v1.16.0",
     "summary": "Features vpa: thread prediction store through disruption path (#3235) #3235 (Jigisha Patil) expose client-go rate limiter latency as client_go_rate_limiter_duration_seconds (#3386) #3386 (Derek Frank) capacity type classes and NodeClaimPriceProvider (#3457) #3457 (Drew Sirenko) add Offering.Incompatible for incompatible offerings (#3558) #3558 (Ryan Mistretta) add nodepool drift backoff implementation (#3178) #3178 (Cameron McAvoy) default budget reasons to exclude Unhealthy so reasonless budget",
@@ -8059,25 +8076,6 @@
     "releaseRelated": true,
     "releaseProject": "istio",
     "releaseVersion": "8.2"
-  },
-  {
-    "id": "openai-cfd4354afa14",
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "publishedDate": "2026-11-06T00:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "openai",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "prometheus-8c3090ca16e8",

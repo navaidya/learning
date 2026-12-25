@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-24T19:00:04.000Z",
+    "publishedDate": "2026-12-25T04:37:06.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -6805,25 +6805,5 @@
     "releaseRelated": true,
     "releaseProject": "phoenix",
     "releaseVersion": "v0.17.2"
-  },
-  {
-    "id": "pydantic-ai-569c6b7b660e",
-    "title": "v2.51.0 (2026-09-25)",
-    "summary": "What's Changed ⚠️ Compatibility Notes Match dated gemini-3.8-live ids, reject google_affective_dialog on Gemini 3.1 Flash Live and 3.8 Live at connect, and raise RealtimeError for Gemini Live close codes by @DouweM in #8761 Raise a UserError for a realtime tool_choice that forces a tool call on OpenAI, Azure OpenAI, and xAI by @DouweM in #8755 🚀 Features Add OpenAI GPT-Live support with OpenAILiveModel by @DouweM in #8390 Expose context_window_used on realtime sessions, from GPT-Live's reported",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.51.0",
-    "publishedDate": "2026-09-25T23:19:04.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v2.51.0"
   }
 ]
