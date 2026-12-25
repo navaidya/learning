@@ -1,5 +1,40 @@
 [
   {
+    "id": "cncf-00e621e071cb",
+    "title": "When can you retire a signing algorithm?",
+    "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+    "publishedDate": "2026-12-25T12:30:00.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
+    "id": "cncf-dba6f8a52ebe",
+    "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+    "summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+    "publishedDate": "2026-12-25T12:00:00.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "cncf-912d28cc3975",
     "title": "How to build your own DBaaS",
     "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high...",
@@ -7997,45 +8032,6 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry-collector",
     "releaseVersion": "v0.165.0"
-  },
-  {
-    "id": "opentelemetry-d21a334cc2e7",
-    "title": "Only include resource detectors you need by building your own Collector",
-    "summary": "There are many reasons for building your own OpenTelemetry Collector distribution. The existing distributions are designed to be broadly useful, which means they include many more components than what an individual deployment uses. Building your own gives you the ability to select only the components you care about, add your own custom components, and control exactly what ends up in the binary you run in production. One of the reasons I prefer to build my own distribution is to limit the size of",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/collector-with-less-dependencies/",
-    "publishedDate": "2026-11-06T14:49:46.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "hashicorp-cf8832590f8d",
-    "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
-    "summary": "Consul 2.1.0 helps organizations simplify application access, strengthen networking resilience and security, modernize the underlying connectivity stack, and extend trusted connectivity to emerging AI workloads.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica",
-    "publishedDate": "2026-11-06T08:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp",
-    "releaseVersion": "2.1.0"
   },
   {
     "id": "kubernetes-releases-317fc5b7e9b5",
