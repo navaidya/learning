@@ -1,5 +1,27 @@
 [
   {
+    "id": "langfuse-6447f401444b",
+    "title": "v4.106.0",
+    "summary": "What's Changed refactor(datasets): decouple web router and tests from dataset service strategy flags by @marliessophie in #22892 feat(worker): match session rules and buffer session activity at ingestion by @marliessophie in #22404 test(mcp): cover missing-scope and cross-project denials for task reads by @wochinge in #22940 test(llm-connections): cover foreign connections and private endpoints in model discovery by @wochinge in #22941 test(topics): cover cross-organization access to organizatio",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+    "publishedDate": "2026-12-27T07:14:49.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "critical",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.106.0"
+  },
+  {
     "id": "pydantic-ai-ec5fb94d76bf",
     "title": "CLAI2 bleeding",
     "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
