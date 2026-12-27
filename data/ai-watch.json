@@ -1,5 +1,44 @@
 [
   {
+    "id": "pydantic-ai-ec5fb94d76bf",
+    "title": "CLAI2 bleeding",
+    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+    "publishedDate": "2026-12-27T18:27:19.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langfuse-e0aeb7afe6e9",
+    "title": "v3.227.3",
+    "summary": "What's Changed fix(storage): retire idle S3 connections on v3 by @sumerman in #20535 chore: update field mapping by @Steffen911 in #22974 fix(release): cut v3 releases through the release GitHub App by @Steffen911 in #22976 Full Changelog: v3.227.1...v3.227.3",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v3.227.3",
+    "publishedDate": "2026-12-27T10:42:46.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v3.227.3"
+  },
+  {
     "id": "langfuse-6447f401444b",
     "title": "v4.106.0",
     "summary": "What's Changed refactor(datasets): decouple web router and tests from dataset service strategy flags by @marliessophie in #22892 feat(worker): match session rules and buffer session activity at ingestion by @marliessophie in #22404 test(mcp): cover missing-scope and cross-project denials for task reads by @wochinge in #22940 test(llm-connections): cover foreign connections and private endpoints in model discovery by @wochinge in #22941 test(topics): cover cross-organization access to organizatio",
@@ -20,25 +59,6 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.106.0"
-  },
-  {
-    "id": "pydantic-ai-ec5fb94d76bf",
-    "title": "CLAI2 bleeding",
-    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-26T02:50:44.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai"
   },
   {
     "id": "langfuse-332412bbbc3f",

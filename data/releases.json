@@ -1,5 +1,21 @@
 [
   {
+    "project": "holmesgpt",
+    "version": "0.51.0-alpha",
+    "publishedDate": "2026-12-27T14:58:01.000Z",
+    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha",
+    "sourceId": "holmesgpt",
+    "title": "0.51.0-alpha"
+  },
+  {
+    "project": "robusta",
+    "version": "0.58.0-alpha",
+    "publishedDate": "2026-12-27T14:47:20.000Z",
+    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha",
+    "sourceId": "robusta",
+    "title": "0.58.0-alpha"
+  },
+  {
     "project": "karpenter",
     "version": "v1.16.0",
     "publishedDate": "2026-12-24T06:54:53.000Z",
@@ -70,22 +86,6 @@
     "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v10.1.0",
     "sourceId": "oci-oke",
     "title": "v10.1.0"
-  },
-  {
-    "project": "robusta",
-    "version": "0.57.0",
-    "publishedDate": "2026-12-20T20:01:08.000Z",
-    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.57.0",
-    "sourceId": "robusta",
-    "title": "0.57.0"
-  },
-  {
-    "project": "holmesgpt",
-    "version": "0.50.0",
-    "publishedDate": "2026-12-19T12:15:34.000Z",
-    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0",
-    "sourceId": "holmesgpt",
-    "title": "0.50.0"
   },
   {
     "project": "gateway-api",
