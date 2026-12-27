@@ -1,19 +1,19 @@
 [
   {
+    "project": "robusta",
+    "version": "0.58.0-alpha2",
+    "publishedDate": "2026-12-27T19:29:17.000Z",
+    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha2",
+    "sourceId": "robusta",
+    "title": "0.58.0-alpha2"
+  },
+  {
     "project": "holmesgpt",
     "version": "0.51.0-alpha",
     "publishedDate": "2026-12-27T14:58:01.000Z",
     "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha",
     "sourceId": "holmesgpt",
     "title": "0.51.0-alpha"
-  },
-  {
-    "project": "robusta",
-    "version": "0.58.0-alpha",
-    "publishedDate": "2026-12-27T14:47:20.000Z",
-    "url": "https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha",
-    "sourceId": "robusta",
-    "title": "0.58.0-alpha"
   },
   {
     "project": "karpenter",

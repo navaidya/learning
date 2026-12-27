@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-27T18:27:19.000Z",
+    "publishedDate": "2026-12-27T22:40:05.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -6826,26 +6826,5 @@
     "importance": "medium",
     "architectureShift": false,
     "releaseRelated": false
-  },
-  {
-    "id": "phoenix-27d8790cfd4a",
-    "title": "arize-phoenix-otel: v0.17.2",
-    "summary": "0.17.2 (2026-09-28) Bug Fixes otel: fix register() crash with opentelemetry-exporter-otlp-proto-http 1.45 (#16549) (70c5051)",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.2",
-    "publishedDate": "2026-09-28T20:58:45.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "otlp",
-      "agent-observability",
-      "release"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v0.17.2"
   }
 ]
