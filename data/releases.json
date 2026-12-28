@@ -1,19 +1,27 @@
 [
   {
+    "project": "opentofu",
+    "version": "v1.13.14",
+    "publishedDate": "2026-12-28T17:59:23.000Z",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.14",
+    "sourceId": "opentofu",
+    "title": "v1.13.14"
+  },
+  {
+    "project": "holmesgpt",
+    "version": "0.51.0-alpha",
+    "publishedDate": "2026-12-28T13:47:52.000Z",
+    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha",
+    "sourceId": "holmesgpt",
+    "title": "0.51.0-alpha"
+  },
+  {
     "project": "robusta",
     "version": "0.58.0-alpha2",
     "publishedDate": "2026-12-27T19:29:17.000Z",
     "url": "https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha2",
     "sourceId": "robusta",
     "title": "0.58.0-alpha2"
-  },
-  {
-    "project": "holmesgpt",
-    "version": "0.51.0-alpha",
-    "publishedDate": "2026-12-27T14:58:01.000Z",
-    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha",
-    "sourceId": "holmesgpt",
-    "title": "0.51.0-alpha"
   },
   {
     "project": "karpenter",
@@ -62,14 +70,6 @@
     "url": "https://github.com/containerd/containerd/releases/tag/v2.0.15",
     "sourceId": "containerd",
     "title": "containerd 2.0.15"
-  },
-  {
-    "project": "opentofu",
-    "version": "v1.13.13",
-    "publishedDate": "2026-12-22T15:08:45.000Z",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13",
-    "sourceId": "opentofu",
-    "title": "v1.13.13"
   },
   {
     "project": "backstage",

@@ -1,5 +1,101 @@
 [
   {
+    "id": "opentofu-68fb8495763f",
+    "title": "v1.13.14",
+    "summary": "SECURITY ADVISORIES: Resolved GHSA-9jm2-7fph-28cr Full Changelog: v1.13.13...v1.13.14",
+    "source": "OpenTofu",
+    "sourceId": "opentofu",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.14",
+    "publishedDate": "2026-12-28T17:59:23.000Z",
+    "domain": "terraform",
+    "topics": [
+      "opentofu",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentofu",
+    "releaseVersion": "v1.13.14"
+  },
+  {
+    "id": "opentofu-01304d8058a7",
+    "title": "v1.12.16",
+    "summary": "SECURITY ADVISORIES: Resolved GHSA-9jm2-7fph-28cr Full Changelog: v1.12.15...v1.12.16",
+    "source": "OpenTofu",
+    "sourceId": "opentofu",
+    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.16",
+    "publishedDate": "2026-12-28T17:47:58.000Z",
+    "domain": "terraform",
+    "topics": [
+      "opentofu",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "opentofu",
+    "releaseVersion": "v1.12.16"
+  },
+  {
+    "id": "grafana-5a0c949f1ba3",
+    "title": "Grafana Labs: Top 10 moments of 2026",
+    "summary": "What didn't change in 2026? \"The pace of change both internally within the company and externally around the world has just been staggering, breathtaking even,\" Raj Dutt, Grafana Labs co-founder and CEO, said at ObservabilityCON 2026.This year, from intelligent automation to major open source and open weight releases to a growing list of industry accolades, we worked to help Grafana Cloud, our open, agentic observability platform, and its open source foundations meet the needs of beginners and e",
+    "source": "Grafana Labs",
+    "sourceId": "grafana",
+    "url": "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026/",
+    "publishedDate": "2026-12-28T17:06:02.000Z",
+    "domain": "grafana",
+    "topics": [
+      "grafana",
+      "observability"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "grafana"
+  },
+  {
+    "id": "holmesgpt-c4f78b14b48e",
+    "title": "0.51.0-alpha",
+    "summary": "What's Changed Simplify eval classifier log output by @aantn in #2849 Skip tool-call image attachments in CI eval runs by @aantn in #2852 Remove the unused release notification workflow by @aantn in #2859 Update test fixture image names and hostnames by @aantn in #2863 Pin CI tool versions by @aantn in #2873 Update LLM client logging at DEBUG by @ezra-robusta in #2877 docs: use versioned holmesgpt.dev links by @ezra-robusta in #2871 Make helm_list cover every namespace by @ezra-robusta in #2879 ",
+    "source": "HolmesGPT (Robusta)",
+    "sourceId": "holmesgpt",
+    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha",
+    "publishedDate": "2026-12-28T13:47:52.000Z",
+    "domain": "aiops",
+    "topics": [
+      "aiops",
+      "holmesgpt",
+      "robusta",
+      "ai-sre"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "holmesgpt",
+    "releaseVersion": "0.51.0-alpha"
+  },
+  {
+    "id": "cncf-705ddd0b325e",
+    "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+    "summary": "Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute points at...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+    "publishedDate": "2026-12-28T12:00:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes",
+      "gateway-api",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": false
+  },
+  {
     "id": "robusta-8bbe30221641",
     "title": "0.58.0-alpha2",
     "summary": "What's Changed Read additional Prometheus labels from the runner configuration by @aantn in #2277 Split the docs workflow into build and upload jobs by @aantn in #2280 Pin tool versions in the release, docs and test workflows by @aantn in #2275 Update image build tooling by @aantn in #2281 Pin docs theme dependencies by @aantn in #2282 Simplify the package build step by @aantn in #2284 Move docs dependencies to their own group by @aantn in #2285 Pin the docs search script version by @aantn in #2",
@@ -18,27 +114,6 @@
     "releaseRelated": true,
     "releaseProject": "robusta",
     "releaseVersion": "0.58.0-alpha2"
-  },
-  {
-    "id": "holmesgpt-c4f78b14b48e",
-    "title": "0.51.0-alpha",
-    "summary": "What's Changed Simplify eval classifier log output by @aantn in #2849 Skip tool-call image attachments in CI eval runs by @aantn in #2852 Remove the unused release notification workflow by @aantn in #2859 Update test fixture image names and hostnames by @aantn in #2863 Pin CI tool versions by @aantn in #2873 Update LLM client logging at DEBUG by @ezra-robusta in #2877 docs: use versioned holmesgpt.dev links by @ezra-robusta in #2871 Make helm_list cover every namespace by @ezra-robusta in #2879 ",
-    "source": "HolmesGPT (Robusta)",
-    "sourceId": "holmesgpt",
-    "url": "https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha",
-    "publishedDate": "2026-12-27T14:58:01.000Z",
-    "domain": "aiops",
-    "topics": [
-      "aiops",
-      "holmesgpt",
-      "robusta",
-      "ai-sre"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "holmesgpt",
-    "releaseVersion": "0.51.0-alpha"
   },
   {
     "id": "robusta-3be1330c83fa",
@@ -8254,25 +8329,6 @@
     "releaseVersion": "v1.13.9"
   },
   {
-    "id": "opentofu-a9fd002cbcb3",
-    "title": "v1.12.12",
-    "summary": "BUG FIXES: Fix local backend state persistence bug when the first apply crashes. (#4811) Full Changelog: v1.12.11...v1.12.12",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.12",
-    "publishedDate": "2026-11-05T19:09:15.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.12.12"
-  },
-  {
     "id": "prometheus-8c3090ca16e8",
     "title": "3.16.0 / 2026-11-04",
     "summary": "[CHANGE] API: The experimental search endpoints now clamp batch_size to 1000. #19731 [CHANGE] Configuration: Default --web.external-url to https when --web.config.file enables TLS. #19241 [CHANGE] PromQL: Subquery samples are now included in the query TotalSamples and TotalSamplesPerStep statistics, and SamplesRead now counts reads from subqueries with an @ modifier in range queries. #19165 [CHANGE] Remote write: Stop exposing the deprecated prometheus_remote_storage_metadata_total, prometheus_r",
@@ -8349,26 +8405,6 @@
     "importance": "high",
     "architectureShift": false,
     "releaseRelated": false
-  },
-  {
-    "id": "oci-oke-e938bae015e4",
-    "title": "v9.12.1",
-    "summary": "9.12.0 (November 4, 2026) Added Support for OCIR: Enabling Pull-through cache, multi-region and top-level repository capabilities and Global Endpoint for US Multi region Support for listingId in SELF usage submission APIs Bug Fix Data Science artifact signature lifecycle handling and model deployment update support Restore systemTags support to container engine resources Prevent sending node_pool_cycling_details in update request if there are no changes Fix database import panic on nil Data Guar",
-    "source": "OCI / OKE",
-    "sourceId": "oci-oke",
-    "url": "https://github.com/oracle/terraform-provider-oci/releases/tag/v9.12.1",
-    "publishedDate": "2026-11-05T07:44:03.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "oci",
-      "oke",
-      "oracle"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "oci-oke",
-    "releaseVersion": "v9.12.1"
   },
   {
     "id": "holmesgpt-02c13cf50c49",
@@ -9763,44 +9799,5 @@
     "releaseRelated": true,
     "releaseProject": "prometheus",
     "releaseVersion": "3.13.4"
-  },
-  {
-    "id": "prometheus-756bf516f9eb",
-    "title": "v0.313.4",
-    "summary": "v0.313.4",
-    "source": "Prometheus",
-    "sourceId": "prometheus",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.4",
-    "publishedDate": "2026-09-29T13:20:50.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "promql",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "prometheus",
-    "releaseVersion": "v0.313.4"
-  },
-  {
-    "id": "kubernetes-releases-45bcd6cf8c3c",
-    "title": "v1.38.0-alpha.1",
-    "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
-    "source": "Kubernetes Releases",
-    "sourceId": "kubernetes-releases",
-    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-alpha.1",
-    "publishedDate": "2026-09-29T08:46:22.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "release"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "kubernetes-releases",
-    "releaseVersion": "v1.38.0-alpha.1"
   }
 ]
