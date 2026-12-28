@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-27T22:40:05.000Z",
+    "publishedDate": "2026-12-28T08:09:54.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -6808,23 +6808,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.47.0"
-  },
-  {
-    "id": "otel-ai-4b059ab7e696",
-    "title": "Announcing v1 of OpenTelemetry Go Compile-Time Instrumentation",
-    "summary": "If you write Java, Python, Node.js, or .NET, you have been able to add OpenTelemetry to an application without editing its code for years: attach an agent at startup and telemetry starts flowing. Go has been the exception. A Go program compiles to a single static binary with no runtime to hook into at startup, so Go developers have had to instrument by hand or reach for an out-of-process eBPF agent.",
-    "source": "OpenTelemetry",
-    "sourceId": "otel-ai",
-    "url": "https://opentelemetry.io/blog/2026/go-compile-time-instrumentation-v1/",
-    "publishedDate": "2026-09-28T23:08:39.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "agent-observability",
-      "news"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   }
 ]
