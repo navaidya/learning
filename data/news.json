@@ -1,5 +1,44 @@
 [
   {
+    "id": "backstage-cbbcf6bb4a2a",
+    "title": "v1.59.0-next.1",
+    "summary": "See docs/releases/v1.59.0-next.1-changelog.md for more information.",
+    "source": "Backstage",
+    "sourceId": "backstage",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.59.0-next.1",
+    "publishedDate": "2026-12-29T18:01:16.000Z",
+    "domain": "platform-engineering",
+    "topics": [
+      "backstage",
+      "developer-portal",
+      "idp"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "backstage",
+    "releaseVersion": "v1.59.0-next.1"
+  },
+  {
+    "id": "cncf-bbca3260e9f1",
+    "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+    "summary": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+    "publishedDate": "2026-12-29T12:00:00.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agentic-operations",
+      "mcp",
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": false
+  },
+  {
     "id": "opentofu-68fb8495763f",
     "title": "v1.13.14",
     "summary": "SECURITY ADVISORIES: Resolved GHSA-9jm2-7fph-28cr Full Changelog: v1.13.13...v1.13.14",
@@ -8287,46 +8326,6 @@
     "releaseRelated": true,
     "releaseProject": "istio",
     "releaseVersion": "1.31.4"
-  },
-  {
-    "id": "istio-cd88e9582f98",
-    "title": "Announcing Istio 1.30.8",
-    "summary": "This release contains security fixes. This release note describes what&rsquo;s different between Istio 1.30.7 and 1.30.8. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-009. Istio CVEs CVE-2026-145364 / GHSA-rr2c-p22p-6r9r (CVSS score 8.2, High): In ambient mode, an ope",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/news/releases/1.30.x/announcing-1.30.8/",
-    "publishedDate": "2026-11-06T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "istio",
-    "releaseVersion": "1.30.8"
-  },
-  {
-    "id": "opentofu-b1d97de9805f",
-    "title": "v1.13.9",
-    "summary": "BUG FIXES: Fix local backend state persistence bug when the first apply crashes. (#4811) Full Changelog: v1.13.8...v1.13.9",
-    "source": "OpenTofu",
-    "sourceId": "opentofu",
-    "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.9",
-    "publishedDate": "2026-11-05T19:09:38.000Z",
-    "domain": "terraform",
-    "topics": [
-      "opentofu",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "opentofu",
-    "releaseVersion": "v1.13.9"
   },
   {
     "id": "prometheus-8c3090ca16e8",

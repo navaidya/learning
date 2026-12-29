@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-29T07:10:55.000Z",
+    "publishedDate": "2026-12-29T20:45:40.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,66 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "phoenix-9c61dc9d4fdb",
+    "title": "arize-phoenix-evals: v5.2.0",
+    "summary": "5.2.0 (2026-12-29) Features evals: add score_names to evaluators (#19120) (8d8c09a) Bug Fixes evals: detect f-string templates with format specs and indexing (#18946) (a0c0d11) evals: render template variables the way evaluators expect (#18945) (a5354bb) evals: report decision model evaluations as the DECISION annotator kind (#19059) (9d85306) Documentation state the Python 3.11 minimum on installation surfaces (#19137) (55b7789)",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0",
+    "publishedDate": "2026-12-29T18:55:45.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v5.2.0"
+  },
+  {
+    "id": "phoenix-1b3f2fb59d9e",
+    "title": "arize-phoenix: v23.5.0",
+    "summary": "23.5.0 (2026-12-29) Features annotations: link project evaluator annotations to their evaluator trace (#18806) (f404bfa) playground: first-class OpenRouter support with chat and decision models (#19121) (8f2f03f) Bug Fixes deps: update arize-phoenix-otel to 0.17.5 (#19246) (36c3e63) evaluators: reject LLM evaluators whose prompt can't answer every output (#19228) (0c17989) Documentation adopt the golden rule for AI-assisted contributions in CONTRIBUTING.md (#19266) (7710601) skills: list TypeSaf",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0",
+    "publishedDate": "2026-12-29T18:44:52.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "agent-observability",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "v23.5.0"
+  },
+  {
+    "id": "langfuse-dc253b8b5462",
+    "title": "v4.107.0",
+    "summary": "What's Changed ci(model-price-audit): allow platform.openai.com for OpenAI pricing sources by @hassiebp in #22635 fix(web): jump to the next trace with J and K by @nkabardin in #22916 test(worker): drop misleading compileTemplateString regex error test by @nkabardin in #22950 chore(web): replace tRPC OTel middleware with an in-house span middleware by @niklassemmler in #22859 fix(web): skip the signed test URL for keyless S3 blob storage by @niklassemmler in #22992 chore(web): remove the Without",
+    "source": "Langfuse",
+    "sourceId": "langfuse",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.107.0",
+    "publishedDate": "2026-12-29T16:04:48.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "agent-observability",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langfuse",
+    "releaseVersion": "v4.107.0"
   },
   {
     "id": "langgraph-bfff5e45f21c",
@@ -6732,25 +6792,5 @@
     "releaseRelated": true,
     "releaseProject": "phoenix",
     "releaseVersion": "v20.17.0"
-  },
-  {
-    "id": "langfuse-68957eb7f239",
-    "title": "v4.48.0",
-    "summary": "What's Changed Features feat(seeder): add incident-session scenario for the session timeline by @nkabardin in #18061 feat(skills): track draft changes and fetch file contents by hash by @tobi12345 in #18062 Fixes / Improvements fix(web): reword AI features data notice to \"used to train models\" by @nimarb in #18031 fix(web): prevent metadata badge descenders from clipping by @wochinge in #18033 fix(web): collapsed sidebar rows hide their label fully by @nmtrang29 in #18035 fix(web): unify chevron",
-    "source": "Langfuse",
-    "sourceId": "langfuse",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.48.0",
-    "publishedDate": "2026-09-30T10:12:22.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "langfuse",
-    "releaseVersion": "v4.48.0"
   }
 ]
