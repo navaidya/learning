@@ -6,7 +6,7 @@
     "source": "Pydantic AI",
     "sourceId": "pydantic-ai",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-28T23:12:30.000Z",
+    "publishedDate": "2026-12-29T07:10:55.000Z",
     "domain": "agentic-operations",
     "topics": [
       "agent-development",
@@ -17,6 +17,26 @@
     "architectureShift": false,
     "releaseRelated": true,
     "releaseProject": "pydantic-ai"
+  },
+  {
+    "id": "langgraph-bfff5e45f21c",
+    "title": "langgraph-checkpoint-postgres==3.3.1",
+    "summary": "Changes since checkpointpostgres==3.3.0 release(checkpoint-postgres): 3.3.1 (#10353) feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351) release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) release(checkpoint): 4.4.1 (#10207) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (#10143) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)",
+    "source": "LangGraph",
+    "sourceId": "langgraph",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+    "publishedDate": "2026-12-29T05:17:54.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "langgraph",
+    "releaseVersion": "3.3.1"
   },
   {
     "id": "phoenix-0c38f6a08396",
@@ -6732,25 +6752,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.48.0"
-  },
-  {
-    "id": "pydantic-ai-a43dad9be38b",
-    "title": "v1.107.7 (2026-09-29)",
-    "summary": "🛡️ Security A maintenance release for the v1 line, carrying the v1 backport of the security fix released in 2.52.0. See the advisory for full details and affected versions. GHSA-v36g-jcw9-x7cw (moderate): converting attacker-controlled HTML with deeply nested elements in the local web_fetch tool could consume excessive CPU and memory. Provider-native web fetching is not affected. Reported by @SounLabs. (#8985) Patched in 1.107.7; also patched on the v2 line in 2.52.0. What's Changed 🐛 Bug Fixe",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.7",
-    "publishedDate": "2026-09-30T00:54:21.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai",
-    "releaseVersion": "v1.107.7"
   }
 ]
