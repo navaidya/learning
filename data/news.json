@@ -1,5 +1,80 @@
 [
   {
+    "id": "pulumi-3855cb82621d",
+    "title": "v3.284.0",
+    "summary": "3.284.0 (2026-12-29) Bug Fixes [cli/config] Improve the error for object config values in Pulumi.yaml that are not nested under value #26207 [cli] Fix root-anchored .gitignore patterns being ignored on Windows when publishing policy packs and templates #26333 [auto/python] Fix import_stack leaving its temporary state file on disk when the import fails #26336 [cli/import] Create the file written by pulumi import --generate-resources with owner-only permissions #26337 [cli/policy] Stop writing sta",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/v3.284.0",
+    "publishedDate": "2026-12-30T03:10:54.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.284.0"
+  },
+  {
+    "id": "pulumi-8cf0c22f55e6",
+    "title": "sdk/v3.284.0: Update dependency pulumi/pulumi-dotnet to v3.122.3 (#26376)",
+    "summary": "This PR contains the following updates: Package Update Change | pulumi/pulumi-dotnet | patch | v3.122.2 → v3.122.3 | WarningSome dependencies could not be looked up. Check the Dependency Dashboard for more information. Release Notes pulumi/pulumi-dotnet v3.122.3 Compare Source Dependencies [runtime] Update golang.org/x/net to v0.64.0 [sdk/auto] Update YamlDotNet to v18.1.2 (see also GHSA-r5w3-c3gf-w53h) Configuration 📅 Schedule: (UTC) Branch creation At any time (no schedule defined) Automerge ",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/sdk%2Fv3.284.0",
+    "publishedDate": "2026-12-29T19:30:18.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.284.0"
+  },
+  {
+    "id": "pulumi-4c8076eaf4e9",
+    "title": "pkg/v3.284.0: Update dependency pulumi/pulumi-dotnet to v3.122.3 (#26376)",
+    "summary": "This PR contains the following updates: Package Update Change | pulumi/pulumi-dotnet | patch | v3.122.2 → v3.122.3 | WarningSome dependencies could not be looked up. Check the Dependency Dashboard for more information. Release Notes pulumi/pulumi-dotnet v3.122.3 Compare Source Dependencies [runtime] Update golang.org/x/net to v0.64.0 [sdk/auto] Update YamlDotNet to v18.1.2 (see also GHSA-r5w3-c3gf-w53h) Configuration 📅 Schedule: (UTC) Branch creation At any time (no schedule defined) Automerge ",
+    "source": "Pulumi",
+    "sourceId": "pulumi",
+    "url": "https://github.com/pulumi/pulumi/releases/tag/pkg%2Fv3.284.0",
+    "publishedDate": "2026-12-29T19:30:18.000Z",
+    "domain": "terraform",
+    "topics": [
+      "pulumi",
+      "iac"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pulumi",
+    "releaseVersion": "v3.284.0"
+  },
+  {
+    "id": "kubernetes-dcafcb9d6138",
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd. Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole ",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "publishedDate": "2026-12-29T18:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v1.38"
+  },
+  {
     "id": "backstage-cbbcf6bb4a2a",
     "title": "v1.59.0-next.1",
     "summary": "See docs/releases/v1.59.0-next.1-changelog.md for more information.",
@@ -8209,45 +8284,6 @@
     "releaseVersion": "v0.165.0"
   },
   {
-    "id": "opentelemetry-d21a334cc2e7",
-    "title": "Only include resource detectors you need by building your own Collector",
-    "summary": "There are many reasons for building your own OpenTelemetry Collector distribution. The existing distributions are designed to be broadly useful, which means they include many more components than what an individual deployment uses. Building your own gives you the ability to select only the components you care about, add your own custom components, and control exactly what ends up in the binary you run in production. One of the reasons I prefer to build my own distribution is to limit the size of",
-    "source": "OpenTelemetry",
-    "sourceId": "opentelemetry",
-    "url": "https://opentelemetry.io/blog/2026/collector-with-less-dependencies/",
-    "publishedDate": "2026-11-06T14:49:46.000Z",
-    "domain": "opentelemetry",
-    "topics": [
-      "opentelemetry",
-      "collector",
-      "otel",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "hashicorp-cf8832590f8d",
-    "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
-    "summary": "Consul 2.1.0 helps organizations simplify application access, strengthen networking resilience and security, modernize the underlying connectivity stack, and extend trusted connectivity to emerging AI workloads.",
-    "source": "HashiCorp",
-    "sourceId": "hashicorp",
-    "url": "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica",
-    "publishedDate": "2026-11-06T08:00:00.000Z",
-    "domain": "terraform",
-    "topics": [
-      "terraform",
-      "vault",
-      "iac"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "hashicorp",
-    "releaseVersion": "2.1.0"
-  },
-  {
     "id": "kubernetes-releases-317fc5b7e9b5",
     "title": "v1.38.0-beta.0",
     "summary": "See kubernetes-announce@. Additional binary downloads are linked in the CHANGELOG. See the CHANGELOG for more details.",
@@ -8286,46 +8322,6 @@
     "releaseRelated": true,
     "releaseProject": "istio",
     "releaseVersion": "8.2"
-  },
-  {
-    "id": "openai-cfd4354afa14",
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-    "source": "OpenAI Developer Updates",
-    "sourceId": "openai",
-    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "publishedDate": "2026-11-06T00:00:00.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agentic-operations",
-      "ai-agent",
-      "openai",
-      "mcp"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "istio-c0092936a336",
-    "title": "Announcing Istio 1.31.4",
-    "summary": "This release contains security fixes. This release note describes what&rsquo;s different between Istio 1.31.3 and 1.31.4. BEFORE YOU UPGRADE Things to know and prepare before upgrading. DOWNLOAD Download and install this release. DOCS Visit the documentation for this release. SOURCE CHANGES Inspect the full set of source code changes. Security update For more information, see ISTIO-SECURITY-2026-009. Istio CVEs CVE-2026-145364 / GHSA-rr2c-p22p-6r9r (CVSS score 8.2, High): In ambient mode, an ope",
-    "source": "Istio",
-    "sourceId": "istio",
-    "url": "https://istio.io/latest/news/releases/1.31.x/announcing-1.31.4/",
-    "publishedDate": "2026-11-06T00:00:00.000Z",
-    "domain": "kubernetes",
-    "topics": [
-      "kubernetes",
-      "service-mesh",
-      "istio",
-      "networking"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "istio",
-    "releaseVersion": "1.31.4"
   },
   {
     "id": "prometheus-8c3090ca16e8",
