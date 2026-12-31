@@ -1,5 +1,22 @@
 [
   {
+    "id": "cncf-b6d988a8edbf",
+    "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+    "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+    "source": "CNCF",
+    "sourceId": "cncf",
+    "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+    "publishedDate": "2026-12-30T21:45:28.000Z",
+    "domain": "infrastructure",
+    "topics": [
+      "cncf",
+      "cloud-native"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": false
+  },
+  {
     "id": "pulumi-3855cb82621d",
     "title": "v3.284.0",
     "summary": "3.284.0 (2026-12-29) Bug Fixes [cli/config] Improve the error for object config values in Pulumi.yaml that are not nested under value #26207 [cli] Fix root-anchored .gitignore patterns being ignored on Windows when publishing policy packs and templates #26333 [auto/python] Fix import_stack leaving its temporary state file on disk when the import fails #26336 [cli/import] Create the file written by pulumi import --generate-resources with owner-only permissions #26337 [cli/policy] Stop writing sta",
@@ -8053,25 +8070,6 @@
     "releaseRelated": true,
     "releaseProject": "loki",
     "releaseVersion": "v4.0.0-rc.3"
-  },
-  {
-    "id": "cncf-fc4548b8ed86",
-    "title": "We organized Sustainability Month. Here’s what we learned. 🌱",
-    "summary": "What do Kubernetes resource allocation, eBPF, carbon observability, and GPUs have in common? Quite a lot, actually. Especially when you start looking at them through the lens of environmental sustainability. This October, we brought these conversations...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/11/07/we-organized-sustainability-month-heres-what-we-learned-%f0%9f%8c%b1/",
-    "publishedDate": "2026-11-07T12:30:00.000Z",
-    "domain": "ebpf-cilium",
-    "topics": [
-      "ebpf-cilium",
-      "ebpf",
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   },
   {
     "id": "opentelemetry-collector-f6ed06e7a3fb",

@@ -1,5 +1,85 @@
 [
   {
+    "id": "phoenix-6a2484e886ba",
+    "title": "@arizeai/phoenix-cli@1.29.0",
+    "summary": "Minor Changes b366d79: px profile edit now opens the editor with every supported profile field, set to null when the profile doesn't set it, and prints what each field is for before opening the editor. A profile made with a bare px profile create <name> no longer opens as {}. Fields left null are unset on save. OAuth tokens from px auth login are no longer shown in the editor and are kept on save, including tokens another px process refreshed while the editor was open. Changing or unsetting the ",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.29.0",
+    "publishedDate": "2026-12-30T23:22:38.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "1.29.0"
+  },
+  {
+    "id": "phoenix-5c0b06fcdea2",
+    "title": "@arizeai/phoenix-client@8.3.0",
+    "summary": "Minor Changes 9e6eb96: Render MUSTACHE prompts with the mustache library so they match the Phoenix server. Dotted names such as {{ input.query }} now read nested values, so pass { input: { query: \"hello\" } } instead of a flat { \"input.query\": \"hello\" } key. Sections, inverted sections, and comments now render, a value that contains {{...}} is no longer rendered as a template, and partials render as empty strings. {{{ name }}} now inserts the value instead of staying literal text. A template read",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.3.0",
+    "publishedDate": "2026-12-30T23:22:35.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "8.3.0"
+  },
+  {
+    "id": "phoenix-e949a986216a",
+    "title": "@arizeai/phoenix-otel@3.1.3",
+    "summary": "Patch Changes 52596b1: Raise the @arizeai/openinference-vercel dependency floor to 3.3.8.",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-otel%403.1.3",
+    "publishedDate": "2026-12-30T23:22:32.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "opentelemetry",
+      "agent-observability",
+      "release"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "3.1.3"
+  },
+  {
+    "id": "phoenix-7f554d1f1c83",
+    "title": "@arizeai/phoenix-evals@2.10.0",
+    "summary": "Minor Changes 9d85306: Report decision-model classifications with the DECISION evaluation kind. A ClassificationEvaluator backed by a decision model (isDecisionModel) previously inherited kind: \"LLM\", so its annotations logged to Phoenix as annotatorKind: \"LLM\", indistinguishable from an LLM judge. The kind is now derived from the judge type at construction — \"DECISION\" for a decision model, \"LLM\" otherwise — and EvaluationKind gains the \"DECISION\" member. This requires a Phoenix server that sup",
+    "source": "Arize Phoenix",
+    "sourceId": "phoenix",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.10.0",
+    "publishedDate": "2026-12-30T23:22:29.000Z",
+    "domain": "opentelemetry",
+    "topics": [
+      "agent-observability",
+      "release",
+      "opentelemetry"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "phoenix",
+    "releaseVersion": "2.10.0"
+  },
+  {
     "id": "pydantic-ai-ec5fb94d76bf",
     "title": "CLAI2 bleeding",
     "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
@@ -6581,74 +6661,5 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.50.0"
-  },
-  {
-    "id": "phoenix-252ef2b55127",
-    "title": "arize-phoenix: v20.19.0",
-    "summary": "20.19.0 (2026-10-01) Features datagen: send each recorded application to its own project (#16682) (d99a4db) tracing: add the DECISION span kind across the platform (#16657) (43d1a54) Bug Fixes honor external resources flag for WASM and UI (#16639) (7a71a21) Documentation remove legacy evaluation cookbooks (#16651) (4506880)",
-    "source": "Arize Phoenix",
-    "sourceId": "phoenix",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.19.0",
-    "publishedDate": "2026-10-01T22:59:10.000Z",
-    "domain": "tracing",
-    "topics": [
-      "tracing",
-      "agent-observability",
-      "release",
-      "opentelemetry"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "phoenix",
-    "releaseVersion": "v20.19.0"
-  },
-  {
-    "id": "cncf-video-310a6ef280b5",
-    "title": "What's new in gRPC Observability - Eric Anderson & Madhav Bissa, Google",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=wCWmpQoa6qo",
-    "publishedDate": "2026-10-01T21:46:42.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-4ff2f492fa6c",
-    "title": "Open Source Projects and AI Security - Eric Anderson & Nick Galloway, Google",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=ene0RUe3i6U",
-    "publishedDate": "2026-10-01T21:46:39.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": false
-  },
-  {
-    "id": "cncf-video-db20d597967c",
-    "title": "A Lightweight gRPC-Compatible Implementation for Sidecars - Tim Burks, Agent IO",
-    "source": "CNCF YouTube",
-    "sourceId": "cncf-video",
-    "url": "https://www.youtube.com/watch?v=OAe8pB6VVBE",
-    "publishedDate": "2026-10-01T21:46:39.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "video",
-      "infrastructure"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": false
   }
 ]
