@@ -1,5 +1,24 @@
 [
   {
+    "id": "vector-9dea919680d7",
+    "title": "vdev-v0.3.52",
+    "summary": "chore(vdev): support local compose includes (#27661)",
+    "source": "Vector",
+    "sourceId": "vector",
+    "url": "https://github.com/vectordotdev/vector/releases/tag/vdev-v0.3.52",
+    "publishedDate": "2026-12-31T11:34:56.000Z",
+    "domain": "logging",
+    "topics": [
+      "vector",
+      "logging",
+      "pipelines"
+    ],
+    "importance": "medium",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "vector"
+  },
+  {
     "id": "cncf-b6d988a8edbf",
     "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
     "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
@@ -9772,25 +9791,5 @@
     "releaseRelated": true,
     "releaseProject": "opentelemetry",
     "releaseVersion": "3.0"
-  },
-  {
-    "id": "prometheus-43c41ecf951c",
-    "title": "3.13.4 / 2026-09-29",
-    "summary": "[SECURITY] Bump google.golang.org/grpc to v1.83.1 to fix HTTP/2 DATA frame fragmentation memory exhaustion (GO-2026-6348). #19834 [SECURITY] UI: Update vulnerable npm dependencies. #19834 [BUGFIX] Agent: Ignore unknown WAL record types to allow rolling back from newer versions. #19814 [BUGFIX] Federation: Fix corruption of float native histograms. #19679 [BUGFIX] Scrape: Fix failing scrapes of protobuf float histograms with zero sample, zero and bucket counts, such as the result of recording rat",
-    "source": "Prometheus",
-    "sourceId": "prometheus",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.4",
-    "publishedDate": "2026-10-02T14:46:21.000Z",
-    "domain": "prometheus",
-    "topics": [
-      "prometheus",
-      "promql",
-      "observability"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "prometheus",
-    "releaseVersion": "3.13.4"
   }
 ]
