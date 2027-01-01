@@ -1,5 +1,23 @@
 [
   {
+    "id": "kubernetes-98d08cb6daef",
+    "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that lets kubectl drain pu",
+    "source": "Kubernetes",
+    "sourceId": "kubernetes",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "publishedDate": "2026-12-31T18:30:00.000Z",
+    "domain": "kubernetes",
+    "topics": [
+      "kubernetes"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "kubernetes",
+    "releaseVersion": "v1.38"
+  },
+  {
     "id": "vector-9dea919680d7",
     "title": "vdev-v0.3.52",
     "summary": "chore(vdev): support local compose includes (#27661)",
@@ -8069,26 +8087,6 @@
     "releaseRelated": true,
     "releaseProject": "cncf",
     "releaseVersion": "v2.3"
-  },
-  {
-    "id": "loki-c431dc125a89",
-    "title": "v4.0.0-rc.3",
-    "summary": "4.0.0-rc.3 (2026-11-06) ⚠ BREAKING CHANGES storage: Limit supported S3 storage classes to STANDARD and STANDARD_IA (#26273) [release-4.0.0] (#26310) Bug Fixes compactor: Use main compactor for deletes (#26305) [release-4.0.0] (#26311) (1665c02) storage: Limit supported S3 storage classes to STANDARD and STANDARD_IA (#26273) [release-4.0.0] (#26310) (cea7d12)",
-    "source": "Grafana Loki",
-    "sourceId": "loki",
-    "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.3",
-    "publishedDate": "2026-11-07T16:04:35.000Z",
-    "domain": "logging",
-    "topics": [
-      "loki",
-      "logging",
-      "observability"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "loki",
-    "releaseVersion": "v4.0.0-rc.3"
   },
   {
     "id": "opentelemetry-collector-f6ed06e7a3fb",

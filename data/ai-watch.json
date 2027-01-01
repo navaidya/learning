@@ -1,5 +1,24 @@
 [
   {
+    "id": "pydantic-ai-ec5fb94d76bf",
+    "title": "CLAI2 bleeding",
+    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
+    "source": "Pydantic AI",
+    "sourceId": "pydantic-ai",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+    "publishedDate": "2026-12-31T20:41:28.000Z",
+    "domain": "agentic-operations",
+    "topics": [
+      "agent-development",
+      "release",
+      "agentic-operations"
+    ],
+    "importance": "high",
+    "architectureShift": false,
+    "releaseRelated": true,
+    "releaseProject": "pydantic-ai"
+  },
+  {
     "id": "langfuse-772b92e31c8d",
     "title": "v4.108.0",
     "summary": "What's Changed fix(rbac): let Application API keys make traces public by @marksalpeter in #23054 chore(deps): bump Compose ClickHouse to 26.3.87.14 by @nimarb in #23061 fix(shared): join scores_agg on trace_id and observation_id in events row selection by @IcodeHZShreyashGZ in #23016 chore(deps): bump @grpc/grpc-js to 1.14.6 by @langfuse-pr-automation[bot] in #23065 feat(sessions): show per-turn token counts and costs on turn dividers by @hassiebp in #23068 fix(web): allow any of for dashboard S",
@@ -18,25 +37,6 @@
     "releaseRelated": true,
     "releaseProject": "langfuse",
     "releaseVersion": "v4.108.0"
-  },
-  {
-    "id": "pydantic-ai-ec5fb94d76bf",
-    "title": "CLAI2 bleeding",
-    "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release.",
-    "source": "Pydantic AI",
-    "sourceId": "pydantic-ai",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-    "publishedDate": "2026-12-31T10:11:42.000Z",
-    "domain": "agentic-operations",
-    "topics": [
-      "agent-development",
-      "release",
-      "agentic-operations"
-    ],
-    "importance": "high",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "pydantic-ai"
   },
   {
     "id": "phoenix-6a2484e886ba",
