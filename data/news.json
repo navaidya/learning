@@ -1,5 +1,26 @@
 [
   {
+    "id": "backstage-2eb9fbf9a996",
+    "title": "v1.58.1",
+    "summary": "This release deprecates @backstage/plugin-api-docs-module-protoc-gen-doc. The package can no longer be installed without a workaround, since one of its dependencies comes from a server with an expired certificate. The README explains why, what to use instead, and how to install it for now.",
+    "source": "Backstage",
+    "sourceId": "backstage",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.1",
+    "publishedDate": "2027-01-01T18:07:56.000Z",
+    "domain": "platform-engineering",
+    "topics": [
+      "platform-engineering",
+      "backstage",
+      "developer-portal",
+      "idp"
+    ],
+    "importance": "high",
+    "architectureShift": true,
+    "releaseRelated": true,
+    "releaseProject": "backstage",
+    "releaseVersion": "v1.58.1"
+  },
+  {
     "id": "kubernetes-98d08cb6daef",
     "title": "Kubernetes v1.38: Reporting Node Drain Progress",
     "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that lets kubectl drain pu",
@@ -8068,25 +8089,6 @@
     "releaseRelated": true,
     "releaseProject": "kyverno",
     "releaseVersion": "v1.20.0-rc.3"
-  },
-  {
-    "id": "cncf-5662981c753d",
-    "title": "Lima v2.3: Native on Windows, VMnet on Linux, and menu TUI",
-    "summary": "Back in July with v2.2, we added support for Windows guests. On November 6, we shipped v2.3 of Lima and now it runs without extra dependencies on Windows: VMs start through the same Host Compute System...",
-    "source": "CNCF",
-    "sourceId": "cncf",
-    "url": "https://www.cncf.io/blog/2026/11/08/lima-v2-3-native-on-windows-vmnet-on-linux-and-menu-tui/",
-    "publishedDate": "2026-11-08T12:30:00.000Z",
-    "domain": "infrastructure",
-    "topics": [
-      "cncf",
-      "cloud-native"
-    ],
-    "importance": "medium",
-    "architectureShift": false,
-    "releaseRelated": true,
-    "releaseProject": "cncf",
-    "releaseVersion": "v2.3"
   },
   {
     "id": "opentelemetry-collector-f6ed06e7a3fb",

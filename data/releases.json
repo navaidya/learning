@@ -1,5 +1,13 @@
 [
   {
+    "project": "backstage",
+    "version": "v1.58.1",
+    "publishedDate": "2027-01-01T18:07:56.000Z",
+    "url": "https://github.com/backstage/backstage/releases/tag/v1.58.1",
+    "sourceId": "backstage",
+    "title": "v1.58.1"
+  },
+  {
     "project": "kubernetes",
     "version": "v1.38",
     "publishedDate": "2026-12-31T18:30:00.000Z",
@@ -14,14 +22,6 @@
     "url": "https://github.com/pulumi/pulumi/releases/tag/v3.284.0",
     "sourceId": "pulumi",
     "title": "v3.284.0"
-  },
-  {
-    "project": "backstage",
-    "version": "v1.59.0-next.1",
-    "publishedDate": "2026-12-29T18:01:16.000Z",
-    "url": "https://github.com/backstage/backstage/releases/tag/v1.59.0-next.1",
-    "sourceId": "backstage",
-    "title": "v1.59.0-next.1"
   },
   {
     "project": "opentofu",
